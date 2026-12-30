@@ -3,7 +3,6 @@ const MODULE_ID = "brasilis";
 const PACK_NAMES = [
   "ancestries-and-heritages",
   "class-options",
-  "feats",
   "spells",
   "deities"
 ];

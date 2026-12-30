@@ -17,7 +17,6 @@ const PACKS_DIR = path.join(ROOT_DIR, "packs");
 const PACK_NAMES = [
   "ancestries-and-heritages",
   "class-options",
-  "feats",
   "spells",
   "deities"
 ];

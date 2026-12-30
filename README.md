@@ -1,29 +1,25 @@
 # Brasilis — Módulo Foundry VTT (PF2e Remaster)
 
-Módulo unificado para **Foundry VTT (v13–v14)** e sistema **Pathfinder 2e (Remaster / v7–v8+)** contendo todos os conteúdos homebrew prontos do cenário de RPG **Brasilis**, organizados em **5 compêndios nativos (LevelDB)** agrupados na pasta **Brasilis**.
+Módulo unificado para **Foundry VTT (v13–v14)** e sistema **Pathfinder 2e (Remaster / v7–v8+)** contendo todos os conteúdos homebrew prontos do cenário de RPG **Brasilis**, organizados em **4 compêndios nativos (LevelDB)** agrupados na pasta **Brasilis**, com cada talento, ação e efeito dentro da árvore de sua origem.
 
 ## Compêndios incluídos
 
-Todos os compêndios aparecem na aba **Compêndios** dentro da pasta **`Brasilis`** (e também ficam disponíveis no **Compendium Browser** do PF2e):
+Todos os compêndios aparecem na aba **Compêndios** dentro da pasta **`Brasilis`** (e também ficam disponíveis no **Compendium Browser** e na criação de personagens do PF2e):
 
-1. **Brasilis: Ancestries & Heritages** (`brasilis.ancestries-and-heritages`) — *6 itens*
-   - **Ancestralidade:** *Dustbound* (com escolha automatizada de *Nature of the Vow* — Void-Sustained ou Ash-Sustained).
-   - **Heranças (5):** *Bonecaster*, *Flint-Warrior*, *Wind-Walker*, *Hearth-Keeper* e *High-Peak Mallqui*.
-2. **Brasilis: Archetypes & Subclasses** (`brasilis.class-options`) — *13 itens*
-   - **Arquétipos e Subclasses (4):** *Kinetic Knight* (Class Archetype — Nível 1), *Choir* (Oracle Mystery), *Bloodline: Nanite* e *Bloodline: Starsoul* (Sorcerer Bloodlines).
-   - **Atividades e Ações (4):** *Manifest Blade*, *Shape & Attune*, *Chaining Strike* e *Sever Spirit*.
-   - **Efeitos e Maldições (5):** *Curse: Dissolution of the Self* (nativo com condição `cursebound`), *Effect: Weapon Infusion (Kinetic Knight)* (somente corpo a corpo, dura até o início do próximo turno), *Effect: Blood Magic (Nanite)*, *Effect: Blood Magic (Starsoul)* e *Effect: Unleash the Black Blade*.
-3. **Brasilis: Feats** (`brasilis.feats`) — *38 itens*
-   - **Kinetic Knight (7):** *Weapon Infusion (Kinetic Knight)* (versão corpo a corpo exclusiva), *Kinetic Knight Dedication*, *Kinetic Whip*, *Reactive Blade*, *Knight's Resolve*, *Blade Rush*, *Blade Whirlwind*.
-   - **Bladebound (13):** *Bladebound Dedication*, *Projected Blade*, *Shifting Edge*, *Soul-Siphon*, *Advanced Bloodline Legacy*, *Weight of Chains*, *Spell-Drinking Parry*, *Two Minds, One Will*, *Soul-Cutter*, *Unleash the Black Blade*, *Autonomous Blade*, *Greater Bloodline Legacy*, *Sovereign Strike*.
-   - **Choir (Oracle) (2):** *Borrowed Mastery*, *Empathic Shield*.
-   - **Dustbound (Ancestry) (16):** todos os talentos de níveis 1, 5, 9, 13 e 17.
-4. **Brasilis: Spells** (`brasilis.spells`) — *10 itens*
+1. **Brasilis: Ancestries & Heritages** (`brasilis.ancestries-and-heritages`) — *22 itens*
+   - **`Dustbound/`**: Ancestralidade *Dustbound* (com escolha automatizada de *Nature of the Vow*) + subpasta **`Heritages/`** (5 heranças) + subpasta **`Ancestry Feats/`** (16 talentos de ancestralidade de níveis 1–17).
+2. **Brasilis: Archetypes & Subclasses** (`brasilis.class-options`) — *35 itens*
+   - **`Bladebound (Archetype)/`**: subpasta **`Feats/`** (*Bladebound Dedication* + 12 talentos de níveis 8–18) e subpasta **`Actions & Effects/`** (*Manifest Blade*, *Shape & Attune*, *Chaining Strike*, *Sever Spirit*, *Effect: Unleash the Black Blade*).
+   - **`Kinetic Knight (Class Archetype)/`**: recurso *Kinetic Knight* (Nível 1) + subpasta **`Feats/`** (*Weapon Infusion (Kinetic Knight)* corpo a corpo + *Kinetic Knight Dedication* + 5 talentos) + subpasta **`Effects/`** (*Effect: Weapon Infusion (Kinetic Knight)*).
+   - **`Choir (Oracle Mystery)/`**: Mistério *Choir*, *Curse: Dissolution of the Self* (integrado à condição nativa `cursebound`) + subpasta **`Feats/`** (*Borrowed Mastery*, *Empathic Shield*).
+   - **`Bloodline: Nanite (Sorcerer)/`**: *Bloodline: Nanite* + *Effect: Blood Magic (Nanite)*.
+   - **`Bloodline: Starsoul (Sorcerer)/`**: *Bloodline: Starsoul* + *Effect: Blood Magic (Starsoul)*.
+3. **Brasilis: Spells** (`brasilis.spells`) — *10 itens*
    - **Bladebound:** *Projected Blade* (Cantrip).
    - **Choir (Oracle):** *Whisper of a Thousand Hands*, *Shared Burden*, *Chord of Stillness*.
    - **Nanite (Sorcerer):** *Nanite Surge*, *Nanite Strike*, *Distributed Body*.
    - **Starsoul (Sorcerer):** *Minute Meteors*, *Aurora Borealis*, *Breach the Gulf*.
-5. **Brasilis: Deities** (`brasilis.deities`) — *11 itens*
+4. **Brasilis: Deities** (`brasilis.deities`) — *11 itens*
    - Todas as **11 divindades** (*Araguar, Dharun, Ghamor, Itzcal, Kishpur, Kuryphar, Medhreg, Nyrgath, Oritan, Torogai* e *Vhalun*) com símbolos PNG transparentes, intercessões divinas, avatares, notas secretas de GM (`<section class="secret">`) e vínculo automático das 99 magias no `pf2e.spells-srd`.
 
 > **Nota:** *Primeval Apparitions* (Animist) não foi incluído nesta versão por ainda estar marcado como rascunho (*Draft*).
