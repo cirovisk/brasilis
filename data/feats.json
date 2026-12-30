@@ -16,8 +16,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -37,8 +37,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -58,8 +58,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -79,8 +79,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     }
@@ -111,57 +111,13 @@
             "key": "ActiveEffectLike",
             "mode": "upgrade",
             "path": "system.proficiencies.defenses.medium.rank",
-            "value": 2,
-            "predicate": [
-              {
-                "gte": [
-                  "self:level",
-                  13
-                ]
-              }
-            ]
+            "value": "@actor.system.proficiencies.defenses.light.rank"
           },
           {
             "key": "ActiveEffectLike",
             "mode": "upgrade",
             "path": "system.proficiencies.defenses.heavy.rank",
-            "value": 2,
-            "predicate": [
-              {
-                "gte": [
-                  "self:level",
-                  13
-                ]
-              }
-            ]
-          },
-          {
-            "key": "ActiveEffectLike",
-            "mode": "upgrade",
-            "path": "system.proficiencies.defenses.medium.rank",
-            "value": 3,
-            "predicate": [
-              {
-                "gte": [
-                  "self:level",
-                  19
-                ]
-              }
-            ]
-          },
-          {
-            "key": "ActiveEffectLike",
-            "mode": "upgrade",
-            "path": "system.proficiencies.defenses.heavy.rank",
-            "value": 3,
-            "predicate": [
-              {
-                "gte": [
-                  "self:level",
-                  19
-                ]
-              }
-            ]
+            "value": "@actor.system.proficiencies.defenses.light.rank"
           },
           {
             "key": "RollOption",
@@ -198,7 +154,7 @@
             }
           ]
         },
-        "location": null,
+        "location": "class-2",
         "publication": {
           "title": "Brasilis",
           "authors": "",
@@ -224,8 +180,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -255,6 +211,146 @@
             "option": "kinetic-knight:elemental-blade-maneuver",
             "label": "Using Manifested Elemental Blade (Gate Attenuator)",
             "toggleable": true
+          },
+          {
+            "alwaysActive": true,
+            "domain": "elemental-blast",
+            "key": "RollOption",
+            "label": "Kinetic Whip (2nd Weapon Infusion Melee Trait)",
+            "option": "kinetic-whip:melee-trait",
+            "predicate": [
+              "self:effect:weapon-infusion"
+            ],
+            "suboptions": [
+              {
+                "label": "PF2E.TraitAgile",
+                "value": "agile"
+              },
+              {
+                "label": "PF2E.TraitBackswing",
+                "value": "backswing"
+              },
+              {
+                "label": "PF2E.TraitDisarm",
+                "value": "disarm"
+              },
+              {
+                "label": "PF2E.TraitForceful",
+                "value": "forceful"
+              },
+              {
+                "label": "PF2E.TraitReach",
+                "value": "reach"
+              },
+              {
+                "label": "PF2E.TraitSweep",
+                "value": "sweep"
+              },
+              {
+                "label": "PF2E.TraitTrip",
+                "value": "trip"
+              }
+            ],
+            "toggleable": true
+          },
+          {
+            "key": "ActiveEffectLike",
+            "mode": "add",
+            "path": "flags.system.kineticist.elementalBlast.infusion.traits.melee",
+            "predicate": [
+              "kinetic-whip:melee-trait:agile"
+            ],
+            "testDomains": [
+              "elemental-blast"
+            ],
+            "value": "agile"
+          },
+          {
+            "key": "ActiveEffectLike",
+            "mode": "add",
+            "path": "flags.system.kineticist.elementalBlast.infusion.traits.melee",
+            "predicate": [
+              "kinetic-whip:melee-trait:backswing"
+            ],
+            "testDomains": [
+              "elemental-blast"
+            ],
+            "value": "backswing"
+          },
+          {
+            "key": "ActiveEffectLike",
+            "mode": "add",
+            "path": "flags.system.kineticist.elementalBlast.infusion.traits.melee",
+            "predicate": [
+              "kinetic-whip:melee-trait:disarm"
+            ],
+            "testDomains": [
+              "elemental-blast"
+            ],
+            "value": "disarm"
+          },
+          {
+            "key": "ActiveEffectLike",
+            "mode": "add",
+            "path": "flags.system.kineticist.elementalBlast.infusion.traits.melee",
+            "predicate": [
+              "kinetic-whip:melee-trait:forceful"
+            ],
+            "testDomains": [
+              "elemental-blast"
+            ],
+            "value": "forceful"
+          },
+          {
+            "key": "ActiveEffectLike",
+            "mode": "add",
+            "path": "flags.system.kineticist.elementalBlast.infusion.traits.melee",
+            "predicate": [
+              "kinetic-whip:melee-trait:reach"
+            ],
+            "testDomains": [
+              "elemental-blast"
+            ],
+            "value": "reach"
+          },
+          {
+            "key": "ActiveEffectLike",
+            "mode": "add",
+            "path": "flags.system.kineticist.elementalBlast.infusion.traits.melee",
+            "predicate": [
+              "kinetic-whip:melee-trait:sweep"
+            ],
+            "testDomains": [
+              "elemental-blast"
+            ],
+            "value": "sweep"
+          },
+          {
+            "key": "ActiveEffectLike",
+            "mode": "add",
+            "path": "flags.system.kineticist.elementalBlast.infusion.traits.melee",
+            "predicate": [
+              "kinetic-whip:melee-trait:trip"
+            ],
+            "testDomains": [
+              "elemental-blast"
+            ],
+            "value": "trip"
+          },
+          {
+            "key": "Note",
+            "selector": "athletics",
+            "predicate": [
+              "kinetic-knight:elemental-blade-maneuver",
+              {
+                "or": [
+                  "action:disarm",
+                  "action:trip"
+                ]
+              }
+            ],
+            "text": "Apply the item bonus from your gate attenuator to this Athletics maneuver check as if it were a weapon potency rune.",
+            "title": "Kinetic Whip"
           }
         ],
         "slug": "kinetic-whip",
@@ -304,8 +400,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -371,8 +467,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -443,8 +539,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -512,8 +608,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -582,8 +678,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -671,8 +767,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -738,8 +834,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -805,8 +901,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -872,8 +968,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -939,8 +1035,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -1016,8 +1112,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -1083,8 +1179,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -1150,8 +1246,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -1227,8 +1323,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -1296,8 +1392,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -1369,8 +1465,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -1436,8 +1532,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -1509,8 +1605,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -1578,8 +1674,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -1648,8 +1744,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -1715,8 +1811,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -1799,8 +1895,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -1888,8 +1984,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -1969,8 +2065,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -2032,8 +2128,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -2102,8 +2198,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -2171,8 +2267,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -2244,8 +2340,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -2311,8 +2407,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -2374,8 +2470,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -2437,8 +2533,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -2505,8 +2601,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -2575,8 +2671,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -2638,8 +2734,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -2701,8 +2797,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -2769,8 +2865,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     }

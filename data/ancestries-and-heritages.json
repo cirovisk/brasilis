@@ -16,8 +16,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -37,8 +37,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     }
@@ -112,6 +112,7 @@
           "remaster": true
         },
         "traits": {
+          "otherTags": [],
           "value": [
             "dustbound",
             "undead"
@@ -123,16 +124,19 @@
           "value": [],
           "custom": ""
         },
+        "alternateAncestryBoosts": null,
         "boosts": {
           "0": {
             "value": [
               "con"
-            ]
+            ],
+            "selected": null
           },
           "1": {
             "value": [
               "wis"
-            ]
+            ],
+            "selected": null
           },
           "2": {
             "value": [
@@ -142,15 +146,22 @@
               "int",
               "wis",
               "cha"
-            ]
+            ],
+            "selected": null
           }
         },
         "flaws": {
           "0": {
             "value": [
               "cha"
-            ]
+            ],
+            "selected": null
           }
+        },
+        "voluntary": {
+          "legacy": false,
+          "boost": null,
+          "flaws": []
         },
         "hands": 2,
         "hp": 8,
@@ -189,8 +200,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -227,7 +238,7 @@
           {
             "key": "ActiveEffectLike",
             "mode": "upgrade",
-            "path": "system.skills.{item|flags.pf2e.rulesSelections.bonecasterSkill}.rank",
+            "path": "system.skills.{item|flags.system.rulesSelections.bonecasterSkill}.rank",
             "value": 1
           }
         ],
@@ -261,8 +272,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -324,8 +335,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -380,8 +391,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -452,8 +463,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     },
@@ -512,8 +523,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798594858957,
-        "modifiedTime": 1798594858957,
+        "createdTime": 1798596334918,
+        "modifiedTime": 1798596334918,
         "lastModifiedBy": null
       }
     }

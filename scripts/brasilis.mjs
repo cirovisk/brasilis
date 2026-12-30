@@ -63,8 +63,9 @@ function normalizeName(value) {
 }
 
 /**
- * Register custom Brasilis traits in CONFIG.PF2E so PF2e sheets and browsers
- * render human-readable trait labels cleanly.
+ * Fallback trait registration in case PF2e's module homebrew loader ran earlier
+ * or a world runs an older PF2e patch. Primary registration lives in module.json
+ * under flags.brasilis["pf2e-homebrew"].
  */
 function registerBrasilisTraits() {
   if (!CONFIG.PF2E) return;
@@ -83,6 +84,53 @@ function registerBrasilisTraits() {
     if (map && typeof map === "object" && !Object.prototype.hasOwnProperty.call(map, "dustbound")) {
       map.dustbound = "Dustbound";
     }
+  }
+}
+
+/**
+ * Ensure all Brasilis packs and the "Brasilis" publication source are enabled
+ * in PF2e's Compendium Browser so homebrew options show up immediately during
+ * character creation and feat/spell browsing.
+ */
+async function ensureCompendiumBrowserEnabled() {
+  if (!game.user.isGM || game.system.id !== "pf2e") return;
+  const browser = game.pf2e?.compendiumBrowser;
+  if (!browser) return;
+
+  try {
+    let browserChanged = false;
+
+    const packSettings = foundry.utils.deepClone(game.settings.get("pf2e", "compendiumBrowserPacks") ?? {});
+    for (const tabData of Object.values(packSettings)) {
+      if (!tabData || typeof tabData !== "object") continue;
+      for (const [collection, info] of Object.entries(tabData)) {
+        if (collection.startsWith(`${MODULE_ID}.`) && info && info.load === false) {
+          info.load = true;
+          browserChanged = true;
+        }
+      }
+    }
+    if (browserChanged) {
+      await game.settings.set("pf2e", "compendiumBrowserPacks", packSettings);
+    }
+
+    const sourceSettings = foundry.utils.deepClone(game.settings.get("pf2e", "compendiumBrowserSources") ?? {});
+    if (sourceSettings.sources && Object.keys(sourceSettings.sources).length > 0) {
+      if (!sourceSettings.sources.brasilis || sourceSettings.sources.brasilis.load === false) {
+        sourceSettings.sources.brasilis = { load: true, name: "Brasilis" };
+        await game.settings.set("pf2e", "compendiumBrowserSources", sourceSettings);
+        browserChanged = true;
+      }
+    }
+
+    if (typeof browser.initCompendiumList === "function") {
+      browser.initCompendiumList();
+    }
+    if (browserChanged && typeof browser.resetInitializedTabs === "function") {
+      await browser.resetInitializedTabs();
+    }
+  } catch (err) {
+    console.warn(`[${MODULE_ID}] Could not auto-enable Compendium Browser settings:`, err);
   }
 }
 
@@ -243,13 +291,14 @@ export async function syncCompendiums({ silent = false } = {}) {
             continue;
           }
 
+          const grantFlag = `brasilisGrant_${grant.slug}`;
           const existingIdx = currentRules.findIndex(
-            (r) => r.key === "GrantItem" && (r.uuid === resolvedUuid || r.flag === `brasilisGrant_${grant.slug}`)
+            (r) => r.key === "GrantItem" && (r.uuid === resolvedUuid || r.flag === grantFlag)
           );
           const ruleObj = {
             key: "GrantItem",
             uuid: resolvedUuid,
-            flag: `brasilisGrant_${grant.slug}`
+            flag: grantFlag
           };
           if (Array.isArray(grant.predicate) && grant.predicate.length > 0) {
             ruleObj.predicate = grant.predicate;
@@ -321,7 +370,9 @@ export async function syncCompendiums({ silent = false } = {}) {
     }
   }
 
-  const modVersion = game.modules.get(MODULE_ID)?.version ?? "1.0.0";
+  await ensureCompendiumBrowserEnabled();
+
+  const modVersion = game.modules.get(MODULE_ID)?.version ?? "1.1.0";
   const sysVersion = game.system.version ?? "";
   await game.settings.set(MODULE_ID, "syncedSignature", `${modVersion}::${sysVersion}`);
 
@@ -403,7 +454,7 @@ Hooks.once("init", () => {
   game.settings.registerMenu(MODULE_ID, "syncMenu", {
     name: "Sincronizar Links PF2e nos Compêndios",
     label: "Sincronizar Agora",
-    hint: "Vincula automaticamente todas as magias de divindades e talentos oficiais (Weapon Infusion, Shield Block, Diehard, Void Healing) diretamente nos compêndios do módulo Brasilis.",
+    hint: "Vincula automaticamente todas as magias de divindades e talentos oficiais (Weapon Infusion, Shield Block, Diehard, Void Healing) diretamente nos compêndios do módulo Brasilis e ativa a fonte no Compendium Browser.",
     icon: "fas fa-sync-alt",
     type: BrasilisSyncLauncher,
     restricted: true
@@ -423,7 +474,7 @@ Hooks.once("ready", async () => {
 
   if (!game.user.isGM || game.system.id !== "pf2e") return;
 
-  const modVersion = game.modules.get(MODULE_ID)?.version ?? "1.0.0";
+  const modVersion = game.modules.get(MODULE_ID)?.version ?? "1.1.0";
   const sysVersion = game.system.version ?? "";
   const currentSignature = `${modVersion}::${sysVersion}`;
   const savedSignature = game.settings.get(MODULE_ID, "syncedSignature");
