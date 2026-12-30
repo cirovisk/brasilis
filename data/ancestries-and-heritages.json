@@ -77,7 +77,7 @@
       },
       "system": {
         "description": {
-          "value": "<p>Long ago, an entire people of the high peaks bound themselves to an unbreakable ritual of dry immortality—trading warmth, breath, and peaceful death for an eternity of desiccated bone, leathered skin, and windborne ash. Armed with knapped flint and obsidian and sustained by millenary resolve, the dustbound endure across ages where empires crumble into sand.</p>\n<hr />\n<h2>Special Abilities</h2>\n<ul>\n<li><strong>Basic Undead Benefits (Remaster):</strong>\n  <ul>\n    <li><strong>Death &amp; Affliction Resilience:</strong> You are immune to <code>death</code> effects, and you gain a <strong>+1 circumstance bonus</strong> to saving throws against <code>disease</code> and <code>poison</code>.</li>\n    <li><strong>Breathless Frame:</strong> You don't need to eat, drink, or breathe (making you immune to suffocation and altitude sickness). Instead of sleeping, you enter a state of motionless <em>quiescence</em> for 4 hours per day to restore your body and mind.</li>\n    <li><strong>Undead Survival:</strong> Unlike mindless undead, you aren't automatically destroyed at 0 Hit Points; you fall unconscious and enter the <em>dying</em> condition as normal. If you die, your remains collapse into dry bone and windblown ash.</li>\n    <li><strong>Nature of the Vow (Optional Void Healing):</strong> When you select this ancestry at 1st level, choose whether the ritual sustaining your body channels <strong>void energy</strong> or <strong>ancestral ash and willpower</strong>:\n      <ul>\n        <li><em>Void-Sustained:</em> You gain <strong>Void Healing</strong> (you are damaged by <code>vitality</code> damage and aren't healed by <code>vitality</code> healing effects; you don't take <code>void</code> damage and are healed by <code>void</code> effects that heal undead).</li>\n        <li><em>Ash-Sustained:</em> You do not gain Void Healing; <code>vitality</code> healing effects and standard Medicine checks mend your preserved frame normally, while <code>void</code> damage affects you as normal.</li>\n      </ul>\n    </li>\n  </ul>\n</li>\n<li><strong>Dry Immortality:</strong> Accustomed to frozen peaks and endless marches, you treat environmental effects of severe cold as moderate cold and extreme cold as severe cold. In addition, you do not become <em>fatigued</em> from extended overland forced marches.</li>\n</ul>"
+          "value": "<p>Long ago, an entire people of the high peaks bound themselves to an unbreakable ritual of dry immortality—trading warmth, breath, and peaceful death for an eternity of desiccated bone, leathered skin, and windborne ash. Armed with knapped flint and obsidian and sustained by millenary resolve, the dustbound endure across ages where empires crumble into sand.</p><hr /><h2>Special Abilities</h2><h3>Basic Undead Benefits</h3><p><strong>Death and Affliction Resilience</strong> You are immune to death effects, and you gain a +1 circumstance bonus to saving throws against disease and poison.</p><p><strong>Breathless Frame</strong> You don't need to eat, drink, or breathe, making you immune to suffocation and altitude sickness. Instead of sleeping, you enter a state of motionless quiescence for 4 hours per day to restore your body and mind.</p><p><strong>Undead Survival</strong> Unlike mindless undead, you aren't automatically destroyed at 0 Hit Points; you fall unconscious and gain the dying condition as normal. If you die, your remains collapse into dry bone and windblown ash.</p><p><strong>Nature of the Vow</strong> When you select this ancestry at 1st level, choose whether the ritual sustaining your body channels void energy or ancestral ash and willpower.</p><ul><li><strong>Void-Sustained</strong> You gain Void Healing. You are damaged by vitality damage and aren't healed by vitality healing effects; you don't take void damage and are healed by void effects that heal undead.</li><li><strong>Ash-Sustained</strong> You don't gain Void Healing. Vitality healing effects and standard Medicine checks mend your preserved frame normally, while void damage affects you as normal.</li></ul><h3>Dry Immortality</h3><p>Accustomed to frozen peaks and endless marches, you treat environmental effects of severe cold as moderate cold and extreme cold as severe cold. In addition, you don't become fatigued from extended overland forced marches.</p>"
         },
         "rules": [
           {
@@ -238,7 +238,7 @@
       },
       "system": {
         "description": {
-          "value": "<p>You were among the shamans who wove the ancient ritual of dry immortality, channeling magic through carved bone, stone, and hearth-ash. You become <strong>trained</strong> in <code>Nature</code> or <code>Occultism</code> (your choice). Choose one cantrip from the <code>primal</code> or <code>arcane</code> spell list; you can cast this cantrip as an innate spell of that tradition at will (heightened to half your level rounded up, using your Wisdom or Charisma modifier, whichever is higher).</p>"
+          "value": "<p>You were among the shamans who wove the ancient ritual of dry immortality, channeling magic through carved bone, stone, and hearth-ash. You become trained in Nature or Occultism, your choice. Choose one cantrip from the primal or arcane spell list. You can cast this cantrip as an innate spell of that tradition at will. A cantrip is heightened to a spell rank equal to half your level rounded up, using your Wisdom or Charisma modifier, whichever is higher.</p>"
         },
         "rules": [
           {
@@ -310,7 +310,7 @@
       },
       "system": {
         "description": {
-          "value": "<p>Your frame was tempered for endless war, with dense petrified bone and sinew that barely yields to mortal steel. You start with <strong>10 Hit Points</strong> from your ancestry instead of 8, and you gain the <strong>Diehard</strong> general feat.</p>"
+          "value": "<p>Your frame was tempered for endless war, with dense petrified bone and sinew that barely yields to mortal steel. You gain 10 Hit Points from your ancestry instead of 8, and you gain the Diehard general feat.</p>"
         },
         "rules": [
           {
@@ -373,7 +373,7 @@
       },
       "system": {
         "description": {
-          "value": "<p>Your desiccated body already sits halfway loose in the mountain gales, letting you glide effortlessly over loose rock and ice. Your base Speed increases to <strong>30 feet</strong>, and you ignore natural difficult terrain caused by snow, ice, scree, or rocky mountain slopes.</p>"
+          "value": "<p>Your desiccated body already sits halfway loose in the mountain gales, letting you glide effortlessly over loose rock and ice. Your Speed increases to 30 feet, and you ignore natural difficult terrain caused by snow, ice, scree, or rocky mountain slopes.</p>"
         },
         "rules": [
           {
@@ -429,7 +429,7 @@
       },
       "system": {
         "description": {
-          "value": "<p>While millennia eroded the memories of your kin, you were charged with remembering the names, crafts, and songs of your living ancestors. You become <strong>trained</strong> in <code>Society</code> and one ancestral <code>Lore</code> skill (such as <em>Mountain Lore</em> or <em>Ancient History Lore</em>). Your anchored memory also grants you a <strong>+1 circumstance bonus</strong> to Will saving throws against <code>emotion</code> and <code>mental</code> effects.</p>"
+          "value": "<p>While millennia eroded the memories of your kin, you were charged with remembering the names, crafts, and songs of your living ancestors. You become trained in Society and one ancestral Lore skill (such as Mountain Lore or Ancient History Lore). Your anchored memory also grants you a +1 circumstance bonus to Will saving throws against emotion and mental effects.</p>"
         },
         "rules": [
           {
@@ -501,7 +501,7 @@
       },
       "system": {
         "description": {
-          "value": "<p>Preserved intact among the highest glaciers in woven wool and oxidized copper, your body has become one with the thin freezing air. You gain <strong>Darkvision</strong> and <strong>resistance to <code>cold</code></strong> equal to half your level (minimum 1).</p>"
+          "value": "<p>Preserved intact among the highest glaciers in woven wool and oxidized copper, your body has become one with the thin freezing air. You gain darkvision and resistance to cold equal to half your level (minimum 1).</p>"
         },
         "rules": [
           {
@@ -561,7 +561,7 @@
       },
       "system": {
         "description": {
-          "value": "<p><strong>Frequency</strong> once per 10 minutes</p><p><strong>Trigger</strong> A creature hits you with a melee or ranged Strike dealing physical damage, or attempts to <em>Grapple</em>, <em>Shove</em>, or <em>Trip</em> you.</p><hr /><p>You abruptly let your body fall apart into a dry heap of loose bones and ash beneath the blow. You fall <em>prone</em> in your space, ignore any forced movement or <em>grabbed</em> condition from the triggering effect, and gain <strong>resistance to physical damage</strong> equal to <strong>2 + half your level</strong> ([[2 + floor(@actor.level / 2)]]) against the triggering attack. You can stand back up using the <strong>Stand</strong> action as normal, knitting your bones back together.</p>"
+          "value": "<p><strong>Frequency</strong> once per 10 minutes</p><p><strong>Trigger</strong> A creature hits you with a melee or ranged Strike dealing physical damage, or attempts to Grapple, Shove, or Trip you.</p><hr /><p>You abruptly let your body fall apart into a dry heap of loose bones and ash beneath the blow. You fall prone in your space, ignore any forced movement or grabbed condition from the triggering effect, and gain resistance to physical damage equal to 2 + half your level against the triggering attack. You can stand back up using the Stand action as normal, knitting your bones back together.</p>"
         },
         "rules": [],
         "slug": "collapse-into-dust",
@@ -628,7 +628,7 @@
       },
       "system": {
         "description": {
-          "value": "<p>You were trained in the traditional stone and obsidian weapons of your ancient clans. You gain access to and proficiency with the <code>falchion</code>, <code>greatsword</code>, <code>hatchet</code>, <code>kukri</code>, and <code>spear</code> (for the purpose of proficiency, you treat any martial weapons among these as simple weapons, and any advanced stone or obsidian weapons approved by your GM as martial weapons). At 5th level, whenever you get a critical hit with one of these weapons, you get its critical specialization effect. Additionally, during a 10-minute exploration activity, you can knap raw flint, obsidian, or bone to repair a broken stone weapon or fashion an improvised simple piercing or slashing weapon.</p>"
+          "value": "<p>You were trained in the traditional stone and obsidian weapons of your ancient clans. You gain access to and proficiency with the falchion, greatsword, hatchet, kukri, and spear. For the purpose of proficiency, you treat any martial weapons among these as simple weapons, and any advanced stone or obsidian weapons approved by your GM as martial weapons. At 5th level, whenever you get a critical hit with one of these weapons, you get its critical specialization effect. Additionally, during a 10-minute exploration activity, you can knap raw flint, obsidian, or bone to repair a broken stone weapon or fashion an improvised simple piercing or slashing weapon.</p>"
         },
         "rules": [
           {
@@ -712,7 +712,7 @@
       },
       "system": {
         "description": {
-          "value": "<p>Centuries of dry eternity have dulled mortal passions and panic within you. You gain a <strong>+1 circumstance bonus</strong> to saving throws against <code>emotion</code> and <code>fear</code> effects. When you roll a success on a saving throw against a <code>fear</code> effect, you get a critical success instead.</p>"
+          "value": "<p>Centuries of dry eternity have dulled mortal passions and panic within you. You gain a +1 circumstance bonus to saving throws against emotion and fear effects. When you roll a success on a saving throw against a fear effect, you get a critical success instead.</p>"
         },
         "rules": [
           {
@@ -801,7 +801,7 @@
       },
       "system": {
         "description": {
-          "value": "<p>You can sink into absolute stillness, indistinguishable from an ancient mummy, weathered skeleton, or wind-carved rock. You gain a <strong>+2 circumstance bonus</strong> to Stealth checks to Hide and Deception checks to Impersonate an inert corpse or statue without needing a disguise kit.</p>"
+          "value": "<p>You can sink into absolute stillness, indistinguishable from an ancient mummy, weathered skeleton, or wind-carved rock. You gain a +2 circumstance bonus to Stealth checks to Hide and Deception checks to Impersonate an inert corpse or statue without needing a disguise kit.</p>"
         },
         "rules": [
           {
@@ -882,7 +882,7 @@
       },
       "system": {
         "description": {
-          "value": "<p>A spark of the dry, smokeless fire that sealed your people's vow still smolders in your marrow. Choose either <em>ignition</em> or <em>telekinetic projectile</em> (hurling knapped flint shards or dry bone splinters); you can cast the chosen spell as a primal or arcane innate cantrip at will (using your Wisdom or Charisma modifier, whichever is higher).</p>"
+          "value": "<p>A spark of the dry, smokeless fire that sealed your people's vow still smolders in your marrow. Choose either <em>ignition</em> or <em>telekinetic projectile</em> (hurling knapped flint shards or dry bone splinters). You can cast the chosen spell as a primal or arcane innate cantrip at will, using your Wisdom or Charisma modifier, whichever is higher.</p>"
         },
         "rules": [],
         "slug": "embers-of-the-ritual",
@@ -1015,7 +1015,7 @@
       },
       "system": {
         "description": {
-          "value": "<p><strong>Frequency</strong> once per day</p><hr /><p>You draw scattered ash, bone splinters, and dust back into your body to knit fractures and close gaps in your frame. You regain @Damage[(max(2,floor((@actor.level-1)/2)))d8[healing]] Hit Points (regardless of whether you have Void Healing), and any dislocated or severed limbs within 10 feet snap cleanly back into place.</p><p>At 7th level, and every 2 levels thereafter, the healing increases by <code>1d8</code> (<code>3d8</code> at 7th, <code>4d8</code> at 9th, <code>5d8</code> at 11th, <code>6d8</code> at 13th, <code>7d8</code> at 15th, <code>8d8</code> at 17th, and <code>9d8</code> at 19th).</p>"
+          "value": "<p><strong>Frequency</strong> once per day</p><hr /><p>You draw scattered ash, bone splinters, and dust back into your body to knit fractures and close gaps in your frame. You regain @Damage[(max(2,floor((@actor.level-1)/2)))d8[healing]] Hit Points (regardless of whether you have Void Healing), and any dislocated or severed limbs within 10 feet snap cleanly back into place.</p><p>At 7th level, and every 2 levels thereafter, the healing increases by 1d8.</p>"
         },
         "rules": [],
         "slug": "remake-the-frame",
@@ -1084,7 +1084,7 @@
       },
       "system": {
         "description": {
-          "value": "<p>You know how to twist a chipped stone blade or jagged bone edge inside a wound so splinters break off in the target's flesh. Whenever you score a critical hit with a slashing or piercing weapon made of flint, obsidian, or stone (or with a bone unarmed attack), the target takes @Damage[(ternary(gte(@actor.level,13),2,1))d6[bleed]] persistent bleed damage (<code>2d6</code> at 13th level).</p>"
+          "value": "<p>You know how to twist a chipped stone blade or jagged bone edge inside a wound so splinters break off in the target's flesh. Whenever you score a critical hit with a slashing or piercing weapon made of flint, obsidian, or stone (or with a bone unarmed attack), the target takes @Damage[(ternary(gte(@actor.level,13),2,1))d6[bleed]] persistent bleed damage. At 13th level, this persistent bleed damage increases to 2d6.</p>"
         },
         "rules": [
           {
@@ -1157,7 +1157,7 @@
       },
       "system": {
         "description": {
-          "value": "<p><strong>Frequency</strong> once per day</p><hr /><p>You reach into the worn, overlapping memories of millennia past to recall forgotten lore. Attempt a <strong>Recall Knowledge</strong> check using any skill; if you are untrained in that skill, you can add your level as your proficiency bonus for this check. If you are already trained or better in that skill, you instead gain a <strong>+1 circumstance bonus</strong> to the check.</p>"
+          "value": "<p><strong>Frequency</strong> once per day</p><hr /><p>You reach into the worn, overlapping memories of millennia past to recall forgotten lore. Attempt a Recall Knowledge check using any skill; if you are untrained in that skill, you can add your level as your proficiency bonus for this check. If you are already trained or better in that skill, you instead gain a +1 circumstance bonus to the check.</p>"
         },
         "rules": [],
         "slug": "echoes-of-the-first-age",
@@ -1224,7 +1224,7 @@
       },
       "system": {
         "description": {
-          "value": "<p>You master the ancient technique of surrendering your body entirely to the mountain winds. You can cast 4th-rank <em>vapor form</em> as a primal innate spell <strong>once per day</strong>, except that instead of damp mist, you dissolve into a swirling cloud of dry dust and ash.</p>"
+          "value": "<p>You master the ancient technique of surrendering your body entirely to the mountain winds. You can cast 4th-rank <em>vapor form</em> as a primal innate spell once per day, except that instead of damp mist, you dissolve into a swirling cloud of dry dust and ash.</p>"
         },
         "rules": [],
         "slug": "tellann-drift",
@@ -1287,7 +1287,7 @@
       },
       "system": {
         "description": {
-          "value": "<p>Like the elder bonecasters of your clans, you can rearrange your dry bones and wind-parched sinew into the terrifying silhouette of an ancient predator. You can cast <em>animal form</em> as a primal innate spell <strong>once per day</strong>, heightened to half your level rounded up. Your battle form appears as a desiccated, skeletal, or mummified mountain or primeval beast.</p>"
+          "value": "<p>Like the elder bonecasters of your clans, you can rearrange your dry bones and wind-parched sinew into the terrifying silhouette of an ancient predator. You can cast <em>animal form</em> as a primal innate spell once per day, heightened to half your level rounded up. Your battle form appears as a desiccated, skeletal, or mummified mountain or primeval beast.</p>"
         },
         "rules": [],
         "slug": "bonecasters-form",
@@ -1350,7 +1350,7 @@
       },
       "system": {
         "description": {
-          "value": "<p><strong>Frequency</strong> once per day</p><p><strong>Trigger</strong> You fail, but don't critically fail, a saving throw against a <code>cold</code>, <code>emotion</code>, or <code>mental</code> effect, or an effect that attempts to control or command undead.</p><hr /><p>The stubborn eternity of the Ritual refuses to yield your body or will to another master. Reroll the triggering saving throw and use the new result.</p>"
+          "value": "<p><strong>Frequency</strong> once per day</p><p><strong>Trigger</strong> You fail, but don't critically fail, a saving throw against a cold, emotion, or mental effect, or an effect that attempts to control or command undead.</p><hr /><p>The stubborn eternity of the Ritual refuses to yield your body or will to another master. Reroll the triggering saving throw and use the new result.</p>"
         },
         "rules": [],
         "slug": "dry-vows-defiance",
@@ -1418,7 +1418,7 @@
       },
       "system": {
         "description": {
-          "value": "<p><strong>Frequency</strong> once per hour</p><hr /><p>You violently burst apart into a razor-sharp gale of bone-dust, ash, and flint splinters, tearing through everyone around you before reforming elsewhere in the cloud. Each creature in a <strong>15-foot emanation</strong> takes @Damage[(ternary(gte(@actor.level,17),8,6))d6[slashing]] or @Damage[(ternary(gte(@actor.level,17),8,6))d6[void]] damage (your choice; <code>6d6</code>, increasing to <code>8d6</code> at 17th level) with a @Check[reflex|against:class-spell|basic] save against the higher of your class DC or spell DC. A creature that fails its save is also <em>dazzled</em> until the start of your next turn by stinging dust. Immediately after resolving the damage, you reassemble in any unoccupied space within the emanation.</p>"
+          "value": "<p><strong>Frequency</strong> once per hour</p><hr /><p>You violently burst apart into a razor-sharp gale of bone-dust, ash, and flint splinters, tearing through everyone around you before reforming elsewhere in the cloud. Each creature in a @Template[emanation|distance:15] takes @Damage[(ternary(gte(@actor.level,17),8,6))d6[slashing]] or @Damage[(ternary(gte(@actor.level,17),8,6))d6[void]] damage (your choice) with a @Check[reflex|against:class-spell|basic] save against the higher of your class DC or spell DC. A creature that fails its save is also dazzled until the start of your next turn by stinging dust. Immediately after resolving the damage, you reassemble in any unoccupied space within the emanation. At 17th level, this damage increases to 8d6.</p>"
         },
         "rules": [],
         "slug": "storm-of-ash-and-bone",
@@ -1488,7 +1488,7 @@
       },
       "system": {
         "description": {
-          "value": "<p>You can vanish into dust and ride an unseen gust to appear behind your enemies in a heartbeat. You can cast 4th-rank <em>translocate</em> as a primal innate spell <strong>once per hour</strong>, visually dissolving into dry mountain ash and coalescing at your destination.</p>"
+          "value": "<p>You can vanish into dust and ride an unseen gust to appear behind your enemies in a heartbeat. You can cast 4th-rank <em>translocate</em> as a primal innate spell once per hour, visually dissolving into dry mountain ash and coalescing at your destination.</p>"
         },
         "rules": [],
         "slug": "ash-translocation",
@@ -1551,7 +1551,7 @@
       },
       "system": {
         "description": {
-          "value": "<p>You call upon the high gales of the cordillera, dissolving yourself and your companions into a howling current of dry dust capable of crossing mountain ranges and continents. You can cast 8th-rank <em>wind walk</em> as a primal innate spell <strong>once per day</strong>.</p>"
+          "value": "<p>You call upon the high gales of the cordillera, dissolving yourself and your companions into a howling current of dry dust capable of crossing mountain ranges and continents. You can cast 8th-rank <em>wind walk</em> as a primal innate spell once per day.</p>"
         },
         "rules": [],
         "slug": "march-of-the-dust-host",
@@ -1614,7 +1614,7 @@
       },
       "system": {
         "description": {
-          "value": "<p><strong>Frequency</strong> once per day</p><p><strong>Trigger</strong> Damage would reduce you to 0 Hit Points.</p><hr /><p>Even when mortal flesh and steel would shatter, your ancient vow refuses to let you fall. Instead of being reduced to 0 Hit Points, you remain standing with <strong>Hit Points equal to twice your level</strong> ([[@actor.level * 2]]), immediately end any <em>frightened</em> or <em>stunned</em> conditions affecting you, and become <em>quickened 1</em> until the end of your next turn (you can use the extra action only to Stride or Strike).</p>"
+          "value": "<p><strong>Frequency</strong> once per day</p><p><strong>Trigger</strong> Damage would reduce you to 0 Hit Points.</p><hr /><p>Even when mortal flesh and steel would shatter, your ancient vow refuses to let you fall. Instead of being reduced to 0 Hit Points, you remain standing with Hit Points equal to twice your level, immediately end any frightened or stunned conditions affecting you, and become quickened 1 until the end of your next turn. You can use the extra action only to Stride or Strike.</p>"
         },
         "rules": [],
         "slug": "unending-vow",
