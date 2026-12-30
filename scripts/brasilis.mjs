@@ -271,12 +271,24 @@ export async function syncCompendiums({ silent = false } = {}) {
       const patch = { _id: doc.id };
       let changed = false;
 
-      // 1. Resolve pending GrantItem rules (Weapon Infusion, Shield Block, Diehard, Void Healing)
-      if (Array.isArray(bFlags.pendingGrants) && bFlags.pendingGrants.length > 0) {
+      // 1. Remove any deprecated dynamic GrantItem rules and resolve pending GrantItem rules
+      const hasRemovals = Array.isArray(bFlags.removeGrants) && bFlags.removeGrants.length > 0;
+      const hasPending = Array.isArray(bFlags.pendingGrants) && bFlags.pendingGrants.length > 0;
+      if (hasRemovals || hasPending) {
         const currentRules = foundry.utils.deepClone(doc.system.rules ?? []);
         let rulesChanged = false;
 
-        for (const grant of bFlags.pendingGrants) {
+        if (hasRemovals) {
+          const toRemove = new Set(bFlags.removeGrants);
+          for (let i = currentRules.length - 1; i >= 0; i--) {
+            if (currentRules[i].key === "GrantItem" && toRemove.has(currentRules[i].flag)) {
+              currentRules.splice(i, 1);
+              rulesChanged = true;
+            }
+          }
+        }
+
+        for (const grant of bFlags.pendingGrants ?? []) {
           const targetPack = grant.pack || "pf2e.feats-srd";
           if (!packLookups.has(targetPack)) {
             packLookups.set(targetPack, await buildPackLookup(targetPack));

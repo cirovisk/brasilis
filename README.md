@@ -9,12 +9,12 @@ Todos os compêndios aparecem na aba **Compêndios** dentro da pasta **`Brasilis
 1. **Brasilis: Ancestries & Heritages** (`brasilis.ancestries-and-heritages`) — *6 itens*
    - **Ancestralidade:** *Dustbound* (com escolha automatizada de *Nature of the Vow* — Void-Sustained ou Ash-Sustained).
    - **Heranças (5):** *Bonecaster*, *Flint-Warrior*, *Wind-Walker*, *Hearth-Keeper* e *High-Peak Mallqui*.
-2. **Brasilis: Archetypes & Subclasses** (`brasilis.class-options`) — *12 itens*
-   - **Arquétipos e Subclasses (4):** *Kinetic Knight* (Class Archetype — Nível 1), *Choir* (Oracle Mystery), *Nanite* (Sorcerer Bloodline) e *Starsoul* (Sorcerer Bloodline).
+2. **Brasilis: Archetypes & Subclasses** (`brasilis.class-options`) — *13 itens*
+   - **Arquétipos e Subclasses (4):** *Kinetic Knight* (Class Archetype — Nível 1), *Choir* (Oracle Mystery), *Bloodline: Nanite* e *Bloodline: Starsoul* (Sorcerer Bloodlines).
    - **Atividades e Ações (4):** *Manifest Blade*, *Shape & Attune*, *Chaining Strike* e *Sever Spirit*.
-   - **Efeitos e Maldições (4):** *Curse: Dissolution of the Self (Choir)* (contador interativo 0–4), *Effect: Blood Magic (Nanite)*, *Effect: Blood Magic (Starsoul)* e *Effect: Unleash the Black Blade*.
-3. **Brasilis: Feats** (`brasilis.feats`) — *37 itens*
-   - **Kinetic Knight (6):** *Kinetic Knight Dedication*, *Kinetic Whip*, *Reactive Blade*, *Knight's Resolve*, *Blade Rush*, *Blade Whirlwind*.
+   - **Efeitos e Maldições (5):** *Curse: Dissolution of the Self* (nativo com condição `cursebound`), *Effect: Weapon Infusion (Kinetic Knight)* (somente corpo a corpo, dura até o início do próximo turno), *Effect: Blood Magic (Nanite)*, *Effect: Blood Magic (Starsoul)* e *Effect: Unleash the Black Blade*.
+3. **Brasilis: Feats** (`brasilis.feats`) — *38 itens*
+   - **Kinetic Knight (7):** *Weapon Infusion (Kinetic Knight)* (versão corpo a corpo exclusiva), *Kinetic Knight Dedication*, *Kinetic Whip*, *Reactive Blade*, *Knight's Resolve*, *Blade Rush*, *Blade Whirlwind*.
    - **Bladebound (13):** *Bladebound Dedication*, *Projected Blade*, *Shifting Edge*, *Soul-Siphon*, *Advanced Bloodline Legacy*, *Weight of Chains*, *Spell-Drinking Parry*, *Two Minds, One Will*, *Soul-Cutter*, *Unleash the Black Blade*, *Autonomous Blade*, *Greater Bloodline Legacy*, *Sovereign Strike*.
    - **Choir (Oracle) (2):** *Borrowed Mastery*, *Empathic Shield*.
    - **Dustbound (Ancestry) (16):** todos os talentos de níveis 1, 5, 9, 13 e 17.

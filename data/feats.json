@@ -16,8 +16,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -37,8 +37,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -58,8 +58,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -79,13 +79,133 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     }
   ],
   "items": [
+    {
+      "_id": "niHJs8bbKlFFZl5I",
+      "name": "Weapon Infusion (Kinetic Knight)",
+      "type": "feat",
+      "img": "systems/pf2e/icons/actions/elemental-blast/weapon-infusion.webp",
+      "folder": "9FOhz9fiEITLccas",
+      "sort": 50000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>With a kinetic knight's martial discipline, you shape your melee Elemental Blast into a manifested elemental blade. If your next action is a melee Elemental Blast, choose a melee weapon shape for it to take. You can choose to change the blast's damage type to <code>bludgeoning</code>, <code>piercing</code>, or <code>slashing</code>—whichever suits the weapon shape—and add one of the following melee traits of your choice: <code>agile</code>, <code>backswing</code>, <code>forceful</code>, <code>reach</code>, or <code>sweep</code> (plus <code>disarm</code> or <code>trip</code>, and a second trait, if you have <em>Kinetic Whip</em>).</p><p>Your elemental blade remains manifested in one of your hands until the start of your next turn, retaining the damage type and weapon traits you chose and counting as a one-handed melee weapon for flanking, reactions, and feats. You cannot use Weapon Infusion on ranged Elemental Blasts.</p>"
+        },
+        "rules": [
+          {
+            "alwaysActive": true,
+            "domain": "elemental-blast",
+            "key": "RollOption",
+            "label": "PF2E.SpecificRule.WeaponInfusion.Melee",
+            "option": "weapon-infusion:melee",
+            "predicate": [
+              "self:effect:weapon-infusion"
+            ],
+            "suboptions": [
+              {
+                "label": "PF2E.TraitAgile",
+                "value": "agile"
+              },
+              {
+                "label": "PF2E.TraitBackswing",
+                "value": "backswing"
+              },
+              {
+                "label": "PF2E.TraitDisarm",
+                "value": "disarm",
+                "predicate": [
+                  "kinetic-knight:kinetic-whip"
+                ]
+              },
+              {
+                "label": "PF2E.TraitForceful",
+                "value": "forceful"
+              },
+              {
+                "label": "PF2E.TraitReach",
+                "value": "reach"
+              },
+              {
+                "label": "PF2E.TraitSweep",
+                "value": "sweep"
+              },
+              {
+                "label": "PF2E.TraitTrip",
+                "value": "trip",
+                "predicate": [
+                  "kinetic-knight:kinetic-whip"
+                ]
+              }
+            ],
+            "toggleable": true
+          }
+        ],
+        "slug": "weapon-infusion",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "infusion",
+            "kineticist"
+          ],
+          "rarity": "uncommon"
+        },
+        "level": {
+          "value": 1
+        },
+        "category": "class",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "free"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": [
+            {
+              "value": "Kinetic Knight"
+            }
+          ]
+        },
+        "location": null,
+        "selfEffect": {
+          "name": "Effect: Weapon Infusion (Kinetic Knight)",
+          "uuid": "Compendium.brasilis.class-options.Item.lZOXPL97AfIezdCY"
+        }
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "weapon-infusion-kinetic-knight"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
+        "lastModifiedBy": null
+      }
+    },
     {
       "_id": "IrCtK2O1sDKNAq5o",
       "name": "Kinetic Knight Dedication",
@@ -180,8 +300,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -400,8 +520,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -467,8 +587,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -539,8 +659,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -608,8 +728,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -678,8 +798,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -767,8 +887,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -834,8 +954,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -901,8 +1021,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -968,8 +1088,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -1035,8 +1155,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -1112,8 +1232,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -1179,8 +1299,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -1246,8 +1366,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -1323,8 +1443,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -1392,8 +1512,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -1465,8 +1585,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -1532,8 +1652,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -1605,8 +1725,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -1674,8 +1794,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -1744,8 +1864,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -1811,8 +1931,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -1895,8 +2015,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -1984,8 +2104,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -2065,8 +2185,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -2128,8 +2248,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -2198,8 +2318,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -2267,8 +2387,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -2340,8 +2460,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -2407,8 +2527,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -2470,8 +2590,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -2533,8 +2653,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -2601,8 +2721,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -2671,8 +2791,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -2734,8 +2854,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -2797,8 +2917,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -2865,8 +2985,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     }

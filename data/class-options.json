@@ -16,8 +16,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -37,8 +37,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -58,8 +58,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     }
@@ -77,7 +77,7 @@
       },
       "system": {
         "description": {
-          "value": "<p>While most kineticists channel elemental power from a safe distance, a kinetic knight wades directly into the thick of battle. Clad in heavy armor and wielding a blade of pure elemental energy alongside a warded shield, a kinetic knight trades ranged versatility for unmatched resilience and martial presence on the front lines.</p><p>If you select the Kinetic Knight class archetype, you must select @UUID[Compendium.brasilis.feats.Item.IrCtK2O1sDKNAq5o]{Kinetic Knight Dedication} as your 2nd-level class feat. You make the following adjustments to the kineticist class at 1st level:</p><ul><li><strong>Courtly:</strong> You become trained in Diplomacy. If you were already trained in Diplomacy (from your background or class, for example), you become trained in a skill of your choice.</li><li><strong>Armor Proficiencies:</strong> You become trained in medium armor.</li><li><strong>Elemental Blade:</strong> You gain the <strong>Weapon Infusion</strong> kineticist feat as a bonus feat, but you can use it only on melee Elemental Blasts. You lose the ability to make ranged Elemental Blasts; all of your Elemental Blasts are melee. Your melee Elemental Blasts count as melee weapon Strikes for the purposes of feats, activities, and other abilities that require or modify a Strike (though they still use your impulse attack modifier and damage).<br />When you use Weapon Infusion on a melee Elemental Blast, your elemental blade remains manifested in one of your hands until the start of your next turn, retaining the damage type and weapon traits you chose. While manifested, the blade counts as a one-handed melee weapon for the purposes of flanking, reactions, and feats. It doesn't prevent you from using that hand to Channel Elements or use impulses, though you cannot hold another item in that hand while the blade is manifested. You can dismiss the blade as a free action.</li></ul>"
+          "value": "<p>While most kineticists channel elemental power from a safe distance, a kinetic knight wades directly into the thick of battle. Clad in heavy armor and wielding a blade of pure elemental energy alongside a warded shield, a kinetic knight trades ranged versatility for unmatched resilience and martial presence on the front lines.</p><p>If you select the Kinetic Knight class archetype, you must select @UUID[Compendium.brasilis.feats.Item.IrCtK2O1sDKNAq5o]{Kinetic Knight Dedication} as your 2nd-level class feat. You make the following adjustments to the kineticist class at 1st level:</p><ul><li><strong>Courtly:</strong> You become trained in Diplomacy. If you were already trained in Diplomacy (from your background or class, for example), you become trained in a skill of your choice.</li><li><strong>Armor Proficiencies:</strong> You become trained in medium armor.</li><li><strong>Elemental Blade:</strong> You gain the @UUID[Compendium.brasilis.feats.Item.niHJs8bbKlFFZl5I]{Weapon Infusion (Kinetic Knight)} kineticist feat as a bonus feat, but you can use it only on melee Elemental Blasts. You lose the ability to make ranged Elemental Blasts; all of your Elemental Blasts are melee. Your melee Elemental Blasts count as melee weapon Strikes for the purposes of feats, activities, and other abilities that require or modify a Strike (though they still use your impulse attack modifier and damage).<br />When you use Weapon Infusion on a melee Elemental Blast, your elemental blade remains manifested in one of your hands until the start of your next turn, retaining the damage type and weapon traits you chose. While manifested, the blade counts as a one-handed melee weapon for the purposes of flanking, reactions, and feats. It doesn't prevent you from using that hand to Channel Elements or use impulses, though you cannot hold another item in that hand while the blade is manifested. You can dismiss the blade as a free action.</li></ul>"
         },
         "rules": [
           {
@@ -102,6 +102,11 @@
             "selector": "elemental-blast-attack-roll",
             "text": "Kinetic Knight Elemental Blasts are melee-only and count as melee weapon Strikes. When Weapon Infusion is used, your elemental blade remains manifested as a one-handed melee weapon until the start of your next turn.",
             "title": "Elemental Blade (Kinetic Knight)"
+          },
+          {
+            "flag": "kineticKnightWeaponInfusion",
+            "key": "GrantItem",
+            "uuid": "Compendium.brasilis.feats.Item.niHJs8bbKlFFZl5I"
           },
           {
             "flag": "kineticKnightDedication",
@@ -155,11 +160,8 @@
       "flags": {
         "brasilis": {
           "slug": "kinetic-knight-class-archetype",
-          "pendingGrants": [
-            {
-              "pack": "pf2e.feats-srd",
-              "slug": "weapon-infusion"
-            }
+          "removeGrants": [
+            "brasilisGrant_weapon-infusion"
           ]
         }
       },
@@ -169,8 +171,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -257,8 +259,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -437,8 +439,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -617,8 +619,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -671,8 +673,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -725,8 +727,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -778,8 +780,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -831,8 +833,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -939,8 +941,217 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "lZOXPL97AfIezdCY",
+      "name": "Effect: Weapon Infusion (Kinetic Knight)",
+      "type": "effect",
+      "img": "systems/pf2e/icons/actions/elemental-blast/weapon-infusion.webp",
+      "folder": "YMHskulgptDXETBr",
+      "sort": 150000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>Granted by @UUID[Compendium.brasilis.feats.Item.niHJs8bbKlFFZl5I]{Weapon Infusion (Kinetic Knight)}.</p><p>Your elemental blade remains manifested in one of your hands until the start of your next turn, allowing your melee Elemental Blasts to deal bludgeoning, piercing, or slashing damage and gain your chosen melee weapon trait (or two melee weapon traits if you have <em>Kinetic Whip</em>). While manifested, it counts as a one-handed melee weapon for flanking, reactions, and feats.</p>"
+        },
+        "rules": [
+          {
+            "key": "ActiveEffectLike",
+            "mode": "override",
+            "path": "flags.system.kineticist.elementalBlast.infusion",
+            "value": {
+              "damageTypes": [
+                "bludgeoning",
+                "piercing",
+                "slashing"
+              ]
+            }
+          },
+          {
+            "key": "ActiveEffectLike",
+            "merge": true,
+            "mode": "override",
+            "path": "flags.system.kineticist.elementalBlast.infusion",
+            "predicate": [
+              "weapon-infusion:melee:agile"
+            ],
+            "testDomains": [
+              "elemental-blast"
+            ],
+            "value": {
+              "traits": {
+                "melee": [
+                  "agile"
+                ]
+              }
+            }
+          },
+          {
+            "key": "ActiveEffectLike",
+            "merge": true,
+            "mode": "override",
+            "path": "flags.system.kineticist.elementalBlast.infusion",
+            "predicate": [
+              "weapon-infusion:melee:backswing"
+            ],
+            "testDomains": [
+              "elemental-blast"
+            ],
+            "value": {
+              "traits": {
+                "melee": [
+                  "backswing"
+                ]
+              }
+            }
+          },
+          {
+            "key": "ActiveEffectLike",
+            "merge": true,
+            "mode": "override",
+            "path": "flags.system.kineticist.elementalBlast.infusion",
+            "predicate": [
+              "weapon-infusion:melee:disarm"
+            ],
+            "testDomains": [
+              "elemental-blast"
+            ],
+            "value": {
+              "traits": {
+                "melee": [
+                  "disarm"
+                ]
+              }
+            }
+          },
+          {
+            "key": "ActiveEffectLike",
+            "merge": true,
+            "mode": "override",
+            "path": "flags.system.kineticist.elementalBlast.infusion",
+            "predicate": [
+              "weapon-infusion:melee:forceful"
+            ],
+            "testDomains": [
+              "elemental-blast"
+            ],
+            "value": {
+              "traits": {
+                "melee": [
+                  "forceful"
+                ]
+              }
+            }
+          },
+          {
+            "key": "ActiveEffectLike",
+            "merge": true,
+            "mode": "override",
+            "path": "flags.system.kineticist.elementalBlast.infusion",
+            "predicate": [
+              "weapon-infusion:melee:reach"
+            ],
+            "testDomains": [
+              "elemental-blast"
+            ],
+            "value": {
+              "traits": {
+                "melee": [
+                  "reach"
+                ]
+              }
+            }
+          },
+          {
+            "key": "ActiveEffectLike",
+            "merge": true,
+            "mode": "override",
+            "path": "flags.system.kineticist.elementalBlast.infusion",
+            "predicate": [
+              "weapon-infusion:melee:sweep"
+            ],
+            "testDomains": [
+              "elemental-blast"
+            ],
+            "value": {
+              "traits": {
+                "melee": [
+                  "sweep"
+                ]
+              }
+            }
+          },
+          {
+            "key": "ActiveEffectLike",
+            "merge": true,
+            "mode": "override",
+            "path": "flags.system.kineticist.elementalBlast.infusion",
+            "predicate": [
+              "weapon-infusion:melee:trip"
+            ],
+            "testDomains": [
+              "elemental-blast"
+            ],
+            "value": {
+              "traits": {
+                "melee": [
+                  "trip"
+                ]
+              }
+            }
+          }
+        ],
+        "slug": "effect-weapon-infusion",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": []
+        },
+        "level": {
+          "value": 1
+        },
+        "duration": {
+          "value": 1,
+          "unit": "rounds",
+          "expiry": "turn-start",
+          "sustained": false
+        },
+        "start": {
+          "value": 0,
+          "initiative": null
+        },
+        "tokenIcon": {
+          "show": true
+        },
+        "badge": null,
+        "context": null,
+        "unidentified": false
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "effect-weapon-infusion-kinetic-knight"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -1020,8 +1231,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -1101,8 +1312,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     },
@@ -1193,8 +1404,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.1",
-        "createdTime": 1798596334918,
-        "modifiedTime": 1798596334918,
+        "createdTime": 1798597297288,
+        "modifiedTime": 1798597297288,
         "lastModifiedBy": null
       }
     }
