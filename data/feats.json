@@ -1,0 +1,2778 @@
+{
+  "folders": [
+    {
+      "_id": "9FOhz9fiEITLccas",
+      "name": "Kinetic Knight",
+      "type": "Item",
+      "folder": null,
+      "sorting": "a",
+      "sort": 100000,
+      "color": "#7a2e1d",
+      "description": "",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "EdnKPnr3cSRECEgM",
+      "name": "Bladebound",
+      "type": "Item",
+      "folder": null,
+      "sorting": "a",
+      "sort": 200000,
+      "color": "#4a1f2d",
+      "description": "",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "gHuyWtDNCHcWCEtG",
+      "name": "Choir (Oracle)",
+      "type": "Item",
+      "folder": null,
+      "sorting": "a",
+      "sort": 300000,
+      "color": "#28556b",
+      "description": "",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "ZQBrCSEK7mP4P4Xw",
+      "name": "Dustbound (Ancestry)",
+      "type": "Item",
+      "folder": null,
+      "sorting": "a",
+      "sort": 400000,
+      "color": "#6e5a44",
+      "description": "",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    }
+  ],
+  "items": [
+    {
+      "_id": "IrCtK2O1sDKNAq5o",
+      "name": "Kinetic Knight Dedication",
+      "type": "feat",
+      "img": "icons/equipment/shield/heater-steel-worn.webp",
+      "folder": "9FOhz9fiEITLccas",
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>You have trained to fight in the vanguard, harmonizing heavy armor and a shield with your kinetic gate.</p><ul><li>You become trained in heavy armor. Whenever your proficiency rank in light armor increases, your proficiency rank in medium armor and heavy armor increases to the same rank.</li><li>You gain the <strong>Shield Block</strong> general feat.</li><li><strong>Elemental Bastion:</strong> You can use a hand wielding a shield to Channel Elements and use impulses as if that hand were free. Additionally, when you use <strong>Channel Elements</strong>, instead of making a 1-action Elemental Blast or using a 1-action stance impulse, you can <strong>Raise a Shield</strong>.</li></ul><p><strong>Special</strong> You can't select another dedication feat until you have gained two other feats from the kinetic knight archetype.</p>"
+        },
+        "rules": [
+          {
+            "key": "ActiveEffectLike",
+            "mode": "upgrade",
+            "path": "system.proficiencies.defenses.heavy.rank",
+            "value": 1
+          },
+          {
+            "key": "ActiveEffectLike",
+            "mode": "upgrade",
+            "path": "system.proficiencies.defenses.medium.rank",
+            "value": 2,
+            "predicate": [
+              {
+                "gte": [
+                  "self:level",
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "key": "ActiveEffectLike",
+            "mode": "upgrade",
+            "path": "system.proficiencies.defenses.heavy.rank",
+            "value": 2,
+            "predicate": [
+              {
+                "gte": [
+                  "self:level",
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "key": "ActiveEffectLike",
+            "mode": "upgrade",
+            "path": "system.proficiencies.defenses.medium.rank",
+            "value": 3,
+            "predicate": [
+              {
+                "gte": [
+                  "self:level",
+                  19
+                ]
+              }
+            ]
+          },
+          {
+            "key": "ActiveEffectLike",
+            "mode": "upgrade",
+            "path": "system.proficiencies.defenses.heavy.rank",
+            "value": 3,
+            "predicate": [
+              {
+                "gte": [
+                  "self:level",
+                  19
+                ]
+              }
+            ]
+          },
+          {
+            "key": "RollOption",
+            "domain": "all",
+            "option": "kinetic-knight:elemental-bastion"
+          }
+        ],
+        "slug": "kinetic-knight-dedication",
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "archetype",
+            "class",
+            "dedication"
+          ],
+          "rarity": "uncommon"
+        },
+        "level": {
+          "value": 2
+        },
+        "category": "class",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": [
+            {
+              "value": "Kinetic Knight class archetype"
+            }
+          ]
+        },
+        "location": null,
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        }
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "kinetic-knight-dedication",
+          "pendingGrants": [
+            {
+              "pack": "pf2e.feats-srd",
+              "slug": "shield-block"
+            }
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "ZfGvdu3qnsOUVTuW",
+      "name": "Kinetic Whip",
+      "type": "feat",
+      "img": "icons/weapons/misc/whip-red-yellow.webp",
+      "folder": "9FOhz9fiEITLccas",
+      "sort": 200000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>You can shape your elemental blade into a flexible, elongated, or hooked form capable of controlling the battlefield.</p><p>Add <code>disarm</code> and <code>trip</code> to the list of weapon traits you can choose when using Weapon Infusion on a melee Elemental Blast. When you use Weapon Infusion on a melee Elemental Blast, you can add <strong>two</strong> weapon traits from the list instead of one.</p><p>When you attempt an Athletics check to Disarm or Trip using your manifested elemental blade, you can apply the item bonus from your <em>gate attenuator</em> to the check, as if it were a weapon potency rune.</p>"
+        },
+        "rules": [
+          {
+            "key": "RollOption",
+            "domain": "all",
+            "option": "kinetic-knight:kinetic-whip"
+          },
+          {
+            "key": "RollOption",
+            "domain": "athletics",
+            "option": "kinetic-knight:elemental-blade-maneuver",
+            "label": "Using Manifested Elemental Blade (Gate Attenuator)",
+            "toggleable": true
+          }
+        ],
+        "slug": "kinetic-whip",
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "archetype"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 4
+        },
+        "category": "class",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": [
+            {
+              "value": "Kinetic Knight Dedication"
+            }
+          ]
+        },
+        "location": null,
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        }
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "kinetic-whip"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "xLE0Yisl7AwGbavH",
+      "name": "Reactive Blade",
+      "type": "feat",
+      "img": "icons/skills/melee/strike-sword-slashing-red.webp",
+      "folder": "9FOhz9fiEITLccas",
+      "sort": 300000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p><strong>Trigger</strong> A creature within your elemental blade's reach uses a manipulate action or a move action, makes a ranged attack, or leaves a square during a move action it's using.</p><p><strong>Requirements</strong> Your elemental blade is manifested.</p><hr /><p>You lash out at a foe that leaves an opening. Make a 1-action melee Elemental Blast against the triggering creature using your manifested elemental blade's current damage type and traits. If your attack is a critical hit and the trigger was a manipulate action, you disrupt that action. This Elemental Blast doesn't count toward your multiple attack penalty, and your multiple attack penalty doesn't apply to this attack.</p>"
+        },
+        "rules": [],
+        "slug": "reactive-blade",
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "archetype"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 6
+        },
+        "category": "class",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "reaction"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": [
+            {
+              "value": "Kinetic Knight Dedication"
+            }
+          ]
+        },
+        "location": null,
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        }
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "reactive-blade"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "3jjUgSLL2wYTHBoZ",
+      "name": "Knight's Resolve",
+      "type": "feat",
+      "img": "icons/magic/control/buff-strength-muscle-damage-orange.webp",
+      "folder": "9FOhz9fiEITLccas",
+      "sort": 400000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p><strong>Frequency</strong> once per 10 minutes</p><p><strong>Trigger</strong> You fail, but don't critically fail, a saving throw against a fear or mental effect.</p><hr /><p>You draw upon your elemental discipline to steady your nerves. Reroll the triggering saving throw and use the new result. If you are frightened, reduce your frightened value by 1.</p>"
+        },
+        "rules": [],
+        "slug": "knights-resolve",
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "archetype",
+            "fortune"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 6
+        },
+        "category": "class",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "reaction"
+        },
+        "actions": {
+          "value": null
+        },
+        "frequency": {
+          "max": 1,
+          "per": "PT10M"
+        },
+        "prerequisites": {
+          "value": [
+            {
+              "value": "Kinetic Knight Dedication"
+            }
+          ]
+        },
+        "location": null,
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        }
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "knights-resolve"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "J6dQmLlYELIecEcv",
+      "name": "Blade Rush",
+      "type": "feat",
+      "img": "icons/skills/movement/feet-winged-boots-glowing-yellow.webp",
+      "folder": "9FOhz9fiEITLccas",
+      "sort": 500000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p><strong>Requirements</strong> Your kinetic aura is active.</p><hr /><p>You surge across the battlefield in a burst of elemental momentum. Stride up to your Speed; during this movement, you ignore difficult terrain and your movement doesn't trigger reactions. At the end of this movement, make a melee Elemental Blast, adding your Constitution modifier to the damage roll as if it were a 2-action Elemental Blast. You can apply Weapon Infusion to this Elemental Blast.</p>"
+        },
+        "rules": [],
+        "slug": "blade-rush",
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "archetype",
+            "impulse",
+            "primal"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 8
+        },
+        "category": "class",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 2
+        },
+        "prerequisites": {
+          "value": [
+            {
+              "value": "Kinetic Knight Dedication"
+            }
+          ]
+        },
+        "location": null,
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        }
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "blade-rush"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "9iiWE2aTsfb4TXya",
+      "name": "Blade Whirlwind",
+      "type": "feat",
+      "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
+      "folder": "9FOhz9fiEITLccas",
+      "sort": 600000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p><strong>Requirements</strong> Your elemental blade is manifested.</p><hr /><p>You unleash a sweeping arc of elemental energy, striking every foe around you. Make a 1-action melee Elemental Blast against each enemy within your elemental blade's reach, using your manifested blade's current damage type and traits. Each attack counts toward your multiple attack penalty, but do not increase your penalty until you have made all your attacks.</p>"
+        },
+        "rules": [],
+        "slug": "blade-whirlwind",
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "archetype",
+            "impulse",
+            "overflow",
+            "primal"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 10
+        },
+        "category": "class",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 2
+        },
+        "prerequisites": {
+          "value": [
+            {
+              "value": "Kinetic Knight Dedication"
+            }
+          ]
+        },
+        "location": null,
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        }
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "blade-whirlwind"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "U9ORBusornIG9XdM",
+      "name": "Bladebound Dedication",
+      "type": "feat",
+      "img": "icons/weapons/swords/sword-runed-glowing.webp",
+      "folder": "EdnKPnr3cSRECEgM",
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>You forge an unbreakable pact with a sentient sword—your <strong>bound blade</strong>—awakening both martial grace and the latent bloodline magic sleeping within its steel.</p>\n<ul>\n<li><strong>Sword Proficiency:</strong> You become trained in all martial weapons in the <code>sword</code> weapon group. Whenever your highest proficiency rank in any weapon or unarmed attack increases, your proficiency rank in martial swords increases to the same rank. If you are already trained in all martial swords, you can instead choose one advanced weapon in the <code>sword</code> group as your bound blade; for the purpose of proficiency, you treat your bound blade as a martial weapon.</li>\n<li><strong>The Bound Blade:</strong> Choose one simple or martial sword (or your chosen advanced sword) to be your bound blade. It is a unique item that cannot be sold or permanently destroyed—if broken or reduced to 0 Hit Points, it reforms intact after 10 minutes. You can etch fundamental and property runes onto your bound blade normally, and you can absorb the runes from another sword into your bound blade during a 1-day downtime activity (using the normal costs and requirements of transferring runes). You gain @UUID[Compendium.brasilis.class-options.Item.98Hwrw5EYqPXnyVU]{Manifest Blade}.</li>\n<li><strong>Bloodline Legacy:</strong> Choose a <strong>sorcerer bloodline</strong> that reflects your bound blade's origin or nature. The magical tradition of all spells and magical abilities granted by this archetype matches your chosen bloodline's tradition (<code>arcane</code>, <code>divine</code>, <code>occult</code>, or <code>primal</code>). Choose <strong>Intelligence</strong>, <strong>Wisdom</strong>, or <strong>Charisma</strong> as your spellcasting attribute for this archetype.\n  <ul>\n    <li>You gain the <strong>initial bloodline spell</strong> of your chosen bloodline as a focus spell, and you gain a focus pool of 1 Focus Point (or increase your existing focus pool by 1, up to a maximum of 3). You can <strong>Refocus</strong> by communing with your bound blade.</li>\n    <li>You become trained in spell attack modifier and spell DC. At 10th level, your proficiency rank in spell attack modifier and spell DC increases to expert (if it isn't already higher), and at 18th level, it increases to master (if it isn't already higher).</li>\n    <li>Whenever you calculate your spell attack modifier, your spell DC, or your bound blade's familiar modifiers, you use the higher of your chosen spellcasting attribute modifier or your blade's <strong>Blade Mind</strong> modifier.</li>\n  </ul>\n</li>\n<li><strong>Blade Familiar &amp; Awakening:</strong> Your bound blade houses a growing intellect and counts as your <strong>familiar</strong> for the purposes of skills, senses, familiar abilities, and interactions with classes, feats, and archetypes (such as Witch, Wizard, Familiar Master, and Enhanced Familiar). If you already have a familiar, you can merge it into your bound blade, retaining any benefits granted by your class and combining any extra familiar abilities.\n  <ul>\n    <li><strong>Blade Form &amp; Spirit Form:</strong> By default, your familiar exists as your bound blade, sharing your space, unable to be targeted separately, and able to use only familiar abilities that do not require an independent mobile body. As a single action (<code>concentrate</code>), you can dismiss the physical blade to manifest its consciousness in <strong>Spirit Form</strong>—a Tiny spirit, spark, or shadow in an adjacent square following standard familiar rules. Using Manifest Blade (or dropping to 0 HP in Spirit Form) recalls it into blade form; if reduced to 0 HP in Spirit Form, the blade becomes dormant and loses familiar abilities until your next daily preparations.</li>\n    <li><strong>Stage 1 — Whispering (6th Level):</strong> Blade Mind <strong>+3</strong>; innate telepathy with you out to 30 feet; <strong>2 familiar abilities</strong>.</li>\n    <li><strong>Stage 2 — Lucid (10th Level):</strong> Blade Mind <strong>+4</strong>; fluent telepathy out to 100 feet and mental projection within 30 feet; <strong>3 familiar abilities</strong> (+1).</li>\n    <li><strong>Stage 3 — Sovereign (14th Level):</strong> Blade Mind <strong>+5</strong>; telepathy out to 1 mile; <strong>4 familiar abilities</strong> (+1).</li>\n  </ul>\n</li>\n</ul>\n<p><strong>Special</strong> You can't select another dedication feat until you have gained two other feats from the bladebound archetype.</p>"
+        },
+        "rules": [
+          {
+            "key": "RollOption",
+            "domain": "all",
+            "option": "archetype:bladebound"
+          },
+          {
+            "key": "ChoiceSet",
+            "prompt": "Bladebound Spellcasting Attribute",
+            "flag": "bladeboundAttribute",
+            "choices": [
+              {
+                "label": "PF2E.AbilityInt",
+                "value": "int"
+              },
+              {
+                "label": "PF2E.AbilityWis",
+                "value": "wis"
+              },
+              {
+                "label": "PF2E.AbilityCha",
+                "value": "cha"
+              }
+            ]
+          }
+        ],
+        "slug": "bladebound-dedication",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "archetype",
+            "dedication"
+          ],
+          "rarity": "uncommon"
+        },
+        "level": {
+          "value": 6
+        },
+        "category": "class",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "location": null
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "bladebound-dedication"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "8U1v3wvkbkebV4Pr",
+      "name": "Projected Blade",
+      "type": "feat",
+      "img": "icons/skills/melee/strike-sword-flying-blue.webp",
+      "folder": "EdnKPnr3cSRECEgM",
+      "sort": 200000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>You learn to hurl your bound blade along a ribbon of bloodline magic—or loose a razor-sharp projection of its edge—striking distant foes with your arcane will. You gain the @UUID[Compendium.brasilis.spells.Item.hSEnjyQc8PTAEeyC]{Projected Blade} cantrip, which belongs to your bound blade's magical tradition.</p>"
+        },
+        "rules": [],
+        "slug": "projected-blade-feat",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "archetype"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 8
+        },
+        "category": "class",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": [
+            {
+              "value": "Bladebound Dedication"
+            }
+          ]
+        },
+        "location": null
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "projected-blade-feat"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "orDTjqXhslV2vYgq",
+      "name": "Shifting Edge",
+      "type": "feat",
+      "img": "icons/magic/weapons/weapon-enchanted-glow-blue.webp",
+      "folder": "EdnKPnr3cSRECEgM",
+      "sort": 300000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>Your bound blade responds to thought faster than mortal steel, shifting its silhouette and elemental nature to match the battle.</p><ul><li><strong>Instant Manifestation:</strong> You can use <strong>Manifest Blade</strong> as a free action when you roll initiative or immediately before you make a Strike or Cast <em>projected blade</em>.</li><li><strong>Shape &amp; Attune:</strong> You gain the @UUID[Compendium.brasilis.class-options.Item.d3jmEeTkT9QvYyRn]{Shape &amp; Attune} action, letting you reshape your bound blade into any proficient sword or attune its damage type to <code>spirit</code> or your bloodline's energy type for 1 minute.</li></ul>"
+        },
+        "rules": [],
+        "slug": "shifting-edge",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "archetype"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 8
+        },
+        "category": "class",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": [
+            {
+              "value": "Bladebound Dedication"
+            }
+          ]
+        },
+        "location": null
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "shifting-edge"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "ZaEf3wCD8waGBAR5",
+      "name": "Soul-Siphon",
+      "type": "feat",
+      "img": "icons/magic/unholy/strike-beam-blood-red-purple.webp",
+      "folder": "EdnKPnr3cSRECEgM",
+      "sort": 400000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>Your bound blade drinks sparks of stolen vitality from fallen foes and channels them into you. Whenever you score a critical hit with your bound blade (including with <em>projected blade</em> or <em>Autonomous Blade</em>), or whenever you reduce a living or ensouled non-mindless creature (of a level at least equal to your level – 4) to 0 Hit Points with your bound blade, you gain <strong>temporary Hit Points</strong> equal to your level for 1 minute.</p><p>Additionally, <strong>once per day</strong>, when you reduce such a creature to 0 Hit Points with your bound blade, you can choose to regain <strong>1 Focus Point</strong> instead of gaining temporary Hit Points.</p>"
+        },
+        "rules": [],
+        "slug": "soul-siphon",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "archetype"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 8
+        },
+        "category": "class",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": [
+            {
+              "value": "Bladebound Dedication"
+            }
+          ]
+        },
+        "location": null
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "soul-siphon"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "lBsMgCWr46rBUX5s",
+      "name": "Advanced Bloodline Legacy",
+      "type": "feat",
+      "img": "icons/magic/symbols/runes-star-magenta.webp",
+      "folder": "EdnKPnr3cSRECEgM",
+      "sort": 500000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>The magic sealed inside your blade deepens. You gain the <strong>advanced bloodline spell</strong> of your bound blade's chosen bloodline. If you don't already have the maximum of 3 Focus Points, increase your focus pool by 1 Focus Point.</p>"
+        },
+        "rules": [],
+        "slug": "advanced-bloodline-legacy",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "archetype"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 10
+        },
+        "category": "class",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": [
+            {
+              "value": "Bladebound Dedication"
+            }
+          ]
+        },
+        "location": null
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "advanced-bloodline-legacy"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "dncIYA9YOaNRQReC",
+      "name": "Weight of Chains",
+      "type": "feat",
+      "img": "icons/magic/control/debuff-chains-shackle-movement-blue.webp",
+      "folder": "EdnKPnr3cSRECEgM",
+      "sort": 600000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>While manifested, your bound blade radiates a crushing, solemn gravity. You don't take the –4 penalty to Intimidation checks to <strong>Demoralize</strong> creatures that don't share a language with you, as your blade projects its oppressive presence directly into their minds.</p><p>You also gain the @UUID[Compendium.brasilis.class-options.Item.D1QEyY8B60J4QA6N]{Chaining Strike} activity.</p>"
+        },
+        "rules": [
+          {
+            "key": "Note",
+            "selector": "intimidation",
+            "predicate": [
+              "action:demoralize"
+            ],
+            "text": "While your bound blade is manifested, you do not take the –4 penalty to Demoralize creatures that don't share a language with you.",
+            "title": "Weight of Chains"
+          }
+        ],
+        "slug": "weight-of-chains",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "archetype"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 10
+        },
+        "category": "class",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": [
+            {
+              "value": "Bladebound Dedication"
+            }
+          ]
+        },
+        "location": null
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "weight-of-chains"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "rGiAWNmICFI2e7ex",
+      "name": "Spell-Drinking Parry",
+      "type": "feat",
+      "img": "icons/skills/melee/sword-shield-block-blue.webp",
+      "folder": "EdnKPnr3cSRECEgM",
+      "sort": 700000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p><strong>Trigger</strong> You are targeted by a spell or magical effect, or you are within the area of a spell or magical effect.</p><p><strong>Requirements</strong> You are wielding your bound blade.</p><hr /><p>You raise your bound blade to sever or drink incoming magic. You gain a <strong>+2 circumstance bonus</strong> to AC or to your saving throw against the triggering effect. If the triggering magical attack misses you, or if you critically succeed at your saving throw against the triggering effect, your blade absorbs the excess power: the next successful Strike, <em>projected blade</em>, or <em>Autonomous Blade</em> Strike you make before the end of your next turn deals an extra @Damage[(ternary(gte(@actor.level,16),3,2))d6[force]] or @Damage[(ternary(gte(@actor.level,16),3,2))d6[spirit]] damage (your choice; <code>2d6</code>, increasing to <code>3d6</code> at 16th level).</p>"
+        },
+        "rules": [],
+        "slug": "spell-drinking-parry",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "archetype"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 10
+        },
+        "category": "class",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "reaction"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": [
+            {
+              "value": "Bladebound Dedication"
+            }
+          ]
+        },
+        "location": null
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "spell-drinking-parry"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "Tary029hgiVzdT3D",
+      "name": "Two Minds, One Will",
+      "type": "feat",
+      "img": "icons/magic/perception/eye-ringed-glow-angry-teal.webp",
+      "folder": "EdnKPnr3cSRECEgM",
+      "sort": 800000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>Your bound blade's awakened intellect stands watch over your mind and helps shoulder the burden of magic.</p><ul><li><strong>Defiant Mind</strong> (Reaction, <code>fortune</code>) — <strong>Frequency</strong> once per 10 minutes; <strong>Trigger</strong> You fail, but don't critically fail, a Will saving throw against a <code>mental</code> effect; <strong>Requirements</strong> Your bound blade is manifested or within 30 feet of you. Reroll the triggering Will saving throw and use the new result.</li><li><strong>Shared Focus</strong> (Free Action) — <strong>Frequency</strong> once per turn; <strong>Requirements</strong> Your bound blade is manifested or in Spirit Form within 30 feet of you. Your bound blade <strong>Sustains</strong> a spell granted by this archetype on your behalf.</li></ul>"
+        },
+        "rules": [],
+        "slug": "two-minds-one-will",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "archetype"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 12
+        },
+        "category": "class",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": [
+            {
+              "value": "Bladebound Dedication"
+            }
+          ]
+        },
+        "location": null
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "two-minds-one-will"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "d1PZxDarie5fenLs",
+      "name": "Soul-Cutter",
+      "type": "feat",
+      "img": "icons/skills/melee/strike-blade-horned-purple.webp",
+      "folder": "EdnKPnr3cSRECEgM",
+      "sort": 900000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>Your bound blade slices past mundane matter to wound the spirit beneath. Your attacks with your bound blade (including <em>projected blade</em> and <em>Autonomous Blade</em>) ignore <strong>Hardness</strong> and resistances to physical damage (<code>bludgeoning</code>, <code>piercing</code>, <code>slashing</code>) up to an amount equal to half your level.</p><p>You also gain the @UUID[Compendium.brasilis.class-options.Item.pPz78Rc9uXcVABAm]{Sever Spirit} activity.</p>"
+        },
+        "rules": [
+          {
+            "key": "Note",
+            "selector": "strike-damage",
+            "predicate": [
+              "item:group:sword"
+            ],
+            "text": "Your bound blade ignores Hardness and physical resistances up to [[floor(@actor.level / 2)]].",
+            "title": "Soul-Cutter"
+          }
+        ],
+        "slug": "soul-cutter",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "archetype"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 12
+        },
+        "category": "class",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": [
+            {
+              "value": "Bladebound Dedication"
+            }
+          ]
+        },
+        "location": null
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "soul-cutter"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "npJB8qaGpOdmrNF1",
+      "name": "Unleash the Black Blade",
+      "type": "feat",
+      "img": "icons/magic/unholy/weapon-blade-purple.webp",
+      "folder": "EdnKPnr3cSRECEgM",
+      "sort": 1000000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p><strong>Requirements</strong> You are wielding your bound blade, and it is not currently unleashed. <em>(Gains your bound blade's tradition trait.)</em></p><hr /><p>You drop every mental restraint holding back your blade's hunger, letting dark smoke, spectral flame, or searing spirit-light bleed from its edge. Apply @UUID[Compendium.brasilis.class-options.Item.xKHjWkQbAQLGDOcL]{Effect: Unleash the Black Blade}. While unleashed:</p><ul><li>Your attacks with your bound blade (including <em>projected blade</em> and <em>Autonomous Blade</em>) deal an extra <strong>2d6 spirit or void damage</strong> (your choice when you activate this ability; increases to <strong>3d6</strong> at 18th level) and ignore resistances to that damage type.</li><li>Your bound blade's melee reach increases by <strong>5 feet</strong>, and the range of <em>projected blade</em> increases by <strong>30 feet</strong>.</li></ul><p><strong>The Toll:</strong> At the end of each of your turns while the blade is unleashed, it consumes <strong>1 Focus Point</strong>. If you have no Focus Points remaining, the blade feeds directly on your life force instead: you take <code>void</code> or <code>spirit</code> damage equal to your level (which ignores resistances and immunities) and become <em>drained 1</em> (or increase your <em>drained</em> value by 1).</p><p><strong>Sheathing the Hunger:</strong> You can attempt to rein in and end this state as a single action (<code>concentrate</code>). If any hostile creatures that you or your blade can perceive remain present, you must succeed at a @Check[will] saving throw against an easy DC for your level; on a failure, the blade's thirst overrides your restraint and it remains unleashed until the start of your next turn. This state ends automatically if you fall unconscious or if 1 minute passes with no hostile creatures present.</p>"
+        },
+        "rules": [],
+        "slug": "unleash-the-black-blade",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "archetype",
+            "concentrate",
+            "magical"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 14
+        },
+        "category": "class",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 1
+        },
+        "prerequisites": {
+          "value": [
+            {
+              "value": "Bladebound Dedication"
+            }
+          ]
+        },
+        "location": null
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "unleash-the-black-blade"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "jtIz1IlioliQ5oA7",
+      "name": "Autonomous Blade",
+      "type": "feat",
+      "img": "icons/skills/melee/sword-winged-holy-orange.webp",
+      "folder": "EdnKPnr3cSRECEgM",
+      "sort": 1100000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p><strong>Frequency</strong> once per 10 minutes</p><p><strong>Requirements</strong> You are wielding your bound blade. <em>(Gains your bound blade's tradition trait.)</em></p><hr /><p>You release your bound blade into the air, allowing its awakened intellect to fight independently for up to <strong>1 minute</strong> (or until you recall it using <strong>Manifest Blade</strong>).</p><p>While active, your bound blade floats through the battlefield with a <strong>Fly Speed of 30 feet</strong> and counts as an allied creature for the purpose of <strong>flanking</strong> enemies with you and your allies. It cannot be targeted directly by attacks, though an enemy can attempt to counteract <em>Autonomous Blade</em> (such as with <em>dispel magic</em> against your spell DC) to end the effect and return the sword to your hand.</p><p>When you <strong>Command a Minion</strong> (1 action), your bound blade gains 2 actions (or it gains 1 action automatically on your turn if it has the <em>Independent</em> familiar ability). For 1 action, your bound blade can <strong>Fly</strong> up to its Fly Speed or make a melee <strong>Strike</strong> against an adjacent creature using your <strong>bladebound spell attack modifier</strong> (your weapon's item bonus from potency runes doesn't apply). The Strike deals your bound blade's normal weapon damage (including <code>striking</code> and <code>property</code> runes), substituting your bladebound spellcasting attribute modifier (or <strong>Blade Mind</strong>, whichever is higher) in place of Strength, and counts toward your multiple attack penalty as normal.</p>"
+        },
+        "rules": [],
+        "slug": "autonomous-blade",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "archetype",
+            "concentrate",
+            "magical"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 14
+        },
+        "category": "class",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 1
+        },
+        "prerequisites": {
+          "value": [
+            {
+              "value": "Bladebound Dedication"
+            }
+          ]
+        },
+        "location": null,
+        "frequency": {
+          "max": 1,
+          "per": "PT10M"
+        }
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "autonomous-blade"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "WpPNgAzdHyBhD23x",
+      "name": "Greater Bloodline Legacy",
+      "type": "feat",
+      "img": "icons/magic/symbols/runes-star-pentagon-magenta.webp",
+      "folder": "EdnKPnr3cSRECEgM",
+      "sort": 1200000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>You unlock the deepest reservoir of magic bound within your sword. You gain the <strong>greater bloodline spell</strong> of your bound blade's chosen bloodline. If you don't already have the maximum of 3 Focus Points, increase your focus pool by 1 Focus Point.</p>"
+        },
+        "rules": [],
+        "slug": "greater-bloodline-legacy",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "archetype"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 16
+        },
+        "category": "class",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": [
+            {
+              "value": "Advanced Bloodline Legacy"
+            }
+          ]
+        },
+        "location": null
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "greater-bloodline-legacy"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "QHDwvOdrULmdzL6M",
+      "name": "Sovereign Strike",
+      "type": "feat",
+      "img": "icons/skills/melee/strike-sword-purple-yellow.webp",
+      "folder": "EdnKPnr3cSRECEgM",
+      "sort": 1300000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p><strong>Frequency</strong> once per 10 minutes</p><p><strong>Requirements</strong> You are wielding your bound blade. <em>(Gains your bound blade's tradition trait.)</em></p><hr /><p>You and your bound blade act in perfect synchrony, weaving steel and bloodline magic into a single cataclysmic stroke. Choose a <strong>bloodline focus spell</strong> granted by this archetype that takes 1 or 2 actions to Cast and either requires a spell attack roll, targets a single creature, or creates an area originating from you (such as a cone, line, or emanation), spending 1 Focus Point as normal.</p><p>Make a melee Strike with your bound blade (or Cast <em>projected blade</em>, if you have that feat). If the attack hits, the chosen bloodline spell is immediately unleashed through the wound:</p><ul><li>If the spell requires a spell attack roll, it uses the same degree of success as your Strike or <em>projected blade</em> attack.</li><li>If the spell allows a saving throw, affected targets attempt their saves against your <strong>spell DC</strong> as normal, and the primary target takes a <strong>–1 circumstance penalty</strong> to its save if your attack was a critical hit.</li><li>If your attack misses, the Focus Point is still expended; single-target spells are lost, while area spells still originate from your blade as normal.</li></ul>"
+        },
+        "rules": [],
+        "slug": "sovereign-strike",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "archetype",
+            "concentrate",
+            "magical"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 18
+        },
+        "category": "class",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 3
+        },
+        "prerequisites": {
+          "value": [
+            {
+              "value": "Bladebound Dedication"
+            }
+          ]
+        },
+        "location": null,
+        "frequency": {
+          "max": 1,
+          "per": "PT10M"
+        }
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "sovereign-strike"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "QhxeqdTqU7PxlI2C",
+      "name": "Borrowed Mastery",
+      "type": "feat",
+      "img": "icons/magic/perception/hand-eye-pink.webp",
+      "folder": "gHuyWtDNCHcWCEtG",
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>You reach into the shared mind of your companions to borrow their expertise. Choose one willing ally within 60 feet and one skill in which they have a higher proficiency rank than you. Until the end of your next turn, you can use that ally's proficiency rank for checks with that skill.</p>"
+        },
+        "rules": [],
+        "slug": "borrowed-mastery",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "cursebound",
+            "mental",
+            "oracle"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 1
+        },
+        "category": "class",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 1
+        },
+        "prerequisites": {
+          "value": [
+            {
+              "value": "Choir mystery"
+            }
+          ]
+        },
+        "location": null
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "borrowed-mastery"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "gQhUx5zVdQQBDDsn",
+      "name": "Empathic Shield",
+      "type": "feat",
+      "img": "icons/magic/defensive/shield-barrier-glowing-blue.webp",
+      "folder": "gHuyWtDNCHcWCEtG",
+      "sort": 200000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p><strong>Trigger</strong> A willing ally within your telepathy range fails, but doesn't critically fail, a Will saving throw.</p><hr /><p>You steady your companion's mind with the calm weight of the Choir. The triggering ally rerolls the Will saving throw, using your Will modifier instead of their own, and uses the new result.</p>"
+        },
+        "rules": [],
+        "slug": "empathic-shield",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "cursebound",
+            "fortune",
+            "mental",
+            "oracle"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 4
+        },
+        "category": "class",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "reaction"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": [
+            {
+              "value": "Choir mystery"
+            }
+          ]
+        },
+        "location": null
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "empathic-shield"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "hAlTHuHfXn6eW7nf",
+      "name": "Collapse into Dust",
+      "type": "feat",
+      "img": "icons/magic/death/skull-sand-brown.webp",
+      "folder": "ZQBrCSEK7mP4P4Xw",
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p><strong>Frequency</strong> once per 10 minutes</p><p><strong>Trigger</strong> A creature hits you with a melee or ranged Strike dealing physical damage, or attempts to <em>Grapple</em>, <em>Shove</em>, or <em>Trip</em> you.</p><hr /><p>You abruptly let your body fall apart into a dry heap of loose bones and ash beneath the blow. You fall <em>prone</em> in your space, ignore any forced movement or <em>grabbed</em> condition from the triggering effect, and gain <strong>resistance to physical damage</strong> equal to <strong>2 + half your level</strong> ([[2 + floor(@actor.level / 2)]]) against the triggering attack. You can stand back up using the <strong>Stand</strong> action as normal, knitting your bones back together.</p>"
+        },
+        "rules": [],
+        "slug": "collapse-into-dust",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "dustbound"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 1
+        },
+        "category": "ancestry",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "reaction"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "location": null,
+        "frequency": {
+          "max": 1,
+          "per": "PT10M"
+        }
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "collapse-into-dust"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "l2RDVushT74vGnAx",
+      "name": "Flint & Obsidian Familiarity",
+      "type": "feat",
+      "img": "icons/weapons/daggers/dagger-curved-obsidian.webp",
+      "folder": "ZQBrCSEK7mP4P4Xw",
+      "sort": 200000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>You were trained in the traditional stone and obsidian weapons of your ancient clans. You gain access to and proficiency with the <code>falchion</code>, <code>greatsword</code>, <code>hatchet</code>, <code>kukri</code>, and <code>spear</code> (for the purpose of proficiency, you treat any martial weapons among these as simple weapons, and any advanced stone or obsidian weapons approved by your GM as martial weapons). At 5th level, whenever you get a critical hit with one of these weapons, you get its critical specialization effect. Additionally, during a 10-minute exploration activity, you can knap raw flint, obsidian, or bone to repair a broken stone weapon or fashion an improvised simple piercing or slashing weapon.</p>"
+        },
+        "rules": [
+          {
+            "key": "CriticalSpecialization",
+            "predicate": [
+              {
+                "gte": [
+                  "self:level",
+                  5
+                ]
+              },
+              {
+                "or": [
+                  "item:base:falchion",
+                  "item:base:greatsword",
+                  "item:base:hatchet",
+                  "item:base:kukri",
+                  "item:base:spear"
+                ]
+              }
+            ]
+          }
+        ],
+        "slug": "flint-and-obsidian-familiarity",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "dustbound"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 1
+        },
+        "category": "ancestry",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "location": null
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "flint-and-obsidian-familiarity"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "9onvg2UMxhRvJlDz",
+      "name": "Weight of Millennia",
+      "type": "feat",
+      "img": "icons/magic/earth/construct-stone-long-arms.webp",
+      "folder": "ZQBrCSEK7mP4P4Xw",
+      "sort": 300000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>Centuries of dry eternity have dulled mortal passions and panic within you. You gain a <strong>+1 circumstance bonus</strong> to saving throws against <code>emotion</code> and <code>fear</code> effects. When you roll a success on a saving throw against a <code>fear</code> effect, you get a critical success instead.</p>"
+        },
+        "rules": [
+          {
+            "key": "FlatModifier",
+            "selector": "saving-throw",
+            "value": 1,
+            "type": "circumstance",
+            "predicate": [
+              {
+                "or": [
+                  "item:trait:emotion",
+                  "item:trait:fear"
+                ]
+              }
+            ],
+            "label": "Weight of Millennia"
+          },
+          {
+            "key": "AdjustDegreeOfSuccess",
+            "selector": "saving-throw",
+            "adjustment": {
+              "success": "one-degree-better"
+            },
+            "predicate": [
+              "item:trait:fear"
+            ]
+          }
+        ],
+        "slug": "weight-of-millennia",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "dustbound"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 1
+        },
+        "category": "ancestry",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "location": null
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "weight-of-millennia"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "EDZs0b1Wj0oycGmO",
+      "name": "Still as Stone",
+      "type": "feat",
+      "img": "icons/magic/earth/barrier-stone-brown-green.webp",
+      "folder": "ZQBrCSEK7mP4P4Xw",
+      "sort": 400000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>You can sink into absolute stillness, indistinguishable from an ancient mummy, weathered skeleton, or wind-carved rock. You gain a <strong>+2 circumstance bonus</strong> to Stealth checks to Hide and Deception checks to Impersonate an inert corpse or statue without needing a disguise kit.</p>"
+        },
+        "rules": [
+          {
+            "key": "Note",
+            "selector": [
+              "stealth",
+              "deception"
+            ],
+            "predicate": [
+              {
+                "or": [
+                  "action:hide",
+                  "action:impersonate"
+                ]
+              }
+            ],
+            "text": "You gain a +2 circumstance bonus to Hide or Impersonate an inert corpse or statue without needing a disguise kit.",
+            "title": "Still as Stone"
+          }
+        ],
+        "slug": "still-as-stone",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "dustbound"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 1
+        },
+        "category": "ancestry",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "location": null
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "still-as-stone"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "cfqKCFViapnVvRNw",
+      "name": "Embers of the Ritual",
+      "type": "feat",
+      "img": "icons/magic/fire/flame-burning-embers-yellow.webp",
+      "folder": "ZQBrCSEK7mP4P4Xw",
+      "sort": 500000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>A spark of the dry, smokeless fire that sealed your people's vow still smolders in your marrow. Choose either <em>ignition</em> or <em>telekinetic projectile</em> (hurling knapped flint shards or dry bone splinters); you can cast the chosen spell as a primal or arcane innate cantrip at will (using your Wisdom or Charisma modifier, whichever is higher).</p>"
+        },
+        "rules": [],
+        "slug": "embers-of-the-ritual",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "dustbound"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 1
+        },
+        "category": "ancestry",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "location": null
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "embers-of-the-ritual"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "D8zny0oyKIDbbJIT",
+      "name": "Dust Step",
+      "type": "feat",
+      "img": "icons/magic/air/wind-tornado-funnel-gray.webp",
+      "folder": "ZQBrCSEK7mP4P4Xw",
+      "sort": 600000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p><strong>Frequency</strong> once per 10 minutes</p><hr /><p>You briefly dissolve into a dry whirlwind of bone-dust and ash, drifting swiftly across the ground before reassembling. Stride up to your Speed; during this movement, you ignore difficult terrain, can pass through openings at least 1 inch wide, can move through enemies' spaces (though you can't end your movement in an occupied space), and your movement doesn't trigger reactions.</p>"
+        },
+        "rules": [],
+        "slug": "dust-step",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "air",
+            "concentrate",
+            "dustbound",
+            "magical"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 5
+        },
+        "category": "ancestry",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 2
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "location": null,
+        "frequency": {
+          "max": 1,
+          "per": "PT10M"
+        }
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "dust-step"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "CtQ2hSK3it5dInsZ",
+      "name": "Remake the Frame",
+      "type": "feat",
+      "img": "icons/magic/death/bones-crossed-grey.webp",
+      "folder": "ZQBrCSEK7mP4P4Xw",
+      "sort": 700000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p><strong>Frequency</strong> once per day</p><hr /><p>You draw scattered ash, bone splinters, and dust back into your body to knit fractures and close gaps in your frame. You regain @Damage[(max(2,floor((@actor.level-1)/2)))d8[healing]] Hit Points (regardless of whether you have Void Healing), and any dislocated or severed limbs within 10 feet snap cleanly back into place.</p><p>At 7th level, and every 2 levels thereafter, the healing increases by <code>1d8</code> (<code>3d8</code> at 7th, <code>4d8</code> at 9th, <code>5d8</code> at 11th, <code>6d8</code> at 13th, <code>7d8</code> at 15th, <code>8d8</code> at 17th, and <code>9d8</code> at 19th).</p>"
+        },
+        "rules": [],
+        "slug": "remake-the-frame",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "concentrate",
+            "dustbound",
+            "healing"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 5
+        },
+        "category": "ancestry",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 2
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "location": null,
+        "frequency": {
+          "max": 1,
+          "per": "day"
+        }
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "remake-the-frame"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "3u2hbEbsB8E2qXt2",
+      "name": "Shattered Obsidian",
+      "type": "feat",
+      "img": "icons/skills/wounds/blood-drops-crime-red.webp",
+      "folder": "ZQBrCSEK7mP4P4Xw",
+      "sort": 800000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>You know how to twist a chipped stone blade or jagged bone edge inside a wound so splinters break off in the target's flesh. Whenever you score a critical hit with a slashing or piercing weapon made of flint, obsidian, or stone (or with a bone unarmed attack), the target takes @Damage[(ternary(gte(@actor.level,13),2,1))d6[bleed]] persistent bleed damage (<code>2d6</code> at 13th level).</p>"
+        },
+        "rules": [
+          {
+            "key": "Note",
+            "selector": "strike-damage",
+            "outcome": [
+              "criticalSuccess"
+            ],
+            "text": "If attacking with a slashing/piercing flint, obsidian, or stone weapon (or bone unarmed attack), the target takes @Damage[(ternary(gte(@actor.level,13),2,1))d6[bleed]] persistent bleed damage.",
+            "title": "Shattered Obsidian"
+          }
+        ],
+        "slug": "shattered-obsidian",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "dustbound"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 5
+        },
+        "category": "ancestry",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "location": null
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "shattered-obsidian"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "jSmPA74iTcvLqZPV",
+      "name": "Echoes of the First Age",
+      "type": "feat",
+      "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+      "folder": "ZQBrCSEK7mP4P4Xw",
+      "sort": 900000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p><strong>Frequency</strong> once per day</p><hr /><p>You reach into the worn, overlapping memories of millennia past to recall forgotten lore. Attempt a <strong>Recall Knowledge</strong> check using any skill; if you are untrained in that skill, you can add your level as your proficiency bonus for this check. If you are already trained or better in that skill, you instead gain a <strong>+1 circumstance bonus</strong> to the check.</p>"
+        },
+        "rules": [],
+        "slug": "echoes-of-the-first-age",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "dustbound"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 5
+        },
+        "category": "ancestry",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "location": null,
+        "frequency": {
+          "max": 1,
+          "per": "day"
+        }
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "echoes-of-the-first-age"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "RXHv7BIRUIHJIAhY",
+      "name": "Tellann Drift",
+      "type": "feat",
+      "img": "icons/magic/air/fog-gas-smoke-dense-gray.webp",
+      "folder": "ZQBrCSEK7mP4P4Xw",
+      "sort": 1000000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>You master the ancient technique of surrendering your body entirely to the mountain winds. You can cast 4th-rank <em>vapor form</em> as a primal innate spell <strong>once per day</strong>, except that instead of damp mist, you dissolve into a swirling cloud of dry dust and ash.</p>"
+        },
+        "rules": [],
+        "slug": "tellann-drift",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "dustbound"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 9
+        },
+        "category": "ancestry",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "location": null
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "tellann-drift"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "veo08polYO1vKlEi",
+      "name": "Bonecaster's Form",
+      "type": "feat",
+      "img": "icons/creatures/mammals/wolf-howl-moon-gray.webp",
+      "folder": "ZQBrCSEK7mP4P4Xw",
+      "sort": 1100000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>Like the elder bonecasters of your clans, you can rearrange your dry bones and wind-parched sinew into the terrifying silhouette of an ancient predator. You can cast <em>animal form</em> as a primal innate spell <strong>once per day</strong>, heightened to half your level rounded up. Your battle form appears as a desiccated, skeletal, or mummified mountain or primeval beast.</p>"
+        },
+        "rules": [],
+        "slug": "bonecasters-form",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "dustbound"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 9
+        },
+        "category": "ancestry",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "location": null
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "bonecasters-form"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "RpazZhdqAbP97qGW",
+      "name": "Dry Vow's Defiance",
+      "type": "feat",
+      "img": "icons/magic/defensive/armor-stone-skin.webp",
+      "folder": "ZQBrCSEK7mP4P4Xw",
+      "sort": 1200000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p><strong>Frequency</strong> once per day</p><p><strong>Trigger</strong> You fail, but don't critically fail, a saving throw against a <code>cold</code>, <code>emotion</code>, or <code>mental</code> effect, or an effect that attempts to control or command undead.</p><hr /><p>The stubborn eternity of the Ritual refuses to yield your body or will to another master. Reroll the triggering saving throw and use the new result.</p>"
+        },
+        "rules": [],
+        "slug": "dry-vows-defiance",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "dustbound",
+            "fortune"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 9
+        },
+        "category": "ancestry",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "reaction"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "location": null,
+        "frequency": {
+          "max": 1,
+          "per": "day"
+        }
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "dry-vows-defiance"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "ni7UE9zIJCX7XRWL",
+      "name": "Storm of Ash and Bone",
+      "type": "feat",
+      "img": "icons/magic/air/wind-vortex-gray.webp",
+      "folder": "ZQBrCSEK7mP4P4Xw",
+      "sort": 1300000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p><strong>Frequency</strong> once per hour</p><hr /><p>You violently burst apart into a razor-sharp gale of bone-dust, ash, and flint splinters, tearing through everyone around you before reforming elsewhere in the cloud. Each creature in a <strong>15-foot emanation</strong> takes @Damage[(ternary(gte(@actor.level,17),8,6))d6[slashing]] or @Damage[(ternary(gte(@actor.level,17),8,6))d6[void]] damage (your choice; <code>6d6</code>, increasing to <code>8d6</code> at 17th level) with a @Check[reflex|against:class-spell|basic] save against the higher of your class DC or spell DC. A creature that fails its save is also <em>dazzled</em> until the start of your next turn by stinging dust. Immediately after resolving the damage, you reassemble in any unoccupied space within the emanation.</p>"
+        },
+        "rules": [],
+        "slug": "storm-of-ash-and-bone",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "air",
+            "concentrate",
+            "dustbound",
+            "magical"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 13
+        },
+        "category": "ancestry",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 2
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "location": null,
+        "frequency": {
+          "max": 1,
+          "per": "PT1H"
+        }
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "storm-of-ash-and-bone"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "C5cyrkpiNtwXkfwN",
+      "name": "Ash Translocation",
+      "type": "feat",
+      "img": "icons/magic/movement/portal-vortex-orange.webp",
+      "folder": "ZQBrCSEK7mP4P4Xw",
+      "sort": 1400000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>You can vanish into dust and ride an unseen gust to appear behind your enemies in a heartbeat. You can cast 4th-rank <em>translocate</em> as a primal innate spell <strong>once per hour</strong>, visually dissolving into dry mountain ash and coalescing at your destination.</p>"
+        },
+        "rules": [],
+        "slug": "ash-translocation",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "dustbound"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 13
+        },
+        "category": "ancestry",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "location": null
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "ash-translocation"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "DKfgH7o014948tPP",
+      "name": "March of the Dust Host",
+      "type": "feat",
+      "img": "icons/magic/air/air-burst-spiral-large-gray.webp",
+      "folder": "ZQBrCSEK7mP4P4Xw",
+      "sort": 1500000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>You call upon the high gales of the cordillera, dissolving yourself and your companions into a howling current of dry dust capable of crossing mountain ranges and continents. You can cast 8th-rank <em>wind walk</em> as a primal innate spell <strong>once per day</strong>.</p>"
+        },
+        "rules": [],
+        "slug": "march-of-the-dust-host",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "dustbound"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 17
+        },
+        "category": "ancestry",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "location": null
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "march-of-the-dust-host"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "wYNpt5HoV3ObywKw",
+      "name": "Unending Vow",
+      "type": "feat",
+      "img": "icons/magic/death/undead-skeleton-fire-green.webp",
+      "folder": "ZQBrCSEK7mP4P4Xw",
+      "sort": 1600000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p><strong>Frequency</strong> once per day</p><p><strong>Trigger</strong> Damage would reduce you to 0 Hit Points.</p><hr /><p>Even when mortal flesh and steel would shatter, your ancient vow refuses to let you fall. Instead of being reduced to 0 Hit Points, you remain standing with <strong>Hit Points equal to twice your level</strong> ([[@actor.level * 2]]), immediately end any <em>frightened</em> or <em>stunned</em> conditions affecting you, and become <em>quickened 1</em> until the end of your next turn (you can use the extra action only to Stride or Strike).</p>"
+        },
+        "rules": [],
+        "slug": "unending-vow",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "concentrate",
+            "dustbound"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 17
+        },
+        "category": "ancestry",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "free"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "location": null,
+        "frequency": {
+          "max": 1,
+          "per": "day"
+        }
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "unending-vow"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "brasilis",
+  "title": "Brasilis (PF2e Remaster)",
+  "description": "Conteúdo homebrew oficial do cenário de RPG Brasilis para Pathfinder 2e (Remaster): Ancestralidade Dustbound, Arquétipos Kinetic Knight e Bladebound, Mistério de Oráculo Choir, Linhagens de Feiticeiro Nanite e Starsoul, e as 11 Divindades do cenário — organizados em compêndios nativos prontos para uso.",
+  "version": "1.0.0",
+  "url": "https://github.com/cirovisk/brasilis",
+  "manifest": "https://github.com/cirovisk/brasilis/releases/latest/download/module.json",
+  "download": "https://github.com/cirovisk/brasilis/releases/download/v1.0.0/brasilis.zip",
+  "authors": [
+    {
+      "name": "Cenário Brasilis"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14.371"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "pf2e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "7.0.0",
+          "verified": "8.7.1"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/brasilis.mjs"
+  ],
+  "packs": [
+    {
+      "name": "ancestries-and-heritages",
+      "label": "Brasilis: Ancestries & Heritages",
+      "path": "packs/ancestries-and-heritages",
+      "type": "Item",
+      "system": "pf2e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "class-options",
+      "label": "Brasilis: Archetypes & Subclasses",
+      "path": "packs/class-options",
+      "type": "Item",
+      "system": "pf2e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "feats",
+      "label": "Brasilis: Feats",
+      "path": "packs/feats",
+      "type": "Item",
+      "system": "pf2e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "spells",
+      "label": "Brasilis: Spells",
+      "path": "packs/spells",
+      "type": "Item",
+      "system": "pf2e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "deities",
+      "label": "Brasilis: Deities",
+      "path": "packs/deities",
+      "type": "Item",
+      "system": "pf2e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Brasilis",
+      "sorting": "m",
+      "color": "#1f4d36",
+      "packs": [
+        "ancestries-and-heritages",
+        "class-options",
+        "feats",
+        "spells",
+        "deities"
+      ]
+    }
+  ]
+}

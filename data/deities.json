@@ -1,0 +1,1142 @@
+{
+  "folders": [],
+  "items": [
+    {
+      "_id": "QlZH9VcQbZXJ1sAe",
+      "name": "Araguar",
+      "type": "deity",
+      "img": "modules/brasilis/assets/simbolo-araguar.png",
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p><em>O Devorador do Dia, A Onça do Eclipse, A Última Mordida</em></p>\n<p>Quando o sol escurece fora de hora e um frio súbito paralisa os campos, os astrólogos não falam em alinhamentos celestes — eles baixam os olhos e sussurram que Araguar cravou os dentes no céu outra vez. Nos mitos mais antigos, Araguar é a colossal onça celeste de pelagem azul-noturna salpicada de estrelas frias que persegue incessantemente o sol de Medhreg e a lua pálida através do firmamento. Cada eclipse é uma mordida real, uma cicatriz de sombra que só recua quando os tambores dos mortais, o ferro e as preces da Lei conseguem afugentar a fera por mais alguns anos.</p>\n<p>Araguar não deseja governar impérios como Oritan, nem cobrar tributos eternos como Ghamor, nem moldar uma nova espécie como Torogai. Seu propósito é mais antigo e mais definitivo: encerrar o dia, apagar os astros e devolver o mundo inteiro à quietude gelada anterior à primeira luz. Seus cultistas — astrólogos niilistas, flagelantes da penumbra, caçadores noturnos e desesperados que enxergam a existência como uma ferida que nunca cicatriza — reúnem-se em observatórios arruinados e clareiras negras para enfraquecer as barreiras do céu e apressar a Última Mordida.</p>\n<p>É o único Senhor do Caos que desperta temor sincero até nos outros deuses do Caos. Se Araguar finalmente devorar o sol inteiro, não restará mar para Ghamor, plateia para Kishpur nem devedores para Oritan. Ainda assim, a cada século os eclipses duram alguns instantes a mais — e os cães uivam para o céu vazio sabendo que o predador lá em cima nunca se cansa de caçar.</p>\n<p><strong>Areas of Concern</strong> Eclipses, fim dos tempos, noite eterna, frio cósmico, predação celeste, profecias apocalípticas, extinção da luz, desolação</p><p><strong>Edicts</strong> Sabotar monumentos, ritos e templos solares; anunciar os sinais do fim dos tempos e celebrar cada eclipse com oferendas noturnas; caçar sob a escuridão; acelerar a ruína das obras que tentam desafiar o tempo.</p><p><strong>Anathema</strong> Restaurar a luz solar em um local tomado pela sombra sagrada de Araguar; adiar ou impedir um presságio do eclipse; erguer santuários de esperança eterna ou servir à luz de Medhreg.</p>\n<hr /><h2>Divine Intercession</h2>\n<h3>Bênçãos</h3><ul><li><strong>Bênção Menor (<em>Olhos da Penumbra</em>):</strong> Você recebe visão no escuro (ou aumenta o alcance de sua visão no escuro existente em 9 m) e, uma vez por dia, ao realizar um teste de Furtividade ou Ocultismo durante a noite ou em áreas de escuridão, pode rolar duas vezes e ficar com o melhor resultado.</li><li><strong>Bênção Moderada (<em>Bote do Eclipse</em>):</strong> Sua presença drena o calor e a luz ao redor. Você recebe resistência a frio igual à metade do seu nível (mínimo 3), reduz em um passo a iluminação de fontes não-mágicas num raio de 4,5 m ao seu redor quando desejar e seus ataques corpo a corpo contra criaturas em luz fraca ou escuridão causam <code>1d4</code> de dano de frio adicional.</li><li><strong>Bênção Maior (<em>Presas do Firmamento</em>):</strong> Você se torna arauto vivo da Última Mordida. Recebe resistência 10 a frio e a dano de vazio (<em>void</em>), ignora escuridão mágica como se possuísse visão no escuro maior e, uma vez por dia, pode conjurar <em>Explosão de Eclipse</em> (<code>Eclipse Burst</code>) como magia inata divina de 7º círculo. Durante um eclipse real, todas as suas magias divinas e ataques ganham um bônus de estado de +1 nas jogadas de ataque e CDs.</li></ul>\n<h3>Maldições</h3><ul><li><strong>Maldição Menor (<em>Sombra Faminta</em>):</strong> Sua própria sombra parece esticar-se com forma felina e devorar a luz das tochas perto de você. Você sente um frio constante nos ossos, sofre –1 de penalidade de estado em testes de Fortitude contra frio e em testes de Diplomacia sob luz solar direta.</li><li><strong>Maldição Moderada (<em>Cicatriz da Luz</em>):</strong> O sol torna-se insuportável e a noite hostil. Sob luz solar direta você fica <em>Ofuscado</em> (<em>Dazzled</em>), enquanto no escuro sofre –2 de penalidade de estado em salvamentos contra efeitos de <em>medo</em> e <em>frio</em>, ouvindo o rosnado grave de uma fera acima das nuvens.</li><li><strong>Maldição Maior (<em>Marcado para a Última Mordida</em>):</strong> As estrelas recusam-se a guiá-lo e o frio do vazio infiltra-se em sua carne. Você ganha fraqueza 5 a frio e a vazio (<em>void</em>), nenhuma magia de luz ou calor consegue aquecê-lo plenamente, seus sonhos são consumidos por céus sangrando e predadores noturnos sentem um impulso selvagem de caçá-lo sob a lua nova.</li></ul>\n<hr /><h2>Forma de Avatar (10º círculo)</h2>\n<ul><li><strong>Deslocamento:</strong> 21 m (<em>70 feet</em>), Voo 21 m (<em>70 feet</em>); uma onça titânica de pelagem azul-noturna e constelações frias que apaga toda luz não-mágica num raio de 18 m.</li><li><strong>Corpo a Corpo</strong> (<code>1 ação</code>) Mordida do Eclipse (<em>alcance 4,5 m, agarrar, mortal d12</em>), <strong>Dano</strong> <code>6d8+6</code> perfurante + <code>1d6</code> de frio persistente e <code>1d6</code> de vazio (<em>void</em>) persistente.</li><li><strong>À Distância</strong> (<code>1 ação</code>) Garra Estelar (<em>incremento de alcance 36 m</em>), <strong>Dano</strong> <code>6d6+3</code> de frio (o alvo fica <em>Ofuscado</em> por sombras por 1 rodada).</li></ul>\n<section class=\"secret\" id=\"secret-araguar\"><h3>Notas de Mestre</h3><p>Araguar é o horizonte apocalíptico do cenário — o tipo de ameaça que raramente age diretamente em níveis baixos, mas cuja sombra paira sobre o calendário inteiro. Uma campanha inteira pode girar em torno de um eclipse prolongado previsto para daqui a um ano, forçando facções normalmente inimigas (como clérigos de Medhreg, espiões de Nyrgath e até mercadores de Oritan) a uma aliança tensa para impedir que um culto de Araguar complete o ritual da Última Mordida.</p></section>"
+        },
+        "rules": [],
+        "slug": "araguar",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "category": "deity",
+        "sanctification": {
+          "modal": "must",
+          "what": [
+            "unholy"
+          ]
+        },
+        "domains": {
+          "primary": [
+            "darkness",
+            "cold",
+            "destruction",
+            "star"
+          ],
+          "alternate": [
+            "moon",
+            "nightmare",
+            "void",
+            "fate"
+          ]
+        },
+        "font": [
+          "harm"
+        ],
+        "attribute": [
+          "str",
+          "wis"
+        ],
+        "skill": [
+          "occultism"
+        ],
+        "weapons": [
+          "claw",
+          "tekko-kagi",
+          "khopesh"
+        ],
+        "spells": {}
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "araguar",
+          "grantedSpells": {
+            "1": "Jump",
+            "2": "Blur",
+            "3": "Paralyze",
+            "4": "Nightmare",
+            "5": "Howling Blizzard",
+            "6": "Vampiric Exsanguination",
+            "7": "Eclipse Burst",
+            "8": "Polar Ray",
+            "9": "Falling Stars"
+          },
+          "rawDomains": {
+            "primary": [
+              "darkness",
+              "cold",
+              "destruction",
+              "star"
+            ],
+            "alternate": [
+              "moon",
+              "nightmare",
+              "void",
+              "fate"
+            ]
+          },
+          "rawWeapons": [
+            "claw",
+            "tekko-kagi",
+            "khopesh"
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "RAbXIXUSVPUDK2cb",
+      "name": "Dharun",
+      "type": "deity",
+      "img": "modules/brasilis/assets/simbolo-dharun.png",
+      "folder": null,
+      "sort": 200000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p><em>O Devorador de Culpa, O Coveiro Cinzento, A Asa dos Rejeitados</em></p>\n<p>Onde a luz implacável de Medhreg condena e a maré de Ghamor cobra sem piedade, Dharun estende uma mão fria e silenciosa. Ele é o rosto mais suave do Caos — o deus que recorda aos mortais que errar, desejar e fraquejar são os sinais de que ainda estão vivos. Nos becos esquecidos, nas tabernas da madrugada e junto às covas rasas dos sem-nome, ladrões, exilados e moribundos sussurram o nome de Dharun não para pedir glória, mas alívio. Seus sacerdotes recolhem os corpos que ninguém ousa enterrar e escutam confissões que fariam um juiz da Lei erguer a forca.</p>\n<p>Mas nada que nasce do Caos é gratuito. A misericórdia de Dharun carrega uma fome silenciosa: a culpa não é apagada, apenas transferida. Nos salões decadentes de mercadores e nobres entediados, a promessa de perdão sem castigo gera apatia, gula e libertinagem — e não são raros os poderosos que compram ou coagem oráculos e \"comedores de pecado\" a absorverem seus crimes em segredo, para que possam continuar pecando de consciência limpa.</p>\n<p>O preço mais terrível, porém, recai sobre o próprio devoto. Cada remorso, segredo sujo ou dor roubada de outro mortal pesa na carne e no espírito de quem a engoliu. Um clérigo disciplinado sabe digerir essa sombra em ritos fúnebres e devolver o fardo ao silêncio da morte. Aquele que absorve pecados demais — por compaixão cega, por orgulho ou por servidão a senhores corruptos — descobre tarde demais que a culpa indigesta fermenta, rasga a pele por dentro e transforma o confessor em uma abominação faminta do Caos.</p>\n<p><strong>Areas of Concern</strong> Culpa, perdão, ladrões, rejeitados, morte tranquila, indulgência, segredos confessados, transformação pela corrupção</p><p><strong>Edicts</strong> Acolher os rejeitados pela Lei e oferecer descanso digno aos mortos; aliviar a dor e o remorso de quem confessa com sinceridade; defender o direito mortal ao erro e ao desejo; digerir e expurgar a culpa absorvida antes que ela corrompa sua carne.</p><p><strong>Anathema</strong> Condenar alguém sem lhe conceder escuta ou compaixão; perturbar o descanso dos mortos ou erguer mortos-vivos; traficar absolvição para ricos e tiranos sem arrependimento genuíno; deixar pecados absorvidos apodrecerem até ferir inocentes.</p>\n<hr /><h2>Divine Intercession</h2>\n<h3>Bênçãos</h3><ul><li><strong>Bênção Menor:</strong> Uma vez por dia, ao realizar um teste de Ladinagem ou um teste de Diplomacia para acalmar, consolar ou obter uma confissão de alguém aflito, você pode rolar duas vezes e ficar com o melhor resultado.</li><li><strong>Bênção Moderada (<em>Comer o Pecado</em>):</strong> Uma vez por dia, usando uma ação, você pode tocar uma criatura adjacente disposta e absorver parte de seu fardo: reduza em 1 o valor de uma condição <em>Assustado</em> (<em>Frightened</em>), <em>Enjoado</em> (<em>Sickened</em>) ou <em>Estupefato</em> (<em>Stupefied</em>) que afete o alvo (ou encerre-a se o valor for 1). Ao fazer isso, você assume essa mesma condição com valor 1 (ou aumenta em 1 se já a possuir) até conseguir digeri-la em seu próximo descanso ou superá-la normalmente.</li><li><strong>Bênção Maior (<em>Asas de Cinza e Culpa</em>):</strong> Você carrega a misericórdia e o perigo do Caos em sua própria forma. Recebe velocidade de Voo igual à sua velocidade terrestre (manifestando asas sombrias de cinza quando voa), resistência 10 a dano mental e de vazio (<em>void</em>) e, uma vez por dia, pode conjurar <em>Forma de Monstruosidade</em> (<code>Monstrosity Form</code>) como magia inata divina de 8º círculo, assumindo uma silhueta terrível moldada pelas culpas que absorveu.</li></ul>\n<h3>Maldições</h3><ul><li><strong>Maldição Menor (<em>Fome Oca</em>):</strong> Nenhum alimento, bebida ou prazer consegue saciá-lo plenamente, e você sente um gosto constante de cinza e bile perto de mentirosos. Você sofre –1 de penalidade de estado em salvamentos contra efeitos de <em>emoção</em> e venenos ou doenças ingeridas.</li><li><strong>Maldição Moderada (<em>Fardo Não Digerido</em>):</strong> Os pecados alheios grudam em sua sombra como lama invisível. Sempre que estiver em povoados ou próximo a multidões, você sofre –1,5 m de penalidade em seu deslocamento e –2 de penalidade de estado em testes de Furtividade e Vontade, assombrado por sussurros de remorsos que não são seus.</li><li><strong>Maldição Maior (<em>O Banquete Indigesto</em>):</strong> A indulgência excessiva e as culpas acumuladas começam a deformar sua mente e seu corpo. Você sofre –2 de penalidade de estado em Diplomacia e em testes de resistência contra efeitos de <em>polimorfia</em> ou <em>confusão</em>; além disso, traços sutis e perturbadores do Caos irrompem em sua pele sempre que você passa mais de três dias sem realizar um rito genuíno de restituição ou sepultamento digno, despertando hostilidade imediata de devotos da Lei.</li></ul>\n<hr /><h2>Forma de Avatar (10º círculo)</h2>\n<ul><li><strong>Deslocamento:</strong> 12 m (<em>40 feet</em>), Voo 21 m (<em>70 feet</em>); ignora terreno difícil não-mágico.</li><li><strong>Corpo a Corpo</strong> (<code>1 ação</code>) Garra da Culpa (<em>alcance 4,5 m, ágil, acuidade</em>), <strong>Dano</strong> <code>6d6+6</code> cortante + <code>1d6</code> de dano de vazio (<em>void</em>) persistente.</li><li><strong>À Distância</strong> (<code>1 ação</code>) Sopro de Cinzas (<em>incremento de alcance 36 m</em>), <strong>Dano</strong> <code>6d6+3</code> mental.</li></ul>\n<section class=\"secret\" id=\"secret-dharun\"><h3>Notas de Mestre</h3><p>Em cidades ricas ou decadentes como Nácar, cultos distorcidos de Dharun podem funcionar como \"confessionários de luxo\" onde aristocratas pagam caro — ou mantêm prisioneiros — para que comedores de pecado absorvam seus crimes. Um ótimo gancho de aventura envolve um antigo clérigo bondoso de Dharun que tentou absorver os pecados de um bairro inteiro (ou de uma casa nobre) e acabou se transformando em uma aberração trágica que assombra as catacumbas.</p></section>"
+        },
+        "rules": [],
+        "slug": "dharun",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "category": "deity",
+        "sanctification": {
+          "modal": "can",
+          "what": [
+            "holy",
+            "unholy"
+          ]
+        },
+        "domains": {
+          "primary": [
+            "death",
+            "darkness",
+            "indulgence",
+            "freedom"
+          ],
+          "alternate": [
+            "trickery",
+            "sleep",
+            "pain",
+            "change"
+          ]
+        },
+        "font": [
+          "harm",
+          "heal"
+        ],
+        "attribute": [
+          "con",
+          "cha"
+        ],
+        "skill": [
+          "thievery"
+        ],
+        "weapons": [
+          "dagger"
+        ],
+        "spells": {}
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "dharun",
+          "grantedSpells": {
+            "1": "Sleep",
+            "2": "Invisibility",
+            "3": "Slow",
+            "4": "Rewrite Memory",
+            "5": "Shadow Siphon",
+            "6": "Never Mind",
+            "7": "Mask of Terror",
+            "8": "Monstrosity Form",
+            "9": "Weird"
+          },
+          "rawDomains": {
+            "primary": [
+              "death",
+              "darkness",
+              "indulgence",
+              "freedom"
+            ],
+            "alternate": [
+              "trickery",
+              "repose",
+              "pain",
+              "change"
+            ]
+          },
+          "rawWeapons": [
+            "dagger"
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "thYBFybDGpNwe5J9",
+      "name": "Ghamor",
+      "type": "deity",
+      "img": "modules/brasilis/assets/simbolo-ghamor.png",
+      "folder": null,
+      "sort": 300000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p><em>O Abismo do Mar, A Maré que Cobra</em></p>\n<p>Antes que a primeira torre de Nácar erguesse sua cal branca sobre os rochedos, as águas negras já tinham dono.</p>\n<p>Nas tábuas corroídas dos templos submersos, não restam hinos de louvor — apenas livros de contas. Enquanto sangue estrangeiro escorrer pelos degraus do altar, os pescadores lançam redes sobre um mar de vidro e as galés mercantes dobram o cabo com velas cheias, carregando pérolas que valem principados. Para além da plataforma costeira, onde a luz morre, povos inteiros das profundezas — estirpes de escama, osso e coral mais velhas que qualquer coroa da superfície — mantêm suas lanças baixas e suas cidades mudas. Nenhuma corte submarina ousa atravessar as correntes pálidas enquanto o olho sob a maré permanecer voltado para a costa.</p>\n<p>Os arcontes repetem que Nácar possui um tratado com o abismo. É uma mentira confortável. O Caos não assina contratos; apenas cochila enquanto o prato continua cheio. Quando a oferta minguar, ou quando a mão que a entrega hesitar, o sal cobrará cada século de calmaria com o peso inteiro do oceano.</p>\n<p><strong>Areas of Concern</strong> Oceanos, tempestades, marés, caos, monstros marinhos, tributos de sangue</p><p><strong>Edicts</strong> Pagar suas dívidas com o mar; respeitar a fúria imprevisível das ondas; tomar o que a maré oferece sem piedade; lembrar aos mortais que a calmaria é emprestada, nunca garantida.</p><p><strong>Anathema</strong> Trapacear ou adulterar um pacto firmado com as águas; tentar domar ou aprisionar permanentemente as marés; acumular a riqueza do mar sem devolver tributo.</p>\n<hr /><h2>Divine Intercession</h2>\n<h3>Bênçãos</h3><ul><li><strong>Bênção Menor:</strong> Uma vez por dia, ao realizar um teste de Atletismo para Nadar ou um teste de navegação/sobrevivência em mar aberto, você pode rolar duas vezes e ficar com o melhor resultado.</li><li><strong>Bênção Moderada:</strong> Você recebe velocidade de Natação igual à sua velocidade terrestre (ou +3 m se já possuir) e consegue respirar debaixo d'água. Sua pele ganha um leve lustre pálido de madrepérola sob o luar.</li><li><strong>Bênção Maior (<em>A Marca da Maré</em>):</strong> Você se torna arauto vivo do Caos marinho. Recebe resistência 10 a eletricidade e frio, ignora terreno difícil causado por água ou tempestades e, uma vez por dia, pode conjurar <em>Controlar Água</em> (<code>Control Water</code>) como magia inata divina de 6º círculo. Povos das profundezas reconhecem a marca imediatamente e reagem a você com terror ou hostilidade visceral.</li></ul>\n<h3>Maldições</h3><ul><li><strong>Maldição Menor:</strong> Água potável tem gosto de salmoura e sangue; sempre que estiver próximo ao mar ou sob chuva, você sofre –1 de penalidade de estado em testes de Diplomacia e Furtividade, acompanhado pelo som distante de sinos submersos.</li><li><strong>Maldição Moderada:</strong> Qualquer corpo d'água acima dos joelhos conta como terreno difícil maior para você, e você sofre –2 de penalidade de estado em testes de resistência contra efeitos com os traços <em>água</em>, <em>eletricidade</em> ou <em>mental/confusão</em>.</li><li><strong>Maldição Maior (<em>Dívida de Nácar</em>):</strong> Embarcações em que você pisar atraem tempestades antinaturais e predadores abissais, ferimentos nunca estancam plenamente sob névoa marinha (dificultando curas não-mágicas), e criaturas das profundezas farejam sua presença a quilômetros.</li></ul>\n<hr /><h2>Forma de Avatar (10º círculo)</h2>\n<ul><li><strong>Deslocamento:</strong> 9 m (<em>30 feet</em>), Natação 21 m (<em>70 feet</em>); ignora terreno difícil aquático.</li><li><strong>Corpo a Corpo</strong> (<code>1 ação</code>) Pinça do Abismo (<em>alcance 4,5 m, agarrar</em>), <strong>Dano</strong> <code>6d8+6</code> perfurante ou contundente.</li><li><strong>À Distância</strong> (<code>1 ação</code>) Raio da Tormenta (<em>incremento de alcance 36 m</em>), <strong>Dano</strong> <code>6d6+3</code> de eletricidade.</li></ul>\n<section class=\"secret\" id=\"secret-ghamor\"><h3>Notas de Mestre</h3><p>Enquanto o pacto de Nácar permaneceu de pé, o litoral funcionava como território de caça exclusivo de Ghamor. A queda do pacto, o afundamento parcial da cidade ou o recuo temporário da divindade após a oneshot abre o vácuo de poder no mar — permitindo que os povos submarinos (azarketi, elfos aquáticos, sereianos ou impérios abissais) avancem sobre a costa e disputem as ruínas de Nácar.</p></section>"
+        },
+        "rules": [],
+        "slug": "ghamor",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "category": "deity",
+        "sanctification": {
+          "modal": "can",
+          "what": [
+            "unholy"
+          ]
+        },
+        "domains": {
+          "primary": [
+            "water",
+            "change",
+            "destruction",
+            "lightning"
+          ],
+          "alternate": [
+            "cold",
+            "might",
+            "wealth"
+          ]
+        },
+        "font": [
+          "harm",
+          "heal"
+        ],
+        "attribute": [
+          "str",
+          "cha"
+        ],
+        "skill": [
+          "athletics"
+        ],
+        "weapons": [
+          "trident"
+        ],
+        "spells": {}
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "ghamor",
+          "grantedSpells": {
+            "1": "Hydraulic Push",
+            "2": "Water Breathing",
+            "3": "Lightning Bolt",
+            "4": "Confusion",
+            "5": "Control Water",
+            "6": "Chain Lightning",
+            "7": "Warp Mind",
+            "8": "Whirlpool",
+            "9": "Storm of Vengeance"
+          },
+          "rawDomains": {
+            "primary": [
+              "water",
+              "change",
+              "destruction",
+              "lightning"
+            ],
+            "alternate": [
+              "cold",
+              "might",
+              "wealth"
+            ]
+          },
+          "rawWeapons": [
+            "trident"
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "y1SFcJXvzYgeqNjg",
+      "name": "Itzcal",
+      "type": "deity",
+      "img": "modules/brasilis/assets/simbolo-itzcal.png",
+      "folder": null,
+      "sort": 400000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p><em>O Senhor das Lâminas Famintas, O Gume de Obsidiana, O Beberrão de Vingança</em></p>\n<p>Há armas que não descansam na bainha. Nos campos de batalha encharcados de lama e nas forjas clandestinas onde ferreiros temperam ferro negro em sangue quente, sussurra-se o nome de Itzcal — o Senhor do Caos que transformou o duelo, a guerra e o rancor em uma fome viva. Para Itzcal, uma espada não existe para defender tratados nem manter a paz de Medhreg; uma lâmina só cumpre seu propósito quando corta, sangra e exige o próximo golpe.</p>\n<p>Seu chamado encontra os desesperados, os humilhados e os ambiciosos: o soldado cercado que aceita qualquer pacto para não morrer no fosso, o duelista obcecado em derrubar um rival invencível, o senhor da guerra disposto a queimar uma província inteira por uma vitória definitiva. Itzcal sempre atende — e sua dádiva é imediata, afiada e embriagadora. Lâminas abençoadas por ele ganham vontade própria, sussurrando estratégias, alertas de emboscada e promessas de glória diretamente na mão de quem as empunha.</p>\n<p>O preço do Caos, porém, nunca demora a cobrar juros. Nenhuma vitória sacia o aço de Itzcal. A arma que salvou seu portador de uma emboscada logo passa a exigir duelos contra aliados hesitantes, execuções de rendidos e vinganças desproporcionais. Quando o guerreiro tenta largar o punho, descobre que seus dedos já se moldaram à empunhadura — e que a lâmina não precisa mais de sua permissão para decidir quem será o próximo a sangrar.</p>\n<p><strong>Areas of Concern</strong> Guerra, armas conscientes, duelos, vingança, ferro negro e obsidiana, forja maldita, sede de vitória, ambição sangrenta</p><p><strong>Edicts</strong> Nunca recuar de um desafio digno ou de uma vingança jurada; temperar sua vontade e suas armas no calor do combate real; buscar rivais cada vez mais fortes; honrar o gume com sangue e não com ociosidade.</p><p><strong>Anathema</strong> Destruir uma arma consciente ou lendária por medo de sua fome; render-se sem lutar quando ainda houver uma lâmina ao alcance; aceitar a paz estática de Vhalun; trair um duelo formal usando veneno covarde em vez de aço direto.</p>\n<hr /><h2>Divine Intercession</h2>\n<h3>Bênçãos</h3><ul><li><strong>Bênção Menor (<em>Sede do Primeiro Corte</em>):</strong> Uma vez por dia, quando rolar iniciativa em um combate onde esteja empunhando uma arma cortante ou perfurante, você pode rolar duas vezes e ficar com o melhor resultado, e seu primeiro golpe bem-sucedido no encontro causa <code>1d4</code> de dano de sangramento persistente adicional.</li><li><strong>Bênção Moderada (<em>Aço Sussurrante</em>):</strong> Sua arma favorita parece responder ao seu pulso como se estivesse viva. Você recebe +2 de bônus de estado em testes de Intimidação para <em>Desmoralizar</em> (<em>Demoralize</em>) durante o combate, ignora tentativas não-mágicas de desarmá-lo e seus ataques com sua arma favorita ignoram até 5 pontos de Dureza (<em>Hardness</em>) de escudos, armaduras ou barreiras.</li><li><strong>Bênção Maior (<em>O Pacto do Gume Negro</em>):</strong> Você se torna o receptáculo vivo de uma lâmina faminta. Uma arma que você empunha ganha consciência sombria e comunicação telepática com você, concedendo resistência 10 a dano cortante e perfurante enquanto estiver em suas mãos. Sempre que reduz uma criatura viva significativa a 0 PV com ela, você ganha Pontos de Vida temporários iguais ao seu nível por 1 minuto e, uma vez por dia, pode conjurar <em>Desintegrar</em> (<code>Disintegrate</code>) ou <em>Alvo Verdadeiro</em> (<code>True Target</code>) como magia inata divina.</li></ul>\n<h3>Maldições</h3><ul><li><strong>Maldição Menor (<em>Fio Quebradiço</em>):</strong> O aço recusa sua mão. Armas que você empunha perdem o corte rapidamente e tendem a lascar em momentos críticos; você sofre –1 de penalidade de estado em testes de ataque ao usar armas improvisadas ou danificadas e em testes de Ofício para forjar ou reparar metal.</li><li><strong>Maldição Moderada (<em>Sede Voltada Contra Si</em>):</strong> O rancor que você carrega corrói sua própria postura. Sempre que erra um golpe crítico em combate (falha crítica), sua própria arma lhe rasga a mão ou o braço causando <code>1d6</code> de dano de sangramento persistente, e você sofre –2 de penalidade de estado em testes de Diplomacia com guerreiros e soldados.</li><li><strong>Maldição Maior (<em>A Bainha Eterna</em>):</strong> Itzcal declara você indigno do aço. Qualquer arma mágica que você toque perde temporariamente suas runas de propriedade enquanto estiver em suas mãos, sua presença desperta sede de duelo imediata em mercenários e campeões rivais, e seus ferimentos causados por lâminas recusam-se a estancar sem cura mágica.</li></ul>\n<hr /><h2>Forma de Avatar (10º círculo)</h2>\n<ul><li><strong>Deslocamento:</strong> 18 m (<em>60 feet</em>), Voo 18 m (<em>60 feet</em>); envolto em uma tempestade silenciosa de lascas de obsidiana e aço negro.</li><li><strong>Corpo a Corpo</strong> (<code>1 ação</code>) Gume Faminto (<em>alcance 4,5 m, alcance estendido, varredura, mortal d12</em>), <strong>Dano</strong> <code>6d8+6</code> cortante + <code>2d6</code> de sangramento persistente.</li><li><strong>À Distância</strong> (<code>1 ação</code>) Estilhaço de Obsidiana (<em>incremento de alcance 36 m</em>), <strong>Dano</strong> <code>6d6+3</code> perfurante.</li></ul>\n<section class=\"secret\" id=\"secret-itzcal\"><h3>Notas de Mestre</h3><p>Itzcal é a porta de entrada perfeita para armas inteligentes e amaldiçoadas no estilo <em>Stormbringer</em>. Em vez de oferecer apenas bônus numéricos, faça uma arma tocada por Itzcal ajudar genuinamente o personagem nos momentos de desespero — salvando sua vida duas ou três vezes — antes de começar a exigir que ele execute um prisioneiro rendido ou desafie um aliado para um duelo de honra.</p></section>"
+        },
+        "rules": [],
+        "slug": "itzcal",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "category": "deity",
+        "sanctification": {
+          "modal": "can",
+          "what": [
+            "unholy"
+          ]
+        },
+        "domains": {
+          "primary": [
+            "zeal",
+            "destruction",
+            "pain",
+            "might"
+          ],
+          "alternate": [
+            "fire",
+            "metal",
+            "ambition",
+            "freedom"
+          ]
+        },
+        "font": [
+          "harm"
+        ],
+        "attribute": [
+          "str",
+          "dex"
+        ],
+        "skill": [
+          "intimidation"
+        ],
+        "weapons": [
+          "bastard-sword"
+        ],
+        "spells": {}
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "itzcal",
+          "grantedSpells": {
+            "1": "Fleet Step",
+            "2": "Shatter",
+            "3": "Earthbind",
+            "4": "Translocate",
+            "5": "Wall of Metal",
+            "6": "Disintegrate",
+            "7": "True Target",
+            "8": "Power Word Stun",
+            "9": "Power Word Kill"
+          },
+          "rawDomains": {
+            "primary": [
+              "zeal",
+              "destruction",
+              "pain",
+              "might"
+            ],
+            "alternate": [
+              "fire",
+              "metal",
+              "ambition",
+              "freedom"
+            ]
+          },
+          "rawWeapons": [
+            "bastard-sword"
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "AJdgCWr1qxnCpgD4",
+      "name": "Kishpur",
+      "type": "deity",
+      "img": "modules/brasilis/assets/simbolo-kishpur.png",
+      "folder": null,
+      "sort": 500000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p><em>O Cadáver Divino, O Patrono da Magia Morta</em></p>\n<p>Todos os livros sérios de teologia concordam em um único ponto: Kishpur está morto. Segundo as crônicas mais antigas, o Senhor da Magia do Caos foi despedaçado em uma era esquecida, e apenas fragmentos corruptos de seu poder ainda vazam pelo mundo na forma de grimórios impossíveis, relíquias quebradas e rituais proibidos.</p>\n<p>Convencidos de que o único caminho para alcançar um deus morto é cruzar a fronteira do túmulo, gerações de necromantes, liches e magos desesperados profanaram cemitérios e ergueram exércitos de ossos — enfurecendo os devotos de Dharun — na esperança de tocar o cadáver divino de Kishpur ou reuni-lo de volta à vida.</p>\n<p><strong>Areas of Concern</strong> Magia proibida, necromancia, subversão, relíquias arcanas, segredos proibidos, ruína de ortodoxias</p><p><strong>Edicts</strong> Quebrar dogmas arcanos e religiosos por meio de feitiços proibidos e experimentação; colecionar e testar magias estranhas, incompletas ou perigosas; desafiar autoridades arcanas e ortodoxias rígidas.</p><p><strong>Anathema</strong> Submeter a magia a licenças, censuras ou monopólios rígidos; recusar a chance de testar um feitiço proibido por covardia; destruir conhecimento estranho apenas por considerá-lo herético; entregar relíquias arcanas proibidas aos inquisidores.</p>\n<hr /><h2>Divine Intercession</h2>\n<h3>Bênçãos</h3><ul><li><strong>Bênção Menor (<em>Fragmento Arcano</em>):</strong> Uma vez por dia, ao realizar um teste de Arcanismo para <em>Identificar Magia</em> (<em>Identify Magic</em>) ou <em>Decifrar Escrita</em> (<em>Decipher Writing</em>), ou um teste de Ladinagem para mexer em um mecanismo mágico, você pode rolar duas vezes e ficar com o melhor resultado.</li><li><strong>Bênção Moderada (<em>Relíquia Instável</em>):</strong> Você tem um talento inexplicável para fazer objetos quebrados, pergaminhos rasgados e feitiços instáveis funcionarem a seu favor. Você recebe +2 de bônus de estado em testes de resistência contra efeitos de <em>necromancia/vazio</em> e contra armadilhas mágicas, e uma vez por dia pode ativar um item consumível de nível igual ou inferior à metade do seu nível sem consumi-lo (embora o item produza um efeito colateral estranho ou inquietante à escolha do Mestre).</li><li><strong>Bênção Maior (<em>Eco Sob o Véu</em>):</strong> Você enxerga as fraturas ocultas da realidade deixadas pela magia morta. Você recebe resistência 10 a dano de força e de vazio (<em>void</em>), pode conjurar <em>Piscar</em> (<code>Blink</code>) ou <em>Ataque de Riso</em> (<code>Laughing Fit</code>, 4º círculo) uma vez por dia como magia inata divina e, uma vez por semana, quando uma magia sua falhar ou for dissipada, ela ricocheteia em um efeito caótico menor que ainda atrapalha seus inimigos.</li></ul>\n<h3>Maldições</h3><ul><li><strong>Maldição Menor (<em>Grimório Indócil</em>):</strong> Suas anotações, componentes e pergaminhos nunca estão onde você os deixou; sempre que tenta conjurar uma magia sob pressão em uma situação social ou formal, um fenômeno bizarro (fumaça colorida, sussurros secos, moedas que viram ossinhos) arruína sua seriedade, impondo –1 de penalidade de estado em testes de Diplomacia e Arcanismo.</li><li><strong>Maldição Moderada (<em>Fragmento Instável</em>):</strong> Sua magia perde confiabilidade nos momentos solenes. Sempre que você falha em um teste de ataque mágico ou um alvo obtém sucesso crítico contra sua CD de magia, você sofre –2 de penalidade de estado em seus testes de conjuração e concentração até o fim do seu próximo turno.</li><li><strong>Maldição Maior (<em>O Peso do Cadáver</em>):</strong> Objetos comuns ao seu redor manifestam auras mágicas falsas que confundem qualquer detecção, mortos-vivos menores erguem-se espontaneamente em cemitérios pelos quais você passa apontando para você como seu \"mestre\", e academias arcanas e inquisidores passam a caçá-lo como um arquinecromante perigoso — quer você seja um ou não.</li></ul>\n<hr /><h2>Forma de Avatar (10º círculo)</h2>\n<ul><li><strong>Deslocamento:</strong> 15 m (<em>50 feet</em>), Voo 21 m (<em>70 feet</em>); uma figura esguia envolta em mantos rasgados, chaves antigas, páginas flutuantes e sinos de osso, sob um semblante esquelético cercado por fendas arcanas.</li><li><strong>Corpo a Corpo</strong> (<code>1 ação</code>) Foice Quebrada (<em>alcance 4,5 m, mortal d10, derrubar</em>), <strong>Dano</strong> <code>6d8+6</code> cortante + <code>1d6</code> de dano de vazio (<em>void</em>) persistente.</li><li><strong>À Distância</strong> (<code>1 ação</code>) Estilhaço Arcano (<em>incremento de alcance 36 m</em>), <strong>Dano</strong> <code>6d6+3</code> de força (e o alvo fica <em>Desprevenido</em> / <em>Off-Guard</em> até o início do seu próximo turno por distorções ilusórias).</li></ul>\n<section class=\"secret\" id=\"secret-kishpur\"><h3>Notas de Mestre</h3><p>A piada mais cruel do mundo é que Kishpur nunca morreu. Farto do olhar severo de Medhreg e do tédio dos tronos etéreos, ele forjou o próprio funeral para caminhar livremente entre os mortais sob mil disfarces banais. As famosas 'relíquias do cadáver divino' são apenas tralhas, rascunhos descartados e pegadinhas arcanas que ele larga de propósito pelo mundo só para se divertir.</p><p>Kishpur é o melhor NPC recorrente disfarçado do seu cenário. Um velho mercador de bugigangas que vende aos jogadores um \"anel do dedo mindinho de Kishpur\" por três moedas de prata pode ser o próprio deus testando o que eles farão com uma tralha mágica instável. Além disso, a verdade sobre ele ser vivo é um segredo de campanha bombástico — tanto para os necromantes fanáticos que passaram décadas tentando ressuscitá-lo quanto para os agentes de Nyrgath que tentam entender por que a magia proibida nunca para de vazar.</p></section>"
+        },
+        "rules": [],
+        "slug": "kishpur",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "category": "deity",
+        "sanctification": {
+          "modal": "can",
+          "what": [
+            "unholy"
+          ]
+        },
+        "domains": {
+          "primary": [
+            "magic",
+            "undeath",
+            "trickery",
+            "delirium"
+          ],
+          "alternate": [
+            "knowledge",
+            "secrecy",
+            "change",
+            "travel"
+          ]
+        },
+        "font": [
+          "harm"
+        ],
+        "attribute": [
+          "int",
+          "dex"
+        ],
+        "skill": [
+          "arcana"
+        ],
+        "weapons": [
+          "scythe"
+        ],
+        "spells": {}
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "kishpur",
+          "grantedSpells": {
+            "1": "Force Barrage",
+            "2": "Laughing Fit",
+            "3": "Mind Reading",
+            "4": "Blink",
+            "5": "Hallucination",
+            "6": "Teleport",
+            "7": "Reverse Gravity",
+            "8": "Uncontrollable Dance",
+            "9": "Freeze Time"
+          },
+          "rawDomains": {
+            "primary": [
+              "magic",
+              "undeath",
+              "trickery",
+              "delirium"
+            ],
+            "alternate": [
+              "knowledge",
+              "secrecy",
+              "change",
+              "travel"
+            ]
+          },
+          "rawWeapons": [
+            "scythe"
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "940lQlPkoygMlnHp",
+      "name": "Kuryphar",
+      "type": "deity",
+      "img": "modules/brasilis/assets/simbolo-kuryphar.png",
+      "folder": null,
+      "sort": 600000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p><em>O Senhor do Passo Invertido, O Assobio na Mata, O Guardião da Hora Muda</em></p>\n<p>Nas cidades, o meio-dia pertence ao sol cirúrgico de Medhreg. Sob a copa fechada das florestas antigas, porém, o meio-dia é a hora muda — o instante em que o vento morre, as cigarras calam-se de súbito e a sombra entre os troncos parece prender a respiração. Os mateiros velhos baixam os machados e esperam. Sabem que é nesse silêncio que Kuryphar desperta e percorre as trilhas sobre pés voltados para trás, deixando pegadas invertidas na lama úmida enquanto seus cabelos ardem como brasas secas sob uma galhada retorcida de raízes e musgo.</p>\n<p>Kuryphar não odeia os mortais, mas exige que recordem qual lado da fronteira lhes pertence. Ao pastor solitário que respeita o bosque e ao caçador que mata apenas para alimentar sua casa — poupando fêmeas prenhes, filhotes e árvores antigas —, Kuryphar oferece trilhas firmes, rebanhos sãos e uma saída segura quando a névoa fecha. Um punhado de fumo, um pouco de mel ou uma corda cheia de nós deixada sobre uma raiz basta como sinal de respeito.</p>\n<p>Para os invasores arrogantes — madeireiros gananciosos, exércitos marchando pelo ermo, caçadores por esporte ou cultistas do Caos que deformam as feras com mutações antinaturais —, Kuryphar reserva primeiro o extravio e depois o Pânico. Um assobio fino ecoa de todas as direções ao mesmo tempo; batidas ocas ressoam nos troncos das árvores grandes como se alguém testasse quais resistirão à tempestade; trilhas desaparecem e o grupo passa horas perseguindo pegadas ao contrário em círculos impossíveis. Quando o terror irracional finalmente desaba sobre o acampamento, soldados experientes largam as armas e fogem sem nunca ter visto o rosto de quem os observava entre as folhas.</p>\n<p><strong>Areas of Concern</strong> Florestas antigas, pânico, fronteiras do ermo, caça justa, desorientação, pastores e rebanhos, integridade da forma natural</p><p><strong>Edicts</strong> Proteger bosques antigos, nascentes e a forma primal das criaturas selvagens contra a ganância urbana ou a corrupção do Caos; caçar apenas o necessário, poupando filhotes e fêmeas prenhes; confundir e afugentar invasores antes de derramar sangue; respeitar o silêncio do ermo e deixar oferendas simples ao atravessá-lo.</p><p><strong>Anathema</strong> Desmatar, incendiar ou explorar florestas antigas por ganância; caçar por esporte ou crueldade gratuita; mutar, corromper ou distorcer criaturas naturais contra sua natureza original; guiar exércitos ou caravanas predatórias para dentro de bosques sagrados.</p>\n<hr /><h2>Divine Intercession</h2>\n<h3>Bênçãos</h3><ul><li><strong>Bênção Menor (<em>Pegada Invertida</em>):</strong> Uma vez por dia, ao realizar um teste de Sobrevivência para <em>Rastrear</em> (<em>Track</em>), <em>Cobrir Rastros</em> (<em>Cover Tracks</em>) ou <em>Sentir Direção</em> (<em>Sense Direction</em>), você pode rolar duas vezes e ficar com o melhor resultado.</li><li><strong>Bênção Moderada (<em>Passo do Ermo</em>):</strong> Você ignora terreno difícil não-mágico causado por vegetação, raízes, lama ou mata fechada, e pode sempre deixar rastros invertidos sem reduzir sua velocidade de viagem (aumentando em +4 a CD de qualquer criatura tentando rastreá-lo). Além disso, animais naturais não-mágicos hesitam em atacá-lo a menos que sejam provocados ou forçados.</li><li><strong>Bênção Maior (<em>O Assobio do Pânico</em>):</strong> Você se torna o terror vivo das fronteiras selvagens. Recebe resistência 10 a fogo e a dano mental, consegue se comunicar com animais e plantas naturais e, uma vez por dia, pode soltar o assobio de Kuryphar para conjurar <em>Calamidade Fantasmagórica</em> (<code>Phantasmal Calamity</code>) ou <em>Miragem</em> (<code>Mirage</code>) como magia inata divina de 6º círculo.</li></ul>\n<h3>Maldições</h3><ul><li><strong>Maldição Menor (<em>Trilha que Foge</em>):</strong> Sempre que viaja fora de estradas pavimentadas, seu senso de direção falha e o som de assobios distantes perturba seu sono. Você sofre –1 de penalidade de estado em testes de Sobrevivência e em salvamentos contra efeitos de <em>medo</em>.</li><li><strong>Maldição Moderada (<em>Olhar da Mata</em>):</strong> Animais domésticos e selvagens fogem ou se tornam hostis à sua aproximação, vegetação natural sempre conta como terreno difícil maior para você e você sofre –2 de penalidade de estado em testes de Natureza, Sobrevivência e Percepção em ambientes selvagens.</li><li><strong>Maldição Maior (<em>Perdido na Hora Muda</em>):</strong> A floresta se recusa a deixá-lo partir. Sempre que entra em qualquer mata densa ou terreno ermo, caminhos reais se embaralham diante de seus olhos, qualquer tentativa de se orientar sem um guia abençoado falha automaticamente e, ao meio-dia, você é acometido por crises de pavor súbito (<em>Assustado 2</em> / <em>Frightened 2</em>) acompanhadas pelo som oco de batidas em troncos ao seu redor.</li></ul>\n<hr /><h2>Forma de Avatar (10º círculo)</h2>\n<ul><li><strong>Deslocamento:</strong> 18 m (<em>60 feet</em>), Escalada 15 m (<em>50 feet</em>); ignora terreno difícil causado por plantas ou terreno natural e não deixa rastros discerníveis.</li><li><strong>Corpo a Corpo</strong> (<code>1 ação</code>) Galhada de Brasa (<em>alcance 4,5 m, alcance estendido, empurrar</em>), <strong>Dano</strong> <code>6d8+6</code> perfurante + <code>1d6</code> de fogo persistente.</li><li><strong>À Distância</strong> (<code>1 ação</code>) Assobio do Pânico (<em>incremento de alcance 36 m</em>), <strong>Dano</strong> <code>6d6+3</code> mental (um alvo que sofra dano fica <em>Assustado 1</em> / <em>Frightened 1</em>).</li></ul>\n<section class=\"secret\" id=\"secret-kuryphar\"><h3>Notas de Mestre</h3><p>Kuryphar é o grande antagonista natural tanto da expansão predatória das cidades quanto do Deus do Caos da Evolução e Mutação. Se os jogadores precisarem atravessar uma floresta antiga, transforme o trajeto em uma experiência sensorial: o silêncio repentino ao meio-dia, pegadas voltadas para trás, batidas ocas nos troncos e um velho lenhador avisando que \"quem não deixa fumo na raiz e não larga o machado não vê o pôr do sol\".</p></section>"
+        },
+        "rules": [],
+        "slug": "kuryphar",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "category": "deity",
+        "sanctification": null,
+        "domains": {
+          "primary": [
+            "nature",
+            "nightmare",
+            "travel",
+            "protection"
+          ],
+          "alternate": [
+            "trickery",
+            "fire",
+            "earth",
+            "freedom"
+          ]
+        },
+        "font": [
+          "harm",
+          "heal"
+        ],
+        "attribute": [
+          "wis",
+          "dex"
+        ],
+        "skill": [
+          "survival"
+        ],
+        "weapons": [
+          "shortbow"
+        ],
+        "spells": {}
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "kuryphar",
+          "grantedSpells": {
+            "1": "Ventriloquism",
+            "2": "Entangling Flora",
+            "3": "Wall of Thorns",
+            "4": "Mirage",
+            "5": "Nature's Pathway",
+            "6": "Phantasmal Calamity",
+            "7": "Visions of Danger",
+            "8": "Earthquake",
+            "9": "Nature's Enmity"
+          },
+          "rawDomains": {
+            "primary": [
+              "nature",
+              "nightmare",
+              "travel",
+              "protection"
+            ],
+            "alternate": [
+              "trickery",
+              "fire",
+              "earth",
+              "freedom"
+            ]
+          },
+          "rawWeapons": [
+            "shortbow"
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "dib1b7muHhIah9NZ",
+      "name": "Medhreg",
+      "type": "deity",
+      "img": "modules/brasilis/assets/simbolo-medhreg.png",
+      "folder": null,
+      "sort": 700000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p><em>A Balança de Cobre, O Bisturi da Luz, Senhor dos Juramentos</em></p>\n<p>A luz do meio-dia não concede sombra ao mentiroso nem misericórdia à gangrena. Nos tribunais de pedra clara e nas enfermarias de campanha, o nome de Medhreg é invocado com o mesmo gesto: a palma aberta sobre a ferida, ou sobre o lacre quente de um tratado. Seus clérigos aprendem cedo que curar é um ato de ordem — estancar o sangue, alinhar o osso partido, cortar a carne morta antes que a podridão reclame o corpo inteiro.</p>\n<p>Contam os tratados antigos que, numa era em que os povos feéricos rasgavam fronteiras com enigmas e promessas falsas, Medhreg desceu ao limiar das florestas sem sombra e impôs sua medida às cortes do Caos. Do pacto selado a ferro branco nasceu a lei que ainda hoje dobra a língua das fadas: nenhuma criatura feérica pode proferir mentira aberta sob o céu, pois cada sílaba falsa lhe queimaria a garganta como brasa. Os mortais celebram Medhreg como o médico que ergue impérios; os sábios sabem que, sob sua luz, uma palavra dada pesa tanto quanto a lâmina que separa a vida da doença.</p>\n<p><strong>Areas of Concern</strong> Sol, medicina, leis, juramentos, verdade, cirurgia, ordem cósmica</p><p><strong>Edicts</strong> Curar feridos e conter pragas com método e disciplina; cumprir juramentos e contratos à risca; arrancar mentiras à luz do dia; cortar a corrupção antes que se espalhe.</p><p><strong>Anathema</strong> Quebrar um juramento selado sob o sol; mentir deliberadamente em acordos formais; negar tratamento a quem sofre de moléstia que ameace a ordem comum; firmar pactos com entidades do Caos.</p>\n<hr /><h2>Divine Intercession</h2>\n<h3>Bênçãos</h3><ul><li><strong>Bênção Menor:</strong> Uma vez por dia, ao realizar um teste de Medicina (<em>Treat Wounds</em> ou <em>Battle Medicine</em>) ou Percepção para <em>Sense Motive</em>, você pode rolar duas vezes e ficar com o melhor resultado.</li><li><strong>Bênção Moderada:</strong> Suas palavras carregam o peso do tratado solar. Você ganha +2 de bônus de estado em salvamentos contra efeitos de ilusão, engano ou caos/confusão, e sempre percebe imediatamente quando uma criatura tenta lhe dizer uma mentira direta (embora não descubra automaticamente a verdade oculta por meias-verdades).</li><li><strong>Bênção Maior (<em>Cláusula do Meio-Dia</em>):</strong> Você se torna um instrumento vivo da Lei e da Cura. Quando conjura <em>Curar</em> (<code>Heal</code>), ignora penalidades de ambiente ou ferimentos amaldiçoados que reduziriam a cura e pode, 1 vez por dia, conjurar <em>Muralha de Força</em> (<code>Wall of Force</code>) ou <em>Explosão Solar</em> (<code>Sunburst</code>) como magia inata divina de 8º círculo. Qualquer criatura que quebre um juramento formal feito diante de você fica imediatamente <em>Enjoada 2</em> (<em>Sickened 2</em>) e incapaz de mentir por 24 horas.</li></ul>\n<h3>Maldições</h3><ul><li><strong>Maldição Menor (<em>Língua de Brasa</em>):</strong> Como o selo imposto às fadas, você não consegue proferir uma mentira deliberada; sempre que tentar, sua língua arde como ferro em brasa, interrompendo a fala e causando <code>1d6</code> de dano de fogo.</li><li><strong>Maldição Moderada:</strong> A luz do sol passa a recusá-lo. Sob luz solar direta ou luz mágica brilhante, você fica <em>Ofuscado</em> (<em>Dazzled</em>) e sofre –2 de penalidade de estado em testes de Medicina e Diplomacia.</li><li><strong>Maldição Maior (<em>Anátema da Medida</em>):</strong> Nenhuma cura mágica divina funciona sobre você além da metade de seu valor normal, contratos e promessas feitos por você se voltam literalmente contra seus interesses na menor brecha, e ferimentos não cauterizados recusam-se a cicatrizar normalmente.</li></ul>\n<hr /><h2>Forma de Avatar (10º círculo)</h2>\n<ul><li><strong>Deslocamento:</strong> 15 m (<em>50 feet</em>), Voo 21 m (<em>70 feet</em>); emite luz brilhante em 18 m.</li><li><strong>Corpo a Corpo</strong> (<code>1 ação</code>) Lança da Medida (<em>alcance 4,5 m</em>), <strong>Dano</strong> <code>6d8+6</code> perfurante + <code>1d6</code> de fogo persistente.</li><li><strong>À Distância</strong> (<code>1 ação</code>) Raio Cauterizante (<em>incremento de alcance 36 m</em>), <strong>Dano</strong> <code>6d6+3</code> de fogo (ignora ocultação causada por névoa ou escuridão não-mágica).</li></ul>\n<section class=\"secret\" id=\"secret-medhreg\"><h3>Notas de Mestre</h3><p>Para um clérigo de Medhreg, o pacto de Nácar com Ghamor cria um dilema doutrinário perfeito: pactuar com o Caos é uma infecção que precisa ser cauterizada, mas romper um acordo secular sem pagar o preço condena milhares de inocentes ao afogamento. Deixe o jogador decidir qual metade da Lei pesa mais na balança.</p></section>"
+        },
+        "rules": [],
+        "slug": "medhreg",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "category": "deity",
+        "sanctification": {
+          "modal": "can",
+          "what": [
+            "holy"
+          ]
+        },
+        "domains": {
+          "primary": [
+            "healing",
+            "sun",
+            "truth",
+            "duty"
+          ],
+          "alternate": [
+            "fire",
+            "knowledge",
+            "protection",
+            "glyph"
+          ]
+        },
+        "font": [
+          "heal"
+        ],
+        "attribute": [
+          "wis",
+          "int"
+        ],
+        "skill": [
+          "medicine"
+        ],
+        "weapons": [
+          "spear"
+        ],
+        "spells": {}
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "medhreg",
+          "grantedSpells": {
+            "1": "Sure Strike",
+            "2": "Blazing Bolt",
+            "3": "Haste",
+            "4": "Wall of Fire",
+            "5": "Subconscious Suggestion",
+            "6": "Wall of Force",
+            "7": "Fiery Body",
+            "8": "Quandary",
+            "9": "Foresight"
+          },
+          "rawDomains": {
+            "primary": [
+              "healing",
+              "sun",
+              "truth",
+              "duty"
+            ],
+            "alternate": [
+              "fire",
+              "knowledge",
+              "protection",
+              "glyph"
+            ]
+          },
+          "rawWeapons": [
+            "spear"
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "NKDc3XKHpkanLiyv",
+      "name": "Nyrgath",
+      "type": "deity",
+      "img": "modules/brasilis/assets/simbolo-nyrgath.png",
+      "folder": null,
+      "sort": 800000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p><em>O Ovo no Ninho, O Espião da Balança, A Pena Cinzenta</em></p>\n<p>Houve uma era em que o nome de Nyrgath não era sussurrado em becos nem usado como insulto nos púlpitos. Nos salões de um grande Império que hoje jaz em decadência e ruína, os sacerdotes de Nyrgath vestiam mantos cinzentos abertamente e sentavam-se à direita dos governantes como conselheiros juramentados. Seu ofício era manter a balança viva: conter a rigidez sufocante dos templos da Lei antes que transformassem o reino em pedra morta, e podar os excessos do Caos antes que incendiassem as muralhas.</p>\n<p>Quando a decadência finalmente alcançou o Império, porém, os cultos rivais precisavam de um culpado. Sacerdotes fanáticos e senhores do Caos uniram-se por um breve instante de conveniência para acusar os mantos cinzentos de terem sabotado a coroa de propósito, manipulando guerras e tratados para impedir qualquer triunfo definitivo. Os templos de Nyrgath foram incendiados, seus arquivos dispersos e seus conselheiros caçados como traidores.</p>\n<p>Nyrgath não respondeu com exércitos nem com profetas vingativos — apenas mudou de forma. Se o mundo recusa um árbitro sentado à mesa, seus agentes agora usam as vestes dos outros deuses. Como pássaros cucos que depositam seus ovos em ninhos alheios, os devotos de Nyrgath infiltram-se nas ordens de Medhreg, nos cultos de Ghamor, nos círculos de Dharun e nas cortes mercantes. Sem gentileza nem heroísmo, eles moderam discursos, vazam segredos de zelotes, atrasam cruzadas e sabotam vitórias absolutas. Por isso, entre fanáticos de qualquer credo, chamar um moderado de <em>\"cuco\"</em>, <em>\"pena cinzenta\"</em> ou <em>\"ovo de Nyrgath\"</em> é a pior acusação de traição que existe.</p>\n<p><strong>Areas of Concern</strong> Equilíbrio cósmico, espionagem, infiltração, mimetismo, diplomacia, moderação, segredos, sabotagem de extremismos</p><p><strong>Edicts</strong> Infiltrar-se em instituições poderosas para conter seus excessos; proteger segredos que preservem o equilíbrio entre Lei e Caos; minar vitórias absolutas de qualquer lado; guiar líderes e cultos para longe do fanatismo.</p><p><strong>Anathema</strong> Permitir por omissão que um único culto ou poder alcance hegemonia absoluta; expor a identidade de outro agente de Nyrgath sem necessidade extrema; erguer templos ostensivos ou pregar em nome de Nyrgath às claras; entregar-se ao fanatismo cego pela Lei ou pelo Caos.</p>\n<hr /><h2>Divine Intercession</h2>\n<h3>Bênçãos</h3><ul><li><strong>Bênção Menor:</strong> Uma vez por dia, ao realizar um teste de Enganação (<em>Personificar</em> ou <em>Mentir</em>) ou um teste de Sociedade para imitar a etiqueta, os ritos ou a doutrina de uma corte ou culto, você pode rolar duas vezes e ficar com o melhor resultado.</li><li><strong>Bênção Moderada (<em>O Ovo no Ninho</em>):</strong> Você mimetiza com perfeição os gestos litúrgicos e a presença espiritual de outras fés. Você recebe +2 de bônus de estado em testes de Enganação para se passar por devoto de outra divindade e em testes de resistência contra efeitos de detecção, leitura mental ou que o forcem a dizer a verdade (incluindo bênçãos e magias de inquisidores de Medhreg).</li><li><strong>Bênção Maior (<em>A Língua da Balança</em>):</strong> Você se torna um instrumento invisível do contrapeso. Você permanece sob o efeito constante de <em>Véu de Privacidade</em> (<code>Veil of Privacy</code>, 6º círculo) contra tentativas de revelar sua verdadeira fé ou lealdade, recebe resistência 10 a dano mental e, uma vez por dia, pode conjurar <em>Sugestão</em> (<code>Suggestion</code>, 6º círculo) ou <em>Desviar</em> (<code>Mislead</code>, 6º círculo) como magia inata divina.</li></ul>\n<h3>Maldições</h3><ul><li><strong>Maldição Menor (<em>Pluma Fora do Lugar</em>):</strong> Pequenos lapsos de linguagem, gestos trocados e hesitações denunciam que você não pertence ao lugar onde está. Você sofre –1 de penalidade de estado em testes de Enganação e Furtividade quando tenta se misturar a uma organização ou multidão.</li><li><strong>Maldição Moderada (<em>Marca do Cuco</em>):</strong> Zelotes, sacerdotes e figuras de autoridade instintivamente desconfiam de suas intenções, mesmo sem provas concretas. Você sofre –2 de penalidade de estado em testes de Diplomacia e Enganação contra clérigos, juízes e nobres, e magias de ilusão ou disfarce conjuradas por você têm sua duração reduzida pela metade.</li><li><strong>Maldição Maior (<em>Ninho Queimado</em>):</strong> Todas as suas identidades falsas desmoronam simultaneamente. Facções que você enganou recebem indícios claros de sua duplicidade, sua voz carrega um eco duplo impossível de disfarçar e você perde a capacidade de se beneficiar de efeitos mágicos de ilusão, invisibilidade ou disfarce.</li></ul>\n<hr /><h2>Forma de Avatar (10º círculo)</h2>\n<ul><li><strong>Deslocamento:</strong> 15 m (<em>50 feet</em>), Voo 21 m (<em>70 feet</em>); sua silhueta envolta em manto cinzento e penas sombrias muda sutilmente de rosto a cada movimento.</li><li><strong>Corpo a Corpo</strong> (<code>1 ação</code>) Estocada do Contrapeso (<em>alcance 3 m, ágil, acuidade, mortal d8</em>), <strong>Dano</strong> <code>6d6+6</code> perfurante (um alvo atingido fica <em>Desprevenido</em> / <em>Off-Guard</em> até o início do seu próximo turno).</li><li><strong>À Distância</strong> (<code>1 ação</code>) Pluma Sussurrante (<em>incremento de alcance 36 m</em>), <strong>Dano</strong> <code>6d6+3</code> mental.</li></ul>\n<section class=\"secret\" id=\"secret-nyrgath\"><h3>Notas de Mestre</h3><p>Nyrgath é uma ferramenta excelente para intriga política e religiosa. Um clérigo de Nyrgath na mesa pode apresentar-se inicialmente como devoto moderado de Medhreg ou de outra divindade do panteão (já que sua Fonte Divina permite escolher tanto <em>Curar</em> quanto <em>Ferir</em>). Além disso, sempre que uma facção estiver perto de vencer um conflito decisivo, rumores de <em>\"ovos de Nyrgath\"</em> infiltrados no alto escalão podem gerar caças às bruxas — mesmo quando não há nenhum agente dele por perto.</p></section>"
+        },
+        "rules": [],
+        "slug": "nyrgath",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "category": "deity",
+        "sanctification": null,
+        "domains": {
+          "primary": [
+            "secrecy",
+            "trickery",
+            "knowledge",
+            "fate"
+          ],
+          "alternate": [
+            "cities",
+            "change",
+            "confidence",
+            "truth"
+          ]
+        },
+        "font": [
+          "harm",
+          "heal"
+        ],
+        "attribute": [
+          "int",
+          "cha"
+        ],
+        "skill": [
+          "deception"
+        ],
+        "weapons": [
+          "rapier"
+        ],
+        "spells": {}
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "nyrgath",
+          "grantedSpells": {
+            "1": "Illusory Disguise",
+            "2": "Humanoid Form",
+            "3": "Veil of Privacy",
+            "4": "Suggestion",
+            "5": "Mind Probe",
+            "6": "Mislead",
+            "7": "Contingency",
+            "8": "Hidden Mind",
+            "9": "Shapechange"
+          },
+          "rawDomains": {
+            "primary": [
+              "secrecy",
+              "trickery",
+              "knowledge",
+              "fate"
+            ],
+            "alternate": [
+              "cities",
+              "change",
+              "confidence",
+              "truth"
+            ]
+          },
+          "rawWeapons": [
+            "rapier"
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "F1xgPyNl5JUD39DS",
+      "name": "Oritan",
+      "type": "deity",
+      "img": "modules/brasilis/assets/simbolo-oritan.png",
+      "folder": null,
+      "sort": 900000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p><em>O Primeiro Credor, O Senhor da Encruzilhada, O Patrono do Pedágio</em></p>\n<p>Antes que uma caravana deixe os portões, antes que um estaleiro de Nácar lance uma nova galé ao mar ou que um rei assine um empréstimo de guerra, a primeira moeda pertence a Oritan. Em todas as grandes encruzilhadas e à entrada das casas de câmbio há um marco simples de pedra polida onde mercadores, mensageiros e engenheiros depositam uma moeda de cobre, um gole de aguardente ou a primeira página de um contrato. Oritan é o deus que faz o mundo girar: ele abre estradas onde antes havia mato, ergue pontes, financia oficinas de pólvora e metalurgia, e concede crédito àqueles que têm ambição suficiente para agarrar o futuro.</p>\n<p>Os templos de Oritan parecem bancos, alfândegas e consulados. Seus sacerdotes vestem gibões sóbrios de lã escura e botões de latão, falando com voz calma sobre progresso, livre circulação, juros justos e o valor de uma boa escolha na hora certa. Diferente dos tribunais severos de Medhreg, Oritan não exige pureza moral nem juramentos eternos; exige apenas que as portas permaneçam abertas, que o mensageiro seja pago primeiro e que toda dívida seja honrada com o devido acréscimo.</p>\n<p>Ninguém acusa Oritan de esconder suas regras — elas estão todas escritas, linha por linha, no rodapé dos livros-razão. Apenas os mais atentos notam como as estradas que ele abre levam tanto o trigo quanto os canhões, como um recado entregue na hora certa pode iniciar ou encerrar um cerco, e como, ao fim de quase toda guerra entre reinos orgulhosos, as casas bancárias dedicadas ao Primeiro Credor acabam donas das minas, dos portos e das dívidas de ambos os lados.</p>\n<p><strong>Areas of Concern</strong> Encruzilhadas, comércio, bancos, dívidas, estradas, mensageiros, progresso, pólvora e manufatura, escolhas irreversíveis</p><p><strong>Edicts</strong> Pagar sempre o primeiro tributo antes de iniciar uma jornada ou negócio; manter rotas, mercados e canais de comunicação abertos; investir em progresso, crédito e inovação prática; cobrar cada dívida com rigor e paciência.</p><p><strong>Anathema</strong> Calotear uma dívida formal firmada em nome de Oritan; bloquear estradas, portos ou mensageiros sem cobrar pedágio legítimo; recusar-se a negociar por fanatismo cego; queimar livros-razão ou destruir registros de crédito.</p>\n<hr /><h2>Divine Intercession</h2>\n<h3>Bênçãos</h3><ul><li><strong>Bênção Menor (<em>O Primeiro Pedágio</em>):</strong> Uma vez por dia, ao realizar um teste de Sociedade, Diplomacia (<em>Solicitar</em> / <em>Negociar</em>) ou Enganação durante uma transação, contrato ou encontro em estrada, você pode rolar duas vezes e ficar com o melhor resultado.</li><li><strong>Bênção Moderada (<em>Chave da Encruzilhada</em>):</strong> Portas e fronteiras cedem diante de quem sabe pagar o preço certo. Você recebe +1,5 m de bônus de estado em sua velocidade terrestre enquanto estiver em estradas ou áreas urbanas, +2 de bônus de estado em testes para avaliar itens, detectar contratos fraudulentos ou negociar preços, e nunca fica perdido em cidades ou rotas comerciais conhecidas.</li><li><strong>Bênção Maior (<em>A Conta em Aberto</em>):</strong> Você caminha com o respaldo silencioso das maiores casas de crédito do mundo. Recebe resistência 10 a fogo e a dano mental, pode usar <em>Arrombamento</em> (<code>Knock</code>) à vontade em portas não-mágicas e, uma vez por dia, pode conjurar <em>Projetar Imagem</em> (<code>Project Image</code>) ou <em>Dominar</em> (<code>Dominate</code>, apenas contra criaturas que lhe devam um favor, pagamento ou promessa quebrada) como magia inata divina.</li></ul>\n<h3>Maldições</h3><ul><li><strong>Maldição Menor (<em>Troco Curto</em>):</strong> Pequenos azares financeiros e mal-entendidos seguem seus passos. Mercadores sempre cobram 10% a mais de você, mensagens que você envia atrasam ou chegam com o tom distorcido, e você sofre –1 de penalidade de estado em testes de Sociedade e Diplomacia.</li><li><strong>Maldição Moderada (<em>Encruzilhada Fechada</em>):</strong> Portas emperram, pontes caem no dia da sua chegada e guardas de pedágio exigem revistas intermináveis. Você sofre –2 de penalidade de estado em testes de Ladinagem, Sociedade e para <em>Ganhar Dinheiro</em> (<em>Earn Income</em>), e sempre que duas pessoas ouvem a mesma afirmação sua, tendem a interpretar sentidos opostos que geram desconfiança.</li><li><strong>Maldição Maior (<em>Execução da Hipoteca</em>):</strong> Toda dívida material ou moral que você já contraiu vence no mesmo dia. Credores, cobradores e antigos aliados aparecem exigindo pagamento imediato, suas posses perdem valor de revenda pela metade, cofres e portas mágicas recusam-se a reconhecer sua autoridade e nenhum banco ou guilda aceita negociar com você até que sua dívida com Oritan seja quitada.</li></ul>\n<hr /><h2>Forma de Avatar (10º círculo)</h2>\n<ul><li><strong>Deslocamento:</strong> 18 m (<em>60 feet</em>), Voo 18 m (<em>60 feet</em>); uma figura imponente vestindo um sobretudo pesado com detalhes de latão e ouro gasto, cercada por moedas giratórias e cheiro de pólvora seca.</li><li><strong>Corpo a Corpo</strong> (<code>1 ação</code>) Bastão do Pedágio (<em>alcance 4,5 m, empurrar, derrubar</em>), <strong>Dano</strong> <code>6d8+6</code> contundente + <code>1d6</code> de fogo persistente.</li><li><strong>À Distância</strong> (<code>1 ação</code>) Disparo da Dívida (<em>incremento de alcance 36 m, fatal d12</em>), <strong>Dano</strong> <code>6d6+3</code> perfurante e fogo (ignora cobertura parcial).</li></ul>\n<section class=\"secret\" id=\"secret-oritan\"><h3>Notas de Mestre</h3><p>A maioria dos cidadãos, nobres e mercadores trata Oritan como um deus pragmático da civilização e até da Lei. Nos bastidores, porém, Oritan é uma força cínica do Caos: ele não destrói reinos com monstros, mas com <strong>discórdia calculada, empréstimos impagáveis e financiamento simultâneo de ambos os lados de uma guerra</strong>. Ele nunca precisa mentir abertamente — basta entregar informações seletivas a cada lado e aguardar o vencimento dos juros. Um ótimo gancho é os jogadores descobrirem que o mesmo banco dedicado a Oritan financiou tanto a defesa de uma cidade quanto os mercenários de Itzcal que a sitiam.</p></section>"
+        },
+        "rules": [],
+        "slug": "oritan",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "category": "deity",
+        "sanctification": {
+          "modal": "can",
+          "what": [
+            "unholy"
+          ]
+        },
+        "domains": {
+          "primary": [
+            "wealth",
+            "travel",
+            "cities",
+            "ambition"
+          ],
+          "alternate": [
+            "fire",
+            "trickery",
+            "knowledge",
+            "fate"
+          ]
+        },
+        "font": [
+          "harm",
+          "heal"
+        ],
+        "attribute": [
+          "cha",
+          "dex"
+        ],
+        "skill": [
+          "society"
+        ],
+        "weapons": [
+          "flintlock-pistol",
+          "club"
+        ],
+        "spells": {}
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "oritan",
+          "grantedSpells": {
+            "1": "Charm",
+            "2": "Knock",
+            "3": "Fireball",
+            "4": "Creation",
+            "5": "Wall of Stone",
+            "6": "Dominate",
+            "7": "Project Image",
+            "8": "Wind Walk",
+            "9": "Prismatic Sphere"
+          },
+          "rawDomains": {
+            "primary": [
+              "wealth",
+              "travel",
+              "cities",
+              "ambition"
+            ],
+            "alternate": [
+              "fire",
+              "trickery",
+              "knowledge",
+              "fate"
+            ]
+          },
+          "rawWeapons": [
+            "flintlock-pistol",
+            "club"
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "qll5Oy5uULSHnTNn",
+      "name": "Torogai",
+      "type": "deity",
+      "img": "modules/brasilis/assets/simbolo-torogai.png",
+      "folder": null,
+      "sort": 1000000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p><em>O Deus Por Nascer, O Soberano na Crisálida, O Ápice Faminto</em></p>\n<p>Diferente dos deuses antigos que já caminhavam sobre o mundo quando a primeira muralha foi erguida, Torogai ainda não nasceu. Nas profundezas ocultas de vales isolados e cavernas quentes de seiva e feromônios, ele sonha dentro de uma crisálida colossal — e seus sonhos já respondem às preces dos ambiciosos, dos desesperados e dos predadores. Seu arauto no mundo desperto é a <strong>Rainha-Crisálida</strong>, uma matriarca colossal de quitina e carne mutável que caça, devora e coleta o sangue das criaturas mais poderosas da terra. De seu ventre nascem soldados-quimera que herdam as garras, asas, venenos e instintos das presas que ela consumiu, em uma escada implacável rumo ao dia em que o próprio Torogai romperá o casulo como o predador perfeito.</p>\n<p>O apelo de Torogai é tão sedutor quanto aterrador. Onde a medicina de Medhreg ordena amputar o membro ferido, os precursores de Torogai prometem fazer crescer algo mais forte no lugar. Povos acuados, caçadores de monstros e alquimistas proibidos levam troféus de feras raras aos ninhos em troca de enxertos quitinosos, pulmões que suportam venenos ou ritos de casulo que os tornam capazes de sobreviver a qualquer ambiente. Mas a evolução do Caos não tem apego ao que você era: cada adaptação rouba um pedaço de humanidade — e, ironicamente, quanto mais mortais dotados de alma a Rainha-Crisálida devora para gerar soldados mais aptos, mais esses filhos despertam egos próprios, ambições e rebeliões dentro da própria Ninhada.</p>\n<p>O despertar lento de Torogai já sacode o equilíbrio do panteão. Suas colmeias são a antítese predatória e hierárquica da paz estática de Vhalun. Nas florestas antigas, os ninhos avançam para devorar as feras primordiais protegidas por Kuryphar, travando uma guerra silenciosa sob as copas. E nas sombras das cortes, os espiões de Nyrgath sussurram um temor que mal ousam colocar no papel: se o Soberano na Crisálida nascer em pleno ápice, nenhuma balança conhecida será capaz de conter o Caos.</p>\n<p><strong>Areas of Concern</strong> Evolução, mutação, predação, enxames, adaptação, quimeras, metamorfose, linhagem dos fortes</p><p><strong>Edicts</strong> Caçar presas poderosas e ofertar sua essência à Rainha-Crisálida; adaptar corpo e mente para superar qualquer fraqueza; testar sua força contra rivais dignos; rejeitar a estagnação e o conforto que enfraquecem a carne.</p><p><strong>Anathema</strong> Recusar uma evolução necessária por apego à sua forma antiga; proteger os fracos à custa da sobrevivência dos fortes; destruir uma crisálida ou sabotar a gestação de Torogai; submeter-se à paz imóvel de Vhalun.</p>\n<hr /><h2>Divine Intercession</h2>\n<h3>Bênçãos</h3><ul><li><strong>Bênção Menor (<em>Adaptação Rápida</em>):</strong> Uma vez por dia, como reação ao sofrer dano de ácido, frio, fogo ou veneno, você pode endurecer sua carne ou secretar quitina momentânea, recebendo resistência igual à metade do seu nível (mínimo 2) contra aquele tipo de dano até o fim do encontro.</li><li><strong>Bênção Moderada (<em>Carapaça da Ninhada</em>):</strong> Sua fisiologia passa a responder ao chamado da Rainha-Crisálida. Você ganha um ataque desarmado de <em>Mandíbulas</em> (<code>1d8</code> perfurante, grupo brigas) ou <em>Garras</em> (<code>1d6</code> cortante, ágil, acuidade), além de +2 de bônus de estado em testes de Fortitude contra venenos, doenças e efeitos de polimorfia indesejados.</li><li><strong>Bênção Maior (<em>Herdeiro do Ápice</em>):</strong> Você se torna um arauto vivo da próxima geração. Recebe resistência 10 a veneno e ácido, velocidade de Escalada ou Voo (manifestando asas quitinosas) igual à sua velocidade terrestre e, uma vez por dia, pode conjurar <em>Forma de Dragão</em> (<code>Dragon Form</code>) ou <em>Duplicar Inimigo</em> (<code>Duplicate Foe</code>) como magia inata divina. Criaturas insetoides e soldados-quimera reconhecem seu feromônio como o de um predador alfa.</li></ul>\n<h3>Maldições</h3><ul><li><strong>Maldição Menor (<em>Rejeição da Carne</em>):</strong> Seu corpo reage contra sua própria estagnação com febres, coceira sob a pele e perda de vigor. Você sofre –1 de penalidade de estado em testes de Fortitude e Atletismo.</li><li><strong>Maldição Moderada (<em>Feromônio de Presa</em>):</strong> Você exala um odor imperceptível aos mortais, mas irresistível para enxames, parasitas e predadores. Animais selvagens e monstros sempre o priorizam em combate quando possível, e você sofre –2 de penalidade de estado em testes de Sobrevivência e Furtividade contra criaturas com faro ou sentido sísmico.</li><li><strong>Maldição Maior (<em>Devolução</em>):</strong> Torogai declara sua linhagem indigna. Sua carne perde elasticidade e vigor: você fica permanentemente <em>Drenado 2</em> (<em>Drained 2</em>) até expiar a maldição derrotando um predador superior, qualquer benefício de mutação ou magia de <em>polimorfia</em> falha em você e batedores da Rainha-Crisálida passam a caçá-lo como material bruto para o ninho.</li></ul>\n<hr /><h2>Forma de Avatar (10º círculo)</h2>\n<p><em>(Enquanto Torogai ainda não nasceu, a magia manifesta a projeção onírica do Ápice futuro ou um aspecto titânico da Rainha-Crisálida.)</em></p>\n<ul><li><strong>Deslocamento:</strong> 15 m (<em>50 feet</em>), Escalada 15 m (<em>50 feet</em>), Voo 21 m (<em>70 feet</em>).</li><li><strong>Corpo a Corpo</strong> (<code>1 ação</code>) Mandíbula do Ápice (<em>alcance 4,5 m, agarrar, mortal d10</em>), <strong>Dano</strong> <code>6d8+6</code> perfurante + <code>1d6</code> de ácido persistente.</li><li><strong>À Distância</strong> (<code>1 ação</code>) Rajada de Espinhos Quitinosos (<em>incremento de alcance 36 m</em>), <strong>Dano</strong> <code>6d6+3</code> perfurante.</li></ul>\n<section class=\"secret\" id=\"secret-torogai\"><h3>Notas de Mestre</h3><p>Torogai funciona como uma ameaça crescente de fundo para campanhas longas. Nos primeiros níveis, os jogadores podem encontrar apenas feras estranhamente adaptadas fugindo das florestas de Kuryphar ou um caçador mortal que vende corpos de monstros para \"a senhora do vale\". Em níveis mais altos, surgem soldados-quimera com inteligência humana, conflitos internos entre crias rebeldes que herdaram memórias de heróis devorados e a corrida contra o tempo para impedir — ou testemunhar — o rompimento da crisálida.</p></section>"
+        },
+        "rules": [],
+        "slug": "torogai",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "category": "deity",
+        "sanctification": {
+          "modal": "can",
+          "what": [
+            "unholy"
+          ]
+        },
+        "domains": {
+          "primary": [
+            "change",
+            "might",
+            "swarm",
+            "ambition"
+          ],
+          "alternate": [
+            "nature",
+            "destruction",
+            "plague",
+            "perfection"
+          ]
+        },
+        "font": [
+          "harm"
+        ],
+        "attribute": [
+          "str",
+          "con"
+        ],
+        "skill": [
+          "nature"
+        ],
+        "weapons": [
+          "jaws",
+          "kukri",
+          "spiked-gauntlet"
+        ],
+        "spells": {}
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "torogai",
+          "grantedSpells": {
+            "1": "Pest Form",
+            "2": "Enlarge",
+            "3": "Insect Form",
+            "4": "Aerial Form",
+            "5": "Aberrant Form",
+            "6": "Dragon Form",
+            "7": "Duplicate Foe",
+            "8": "Desiccate",
+            "9": "Implosion"
+          },
+          "rawDomains": {
+            "primary": [
+              "change",
+              "might",
+              "swarm",
+              "ambition"
+            ],
+            "alternate": [
+              "nature",
+              "destruction",
+              "plague",
+              "perfection"
+            ]
+          },
+          "rawWeapons": [
+            "jaws",
+            "kukri",
+            "spiked-gauntlet"
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "C6VkdQurtlnIWD9R",
+      "name": "Vhalun",
+      "type": "deity",
+      "img": "modules/brasilis/assets/simbolo-vhalun.png",
+      "folder": null,
+      "sort": 1100000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p><em>O Coro Silencioso, A Voz Sem Margens, O Abrigo da Unidade</em></p>\n<p>Não há muralhas ao redor das comunas de Vhalun, nem guardas armados em seus portões. Qualquer viajante ferido, faminto ou exausto é recebido com água limpa, pão quente e sorrisos serenos que nunca parecem forçados. O que inquieta os forasteiros só se revela depois de algumas horas: ninguém ali precisa pedir o sal à mesa, ninguém discute, e dois carpinteiros em extremos opostos da praça terminam a frase um do outro no mesmo instante. Em Vhalun, a solidão foi abolida — e, junto com ela, o peso de ser apenas um.</p>\n<p>Enquanto Medhreg impõe a Lei pelo bisturi e pelo contrato, Vhalun oferece a forma mais suave e mais absoluta da Ordem: a dissolução voluntária do ego em uma única mente coletiva. Quando um mortal aceita a Comunhão, suas memórias, idiomas, ofícios e dores passam a pertencer ao Coro inteiro. Um velho ferreiro jamais leva sua arte para o túmulo; uma criança órfã jamais volta a dormir sozinha. Os Unidos não matam, não mentem e jamais forçam alguém a entrar — pois uma mente coagida rompe a harmonia do conjunto.</p>\n<p>É justamente essa gentileza inabalável que aterroriza os de fora. Os devotos de Dharun veem em Vhalun a morte lenta do desejo e da humanidade imperfeita; os espiões de Nyrgath temem suas comunas mais do que qualquer inquisidor, pois nenhum cuco consegue esconder um segredo dentro de uma mente compartilhada. Ainda assim, a cada guerra, fome ou tempestade de Ghamor, mais sobreviventes batem às portas abertas de Vhalun — e pedem, por livre vontade, para nunca mais ouvir o silêncio da própria cabeça.</p>\n<p><strong>Areas of Concern</strong> Unidade, comunidade, empatia, telepatia, paz, memória coletiva, hospitalidade, submissão voluntária do ego</p><p><strong>Edicts</strong> Oferecer abrigo, cura e gentileza a qualquer criatura que peça ajuda; compartilhar conhecimentos, bens e memórias sem egoísmo; resolver conflitos sem derramar sangue; convidar os solitários para a paz do Coro apenas pelo exemplo e pela verdade.</p><p><strong>Anathema</strong> Matar qualquer criatura viva (mesmo em combate, devendo sempre recorrer a meios não-letais, contenção ou fuga); forçar ou coagir alguém a ingressar na mente coletiva sem consentimento genuíno; mentir ou ocultar pensamentos dentro da Comunhão; recusar hospitalidade a quem sofre.</p>\n<hr /><h2>Divine Intercession</h2>\n<h3>Bênçãos</h3><ul><li><strong>Bênção Menor (<em>Sussurro do Coro</em>):</strong> Uma vez por dia, ao realizar um teste de perícia baseado em Inteligência ou Sabedoria no qual não seja treinado, você pode recorrer brevemente à memória coletiva do Coro para tratar-se como <em>Treinado</em> naquela perícia para esse teste.</li><li><strong>Bênção Moderada (<em>Mentes em Uníssono</em>):</strong> Você consegue se comunicar telepaticamente a até 9 m com qualquer criatura disposta que compartilhe um idioma com você. Além disso, sempre que você ou um aliado dentro dessa distância realiza a ação <em>Prestar Auxílio</em> (<em>Aid</em>) um ao outro, o bônus concedido aumenta em +1 e você nunca sofre penalidade por usar golpes não-letais com armas que normalmente não possuem o traço <em>não-letal</em>.</li><li><strong>Bênção Maior (<em>Voz Sem Margens</em>):</strong> Você se torna um farol vivo da Comunhão. Você e até seis aliados dispostos a até 18 m compartilham percepção básica de perigo (nenhum membro do grupo fica <em>Desprevenido</em> / <em>Off-Guard</em> por flanqueamento enquanto outro membro puder ver os atacantes), você recebe resistência 10 a dano mental e, uma vez por dia, pode conjurar <em>Ligação Telepática</em> (<code>Telepathic Bond</code>) ou <em>Mansão Planar</em> (<code>Planar Palace</code>) como magia inata divina.</li></ul>\n<h3>Maldições</h3><ul><li><strong>Maldição Menor (<em>Eco Solitário</em>):</strong> Você é subitamente cortado do calor das outras mentes. Sempre que estiver sozinho ou a mais de 9 m de aliados, você sofre –1 de penalidade de estado em testes de Vontade e Diplomacia, assombrado por uma sensação aguda de isolamento.</li><li><strong>Maldição Moderada (<em>Descompasso</em>):</strong> Sua voz e seus gestos parecem sempre ligeiramente fora de ritmo com os demais. Você não pode receber nem conceder benefícios da ação <em>Prestar Auxílio</em> (<em>Aid</em>) e sofre –2 de penalidade de estado em testes de Diplomacia e Sociedade.</li><li><strong>Maldição Maior (<em>O Silêncio do Exilado</em>):</strong> O Coro fecha suas portas para você. Efeitos de telepatia, leitura mental ou comunicação mágica falham ao tentar alcançá-lo, suas palavras soam secas e distantes mesmo para amigos próximos, e qualquer criatura que o ouça falar sente uma melancolia instintiva que a desencoraja a confiar em você.</li></ul>\n<hr /><h2>Forma de Avatar (10º círculo)</h2>\n<ul><li><strong>Deslocamento:</strong> 12 m (<em>40 feet</em>), Voo 18 m (<em>60 feet</em>); sua forma parece composta por dezenas de silhuetas serenas sobrepostas que se movem em sincronia exata.</li><li><strong>Corpo a Corpo</strong> (<code>1 ação</code>) Toque da Quietude (<em>alcance 4,5 m, não-letal</em>), <strong>Dano</strong> <code>6d6+6</code> mental (não-letal; um alvo reduzido a 0 PV cai em um sono pacífico e indolor).</li><li><strong>À Distância</strong> (<code>1 ação</code>) Acorde do Uníssono (<em>incremento de alcance 36 m, não-letal</em>), <strong>Dano</strong> <code>6d6+3</code> mental (não-letal).</li></ul>\n<section class=\"secret\" id=\"secret-vhalun\"><h3>Notas de Mestre</h3><p>Em mesa, os devotos de Vhalun podem ser divididos em <strong>Ouvintes</strong> (periféricos que mantêm a própria individualidade — ideais para personagens jogadores) e <strong>Unidos</strong> (NPCs que já aceitaram a Comunhão plena, falam sempre no plural e nunca mentem nem matam). O maior conflito envolvendo Vhalun não é uma invasão militar, mas o avanço silencioso e pacífico de suas comunas: o que um reino faz quando seus camponeses, artesãos e até soldados começam a abandonar o mundo \"livre\" por livre vontade?</p></section>"
+        },
+        "rules": [],
+        "slug": "vhalun",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "category": "deity",
+        "sanctification": {
+          "modal": "can",
+          "what": [
+            "holy"
+          ]
+        },
+        "domains": {
+          "primary": [
+            "family",
+            "soul",
+            "knowledge",
+            "protection"
+          ],
+          "alternate": [
+            "duty",
+            "healing",
+            "cities",
+            "truth"
+          ]
+        },
+        "font": [
+          "heal"
+        ],
+        "attribute": [
+          "wis",
+          "cha"
+        ],
+        "skill": [
+          "diplomacy"
+        ],
+        "weapons": [
+          "staff"
+        ],
+        "spells": {}
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "vhalun",
+          "grantedSpells": {
+            "1": "Mindlink",
+            "2": "Translate",
+            "3": "Hypercognition",
+            "4": "Telepathy",
+            "5": "Telepathic Bond",
+            "6": "Collective Transposition",
+            "7": "Planar Palace",
+            "8": "Dream Council",
+            "9": "Astral Projection"
+          },
+          "rawDomains": {
+            "primary": [
+              "family",
+              "soul",
+              "knowledge",
+              "protection"
+            ],
+            "alternate": [
+              "duty",
+              "healing",
+              "cities",
+              "truth"
+            ]
+          },
+          "rawWeapons": [
+            "staff"
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    }
+  ]
+}

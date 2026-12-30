@@ -1,0 +1,987 @@
+{
+  "folders": [
+    {
+      "_id": "QBS1mxYdzDkuqsZ3",
+      "name": "Class Archetypes & Subclasses",
+      "type": "Item",
+      "folder": null,
+      "sorting": "a",
+      "sort": 100000,
+      "color": "#2c4a6e",
+      "description": "",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "Q9mZpaQFfgtzrY8H",
+      "name": "Activities & Actions",
+      "type": "Item",
+      "folder": null,
+      "sorting": "a",
+      "sort": 200000,
+      "color": "#6b3a2e",
+      "description": "",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "YMHskulgptDXETBr",
+      "name": "Effects & Curses",
+      "type": "Item",
+      "folder": null,
+      "sorting": "a",
+      "sort": 300000,
+      "color": "#53326b",
+      "description": "",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    }
+  ],
+  "items": [
+    {
+      "_id": "6JMpDKbqoZAUproQ",
+      "name": "Kinetic Knight",
+      "type": "feat",
+      "img": "icons/magic/earth/barrier-stone-explosion-debris.webp",
+      "folder": "QBS1mxYdzDkuqsZ3",
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>While most kineticists channel elemental power from a safe distance, a kinetic knight wades directly into the thick of battle. Clad in heavy armor and wielding a blade of pure elemental energy alongside a warded shield, a kinetic knight trades ranged versatility for unmatched resilience and martial presence on the front lines.</p><p>If you select the Kinetic Knight class archetype, you must select <strong>Kinetic Knight Dedication</strong> as your 2nd-level class feat. You make the following adjustments to the kineticist class at 1st level:</p><ul><li><strong>Courtly:</strong> You become trained in Diplomacy. If you were already trained in Diplomacy (from your background or class, for example), you become trained in a skill of your choice.</li><li><strong>Armor Proficiencies:</strong> You become trained in medium armor.</li><li><strong>Elemental Blade:</strong> You gain the <strong>Weapon Infusion</strong> kineticist feat as a bonus feat, but you can use it only on melee Elemental Blasts. You lose the ability to make ranged Elemental Blasts; all of your Elemental Blasts are melee. Your melee Elemental Blasts count as melee weapon Strikes for the purposes of feats, activities, and other abilities that require or modify a Strike (though they still use your impulse attack modifier and damage).<br />When you use Weapon Infusion on a melee Elemental Blast, your elemental blade remains manifested in one of your hands until the start of your next turn, retaining the damage type and weapon traits you chose. While manifested, the blade counts as a one-handed melee weapon for the purposes of flanking, reactions, and feats. It doesn't prevent you from using that hand to Channel Elements or use impulses, though you cannot hold another item in that hand while the blade is manifested. You can dismiss the blade as a free action.</li></ul>"
+        },
+        "rules": [
+          {
+            "key": "ActiveEffectLike",
+            "mode": "upgrade",
+            "path": "system.skills.diplomacy.rank",
+            "value": 1
+          },
+          {
+            "key": "ActiveEffectLike",
+            "mode": "upgrade",
+            "path": "system.proficiencies.defenses.medium.rank",
+            "value": 1
+          },
+          {
+            "key": "RollOption",
+            "domain": "all",
+            "option": "class-archetype:kinetic-knight"
+          }
+        ],
+        "slug": "kinetic-knight-class-archetype",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "kineticist"
+          ],
+          "rarity": "uncommon"
+        },
+        "level": {
+          "value": 1
+        },
+        "category": "classfeature",
+        "onlyLevel1": true,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "location": null
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "kinetic-knight-class-archetype",
+          "pendingGrants": [
+            {
+              "pack": "pf2e.feats-srd",
+              "slug": "weapon-infusion"
+            }
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "vnkK15W5O8BuBBEv",
+      "name": "Choir (Oracle Mystery)",
+      "type": "feat",
+      "img": "icons/magic/perception/third-eye-blue-red.webp",
+      "folder": "QBS1mxYdzDkuqsZ3",
+      "sort": 200000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>You have not fully dissolved into the collective mind of @UUID[Compendium.brasilis.deities.Item.C6VkdQurtlnIWD9R]{Vhalun}, <em>The Silent Choir</em>, yet you carry an open rift in your consciousness. At rest, you are an ordinary individual locked inside the quiet of your own skull. The deeper you draw upon your mystery, the louder the serene chorus grows—lending you the skills, senses, and reflexes of thousands of willing minds at the cost of your own boundaries.</p>\n<ul>\n<li><strong>Mystery Skill:</strong> Diplomacy</li>\n<li><strong>Granted Spells:</strong> <strong>Cantrip</strong> <em>message</em>; <strong>1st</strong> <em>mindlink</em>; <strong>2nd</strong> <em>translate</em>; <strong>3rd</strong> <em>hypercognition</em></li>\n<li><strong>Revelation Spells:</strong> <strong>Initial</strong> @UUID[Compendium.brasilis.spells.Item.HWslO49znwZckdvo]{Whisper of a Thousand Hands}; <strong>Advanced</strong> @UUID[Compendium.brasilis.spells.Item.kDzvRl9kGiN9CmCX]{Shared Burden}; <strong>Greater</strong> @UUID[Compendium.brasilis.spells.Item.vRigTx3MQqVFcqZC]{Chord of Stillness}</li>\n<li><strong>Related Domains:</strong> Family, Soul, Knowledge, Protection</li>\n</ul>\n<hr />\n<h2>Curse: Dissolution of the Self</h2>\n<p>Track your curse stages with @UUID[Compendium.brasilis.class-options.Item.DPKVCgYtC7CZMDMF]{Curse: Dissolution of the Self (Choir)}. Your curse measures how deeply you have submerged your ego into the hive mind. You start at <strong>cursebound 0</strong> and increase your cursebound value by 1 whenever you use an ability with the <code>cursebound</code> trait (up to your normal oracle maximum: 2 at 1st level, 3 at 11th level, and 4 at 17th level). <strong>Refocusing</strong> closes the link and resets your cursebound value to 0.</p>\n<h3>Cursebound 0 — Individual Silence</h3>\n<p>You have no connection to the hive mind. You experience no benefits and suffer no penalties from your curse.</p>\n<h3>Cursebound 1 — The Murmur</h3>\n<p>Soft, harmonious thoughts begin to drift at the edges of your awareness.</p>\n<ul>\n<li><strong>Hive Mind:</strong> You gain telepathy with a range of 30 feet with willing allies. Additionally, you can add the <code>nonlethal</code> trait to any spell you cast that deals damage without penalty.</li>\n<li><strong>Curse:</strong> You take a <strong>–1 status penalty</strong> to Deception and Intimidation checks, as your thoughts leak outward and your demeanor becomes unsettlingly serene. You cannot willingly lie to any creature you are telepathically connected to.</li>\n</ul>\n<h3>Cursebound 2 — The Partial Choir</h3>\n<p>The collective memory of the Choir spills into your mind, lending you skills you never learned while stripping away your capacity for violence.</p>\n<ul>\n<li><strong>Hive Mind:</strong> Your telepathy range increases to 60 feet. You are temporarily <strong>trained</strong> in all Intelligence- and Wisdom-based skills (if you aren't already). You can also use the <strong>Aid</strong> reaction telepathically for any willing ally within 30 feet, without needing to be adjacent.</li>\n<li><strong>Curse:</strong> Your status penalty to Deception and Intimidation checks increases to <strong>–2</strong>. Your mental barriers are wide open: you gain <strong>weakness to mental damage</strong> equal to your cursebound value (or half your level, whichever is higher). Furthermore, all Strikes and damaging spells you use automatically gain the <code>nonlethal</code> trait.</li>\n</ul>\n<h3>Cursebound 3 — Voice Without Margins <em>(11th Level+)</em></h3>\n<p>Your individuality frays; you involuntarily speak in the plural (\"we\") and share the perception of those around you.</p>\n<ul>\n<li><strong>Hive Mind:</strong> Your telepathy range increases to 120 feet. You and willing allies within 30 feet are not off-guard to flanking as long as at least one connected ally can see the attacker. You gain a <strong>+2 status bonus</strong> to Recall Knowledge checks.</li>\n<li><strong>Curse:</strong> Your status penalty to Deception and Intimidation checks increases to <strong>–3</strong>, and your weakness to mental damage continues to scale. Whenever a willing ally within 30 feet takes a critical hit, the empathic echo deals mental damage to you equal to your cursebound value.</li>\n</ul>\n<h3>Cursebound 4 — Full Communion <em>(17th Level+)</em></h3>\n<p>You become a living conduit of Vhalun's unity, barely distinguishing where you end and your allies begin.</p>\n<ul>\n<li><strong>Hive Mind:</strong> Your telepathy range increases to 300 feet. You can cast touch-range spells on any willing connected ally within 60 feet. Once per turn, you can use <strong>Aid</strong> for a connected ally within 30 feet as a free action.</li>\n<li><strong>Curse:</strong> Your status penalty to Deception and Intimidation checks increases to <strong>–4</strong>. You cannot take any action that deals lethal damage. If you are reduced to 0 Hit Points while cursebound 4, your consciousness begins to drift permanently into the Choir; in addition to normal recovery, an ally must succeed at a Diplomacy check (standard DC for your level) or restore Hit Points to you magically to call you back to your individual self.</li>\n</ul>"
+        },
+        "rules": [
+          {
+            "key": "ActiveEffectLike",
+            "mode": "upgrade",
+            "path": "system.skills.diplomacy.rank",
+            "value": 1
+          },
+          {
+            "key": "RollOption",
+            "domain": "all",
+            "option": "class:oracle:mystery:choir"
+          }
+        ],
+        "slug": "choir-oracle-mystery",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "oracle"
+          ],
+          "rarity": "uncommon"
+        },
+        "level": {
+          "value": 1
+        },
+        "category": "classfeature",
+        "onlyLevel1": true,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "location": null
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "choir-oracle-mystery"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "J4TIkKjUQ8D3hfFQ",
+      "name": "Nanite (Sorcerer Bloodline)",
+      "type": "feat",
+      "img": "icons/magic/lightning/orb-ball-blue.webp",
+      "folder": "QBS1mxYdzDkuqsZ3",
+      "sort": 300000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>Millions of microscopic arcane-technological constructs course through your bloodstream—a living inheritance from fallen star-vessels, ancient artificers, or forbidden alchemical experiments. Your nanites rewrite flesh, bend magnetism, surge with bioelectric arcs, and knit your body back together from the brink of death.</p>\n<ul>\n<li><strong>Spell List:</strong> Arcane</li>\n<li><strong>Bloodline Skills:</strong> Arcana, Crafting</li>\n<li><strong>Sorcerous Gifts:</strong> <strong>Cantrip</strong> <em>electric arc</em>; <strong>1st</strong> <em>illusory disguise</em>; <strong>2nd</strong> <em>magnetic repulsion</em>; <strong>3rd</strong> <em>magnetic acceleration</em>; <strong>4th</strong> <em>vapor form</em>; <strong>5th</strong> <em>elemental form</em> (metal only); <strong>6th</strong> <em>truesight</em>; <strong>7th</strong> <em>energy aegis</em>; <strong>8th</strong> <em>ferrous form</em>; <strong>9th</strong> <em>metamorphosis</em></li>\n<li><strong>Bloodline Spells:</strong> <strong>Initial</strong> @UUID[Compendium.brasilis.spells.Item.USgIcK5gqlLmcyX1]{Nanite Surge}; <strong>Advanced</strong> @UUID[Compendium.brasilis.spells.Item.Jy7usEr5uSrvlmSh]{Nanite Strike}; <strong>Greater</strong> @UUID[Compendium.brasilis.spells.Item.Z6P9ke0d6zxgKAoh]{Distributed Body}</li>\n<li><strong>Blood Magic:</strong> Microscopic nanites surge to harden your defenses or jolt a foe with bioelectric arcs. Either <strong>you gain a +1 status bonus to saving throws against spells and magical effects</strong> until the start of your next turn (@UUID[Compendium.brasilis.class-options.Item.UBPgcagmXWBBb0oP]{Effect: Blood Magic (Nanite)}), <strong>or</strong> <strong>one target</strong> of the spell takes <strong>1 electricity damage per spell rank</strong> (if the target is an enemy, only if it failed its save or was hit by the spell).</li>\n</ul>"
+        },
+        "rules": [
+          {
+            "key": "ActiveEffectLike",
+            "mode": "upgrade",
+            "path": "system.skills.arcana.rank",
+            "value": 1
+          },
+          {
+            "key": "ActiveEffectLike",
+            "mode": "upgrade",
+            "path": "system.skills.crafting.rank",
+            "value": 1
+          },
+          {
+            "key": "RollOption",
+            "domain": "all",
+            "option": "bloodline:nanite"
+          }
+        ],
+        "slug": "nanite-bloodline",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "sorcerer"
+          ],
+          "rarity": "uncommon"
+        },
+        "level": {
+          "value": 1
+        },
+        "category": "classfeature",
+        "onlyLevel1": true,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "location": null
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "nanite-bloodline"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "OdOdLn2sf962np1l",
+      "name": "Starsoul (Sorcerer Bloodline)",
+      "type": "feat",
+      "img": "icons/magic/light/explosion-star-blue-small.webp",
+      "folder": "QBS1mxYdzDkuqsZ3",
+      "sort": 400000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>You carry the cold brilliance of the Dark Tapestry and the burning heart of distant suns in your veins. Whether an ancestor gazed too long into a falling star, survived a brush with the airless void, or was born beneath a portentous conjunction, your magic weaves starlight, crushing gravity, and cosmic fire into reality.</p>\n<ul>\n<li><strong>Spell List:</strong> Arcane</li>\n<li><strong>Bloodline Skills:</strong> Arcana, Nature</li>\n<li><strong>Sorcerous Gifts:</strong> <strong>Cantrip</strong> <em>light</em>; <strong>1st</strong> <em>phantasmal minion</em>; <strong>2nd</strong> <em>revealing light</em>; <strong>3rd</strong> <em>gravity well</em>; <strong>4th</strong> <em>flicker</em>; <strong>5th</strong> <em>scouting eye</em>; <strong>6th</strong> <em>repulsion</em>; <strong>7th</strong> <em>reverse gravity</em>; <strong>8th</strong> <em>polar ray</em>; <strong>9th</strong> <em>falling stars</em></li>\n<li><strong>Bloodline Spells:</strong> <strong>Initial</strong> @UUID[Compendium.brasilis.spells.Item.lDqMtbpz1fCm0qUP]{Minute Meteors}; <strong>Advanced</strong> @UUID[Compendium.brasilis.spells.Item.OkIuCcDjb5NTnHuh]{Aurora Borealis}; <strong>Greater</strong> @UUID[Compendium.brasilis.spells.Item.dalNmLvaWICLdLZs]{Breach the Gulf}</li>\n<li><strong>Blood Magic:</strong> Sparkling starlight and the chill of the void accompany your spell. Either <strong>one target</strong> of the spell is <em>dazzled</em> for 1 round as motes of starlight flare before its eyes (if the target is an enemy, only if it failed its save or was hit by the spell), <strong>or</strong> you gain <strong>resistance to cold and fire</strong> equal to the spell's rank until the start of your next turn (@UUID[Compendium.brasilis.class-options.Item.QJo6rT2Bn1F9qZvS]{Effect: Blood Magic (Starsoul)}).</li>\n</ul>"
+        },
+        "rules": [
+          {
+            "key": "ActiveEffectLike",
+            "mode": "upgrade",
+            "path": "system.skills.arcana.rank",
+            "value": 1
+          },
+          {
+            "key": "ActiveEffectLike",
+            "mode": "upgrade",
+            "path": "system.skills.nature.rank",
+            "value": 1
+          },
+          {
+            "key": "RollOption",
+            "domain": "all",
+            "option": "bloodline:starsoul"
+          }
+        ],
+        "slug": "starsoul-bloodline",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "sorcerer"
+          ],
+          "rarity": "uncommon"
+        },
+        "level": {
+          "value": 1
+        },
+        "category": "classfeature",
+        "onlyLevel1": true,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "location": null
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "starsoul-bloodline"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "98Hwrw5EYqPXnyVU",
+      "name": "Manifest Blade",
+      "type": "action",
+      "img": "icons/weapons/swords/sword-runed-glowing.webp",
+      "folder": "Q9mZpaQFfgtzrY8H",
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>You summon your bound blade from an extradimensional space directly into a free hand from any distance on the same plane. You can dismiss your bound blade as a free action, and it automatically vanishes if it remains out of your possession for more than 1 round (unless sustained by an ability such as <em>Autonomous Blade</em>).</p><p><strong>Spirit Form (1 action, concentrate):</strong> You can dismiss the physical blade to manifest its consciousness as a Tiny spirit, spark, or shadow in an adjacent square following standard familiar rules. Using Manifest Blade recalls it into blade form.</p>"
+        },
+        "rules": [],
+        "slug": "manifest-blade",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "value": [
+            "concentrate",
+            "magical"
+          ],
+          "rarity": "common"
+        },
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 1
+        },
+        "category": "interaction"
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "manifest-blade"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "d3jmEeTkT9QvYyRn",
+      "name": "Shape & Attune",
+      "type": "action",
+      "img": "icons/magic/weapons/weapon-enchanted-glow-blue.webp",
+      "folder": "Q9mZpaQFfgtzrY8H",
+      "sort": 200000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p><em>(Gains your bound blade's tradition trait.)</em></p><p>You reshape your bound blade into any other weapon in the <code>sword</code> group with which you are proficient (retaining all of its runes), or you attune its edge to your bloodline for 1 minute, changing the blade's base damage type to <code>spirit</code> or to a damage type associated with your bloodline (such as <code>acid</code>, <code>cold</code>, <code>electricity</code>, <code>fire</code>, <code>mental</code>, <code>vitality</code>, or <code>void</code>, subject to GM approval).</p>"
+        },
+        "rules": [],
+        "slug": "shape-and-attune",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "value": [
+            "concentrate",
+            "magical"
+          ],
+          "rarity": "common"
+        },
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 1
+        },
+        "category": "offensive"
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "shape-and-attune"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "D1QEyY8B60J4QA6N",
+      "name": "Chaining Strike",
+      "type": "action",
+      "img": "icons/magic/control/debuff-chains-shackle-movement-blue.webp",
+      "folder": "Q9mZpaQFfgtzrY8H",
+      "sort": 300000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p><strong>Requirements</strong> You are wielding your bound blade. <em>(Gains your bound blade's tradition trait.)</em></p><hr /><p>Make a melee Strike with your bound blade. If the Strike hits, spectral weight drags at the target's limbs and spirit; the target must attempt a @Check[fortitude|against:spell] saving throw against your <strong>spell DC</strong>.</p><ul><li><strong>Critical Success:</strong> The target is unaffected by the additional effect.</li><li><strong>Success:</strong> The target takes a –5-foot status penalty to its Speed until the start of your next turn.</li><li><strong>Failure:</strong> The target is <em>clumsy 1</em> and takes a –10-foot status penalty to its Speed until the start of your next turn.</li><li><strong>Critical Failure:</strong> The target is <em>clumsy 2</em>, <em>slowed 1</em>, and <em>immobilized</em> (Escape against your spell DC) for 1 round.</li></ul>"
+        },
+        "rules": [],
+        "slug": "chaining-strike",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "value": [
+            "magical"
+          ],
+          "rarity": "common"
+        },
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 2
+        },
+        "category": "offensive"
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "chaining-strike"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "pPz78Rc9uXcVABAm",
+      "name": "Sever Spirit",
+      "type": "action",
+      "img": "icons/skills/melee/strike-blade-horned-purple.webp",
+      "folder": "Q9mZpaQFfgtzrY8H",
+      "sort": 400000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p><strong>Requirements</strong> You are wielding your bound blade. <em>(Gains your bound blade's tradition trait.)</em></p><hr /><p>Make a melee Strike with your bound blade. All damage dealt by the weapon on this Strike becomes <code>spirit</code> damage. If the Strike hits, the target must attempt a @Check[fortitude|against:spell] saving throw against your <strong>spell DC</strong>.</p><ul><li><strong>Critical Success:</strong> The target is unaffected by the additional effect.</li><li><strong>Success:</strong> The target becomes <em>enfeebled 1</em> or <em>clumsy 1</em> (your choice) until the end of your next turn.</li><li><strong>Failure:</strong> The target becomes <em>enfeebled 1</em> and <em>clumsy 1</em> until the end of your next turn.</li><li><strong>Critical Failure:</strong> The target becomes <em>drained 1</em>, <em>enfeebled 2</em>, and <em>clumsy 2</em> for 1 minute.</li></ul>"
+        },
+        "rules": [],
+        "slug": "sever-spirit",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "value": [
+            "magical"
+          ],
+          "rarity": "common"
+        },
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 2
+        },
+        "category": "offensive"
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "sever-spirit"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "DPKVCgYtC7CZMDMF",
+      "name": "Curse: Dissolution of the Self (Choir)",
+      "type": "effect",
+      "img": "icons/magic/perception/third-eye-blue-red.webp",
+      "folder": "YMHskulgptDXETBr",
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>Tracks your <strong>Choir</strong> Oracle Mystery cursebound value (0 to 4). Adjust the badge counter as you use <code>cursebound</code> abilities; Refocusing resets it to 0.</p><ul><li><strong>Stage 1 (The Murmur):</strong> Telepathy 30 ft; optional <code>nonlethal</code> spells; –1 status penalty to Deception &amp; Intimidation.</li><li><strong>Stage 2 (The Partial Choir):</strong> Telepathy 60 ft; trained in all INT/WIS skills; telepathic Aid 30 ft; –2 Deception &amp; Intimidation; weakness to mental damage equal to max(cursebound, half level); all attacks/spells are <code>nonlethal</code>.</li><li><strong>Stage 3 (Voice Without Margins, 11+):</strong> Telepathy 120 ft; allies within 30 ft immune to flanking if any sees attacker; +2 status bonus to Recall Knowledge; –3 Deception &amp; Intimidation; empathic mental damage on ally crits.</li><li><strong>Stage 4 (Full Communion, 17+):</strong> Telepathy 300 ft; touch spells at 60 ft; free-action Aid 1/turn; –4 Deception &amp; Intimidation; cannot deal lethal damage.</li></ul>"
+        },
+        "rules": [
+          {
+            "key": "FlatModifier",
+            "selector": [
+              "deception",
+              "intimidation"
+            ],
+            "value": "-@item.badge.value",
+            "type": "status",
+            "predicate": [
+              {
+                "gte": [
+                  "item:badge:value",
+                  1
+                ]
+              }
+            ],
+            "label": "Dissolution of the Self"
+          },
+          {
+            "key": "Weakness",
+            "type": "mental",
+            "value": "max(@item.badge.value, floor(@actor.level / 2))",
+            "predicate": [
+              {
+                "gte": [
+                  "item:badge:value",
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "key": "FlatModifier",
+            "selector": "skill-check",
+            "value": 2,
+            "type": "status",
+            "predicate": [
+              {
+                "gte": [
+                  "item:badge:value",
+                  3
+                ]
+              },
+              "action:recall-knowledge"
+            ],
+            "label": "Voice Without Margins (Recall Knowledge)"
+          }
+        ],
+        "slug": "effect-dissolution-of-the-self",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "curse",
+            "oracle"
+          ]
+        },
+        "level": {
+          "value": 1
+        },
+        "duration": {
+          "value": -1,
+          "unit": "unlimited",
+          "expiry": null,
+          "sustained": false
+        },
+        "start": {
+          "value": 0,
+          "initiative": null
+        },
+        "tokenIcon": {
+          "show": true
+        },
+        "badge": {
+          "type": "counter",
+          "value": 1,
+          "min": 0,
+          "max": 4,
+          "labels": [
+            "0: Individual Silence",
+            "1: The Murmur",
+            "2: The Partial Choir",
+            "3: Voice Without Margins",
+            "4: Full Communion"
+          ]
+        },
+        "context": null,
+        "unidentified": false
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "effect-dissolution-of-the-self"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "UBPgcagmXWBBb0oP",
+      "name": "Effect: Blood Magic (Nanite)",
+      "type": "effect",
+      "img": "icons/magic/lightning/orb-ball-blue.webp",
+      "folder": "YMHskulgptDXETBr",
+      "sort": 200000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>Microscopic nanites harden your defenses. You gain a <strong>+1 status bonus</strong> to saving throws against spells and magical effects until the start of your next turn.</p>"
+        },
+        "rules": [
+          {
+            "key": "FlatModifier",
+            "selector": "saving-throw",
+            "value": 1,
+            "type": "status",
+            "predicate": [
+              {
+                "or": [
+                  "item:type:spell",
+                  "item:trait:magical"
+                ]
+              }
+            ],
+            "label": "Blood Magic (Nanite)"
+          }
+        ],
+        "slug": "effect-blood-magic-nanite",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "sorcerer"
+          ]
+        },
+        "level": {
+          "value": 1
+        },
+        "duration": {
+          "value": 1,
+          "unit": "rounds",
+          "expiry": "turn-start",
+          "sustained": false
+        },
+        "start": {
+          "value": 0,
+          "initiative": null
+        },
+        "tokenIcon": {
+          "show": true
+        },
+        "badge": null,
+        "context": null,
+        "unidentified": false
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "effect-blood-magic-nanite"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "QJo6rT2Bn1F9qZvS",
+      "name": "Effect: Blood Magic (Starsoul)",
+      "type": "effect",
+      "img": "icons/magic/light/explosion-star-blue-small.webp",
+      "folder": "YMHskulgptDXETBr",
+      "sort": 300000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>You gain <strong>resistance to cold and fire</strong> equal to the triggering spell's rank (set the badge counter to the spell rank) until the start of your next turn.</p>"
+        },
+        "rules": [
+          {
+            "key": "Resistance",
+            "type": "cold",
+            "value": "@item.badge.value"
+          },
+          {
+            "key": "Resistance",
+            "type": "fire",
+            "value": "@item.badge.value"
+          }
+        ],
+        "slug": "effect-blood-magic-starsoul",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "sorcerer"
+          ]
+        },
+        "level": {
+          "value": 1
+        },
+        "duration": {
+          "value": 1,
+          "unit": "rounds",
+          "expiry": "turn-start",
+          "sustained": false
+        },
+        "start": {
+          "value": 0,
+          "initiative": null
+        },
+        "tokenIcon": {
+          "show": true
+        },
+        "badge": {
+          "type": "counter",
+          "value": 1,
+          "min": 1,
+          "max": 10
+        },
+        "context": null,
+        "unidentified": false
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "effect-blood-magic-starsoul"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "xKHjWkQbAQLGDOcL",
+      "name": "Effect: Unleash the Black Blade",
+      "type": "effect",
+      "img": "icons/magic/unholy/weapon-blade-purple.webp",
+      "folder": "YMHskulgptDXETBr",
+      "sort": 400000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>Your bound blade is unleashed:</p><ul><li>Your attacks with your bound blade deal an extra <strong>2d6 spirit or void damage</strong> (<strong>3d6</strong> at 18th level) and ignore resistances to that damage type.</li><li>Your bound blade's melee reach increases by <strong>5 feet</strong>, and the range of <em>projected blade</em> increases by <strong>30 feet</strong>.</li><li><strong>The Toll:</strong> At the end of each of your turns while unleashed, consume 1 Focus Point (or take void/spirit damage equal to your level and become/increase <em>drained 1</em>).</li></ul>"
+        },
+        "rules": [
+          {
+            "key": "ChoiceSet",
+            "prompt": "Unleash the Black Blade Damage Type",
+            "flag": "unleashDamageType",
+            "choices": [
+              {
+                "label": "Spirit",
+                "value": "spirit"
+              },
+              {
+                "label": "Void",
+                "value": "void"
+              }
+            ]
+          },
+          {
+            "key": "DamageDice",
+            "selector": "strike-damage",
+            "diceNumber": "ternary(gte(@actor.level, 18), 3, 2)",
+            "dieSize": "d6",
+            "damageType": "{item|flags.pf2e.rulesSelections.unleashDamageType}",
+            "predicate": [
+              "item:group:sword"
+            ],
+            "label": "Unleash the Black Blade"
+          }
+        ],
+        "slug": "effect-unleash-the-black-blade",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "magical"
+          ]
+        },
+        "level": {
+          "value": 14
+        },
+        "duration": {
+          "value": -1,
+          "unit": "unlimited",
+          "expiry": null,
+          "sustained": false
+        },
+        "start": {
+          "value": 0,
+          "initiative": null
+        },
+        "tokenIcon": {
+          "show": true
+        },
+        "badge": null,
+        "context": null,
+        "unidentified": false
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "effect-unleash-the-black-blade"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    }
+  ]
+}

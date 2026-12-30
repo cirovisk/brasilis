@@ -1,0 +1,521 @@
+{
+  "folders": [
+    {
+      "_id": "oA17yynIHBHFfyev",
+      "name": "Ancestries",
+      "type": "Item",
+      "folder": null,
+      "sorting": "a",
+      "sort": 100000,
+      "color": "#5c4d3c",
+      "description": "",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "aaDzTabOb2C496FQ",
+      "name": "Dustbound Heritages",
+      "type": "Item",
+      "folder": null,
+      "sorting": "a",
+      "sort": 200000,
+      "color": "#7a6650",
+      "description": "",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    }
+  ],
+  "items": [
+    {
+      "_id": "mDjSKfqKF3dpy5W4",
+      "name": "Dustbound",
+      "type": "ancestry",
+      "img": "icons/magic/death/skull-horned-worn-fire-blue.webp",
+      "folder": "oA17yynIHBHFfyev",
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>Long ago, an entire people of the high peaks bound themselves to an unbreakable ritual of dry immortality—trading warmth, breath, and peaceful death for an eternity of desiccated bone, leathered skin, and windborne ash. Armed with knapped flint and obsidian and sustained by millenary resolve, the dustbound endure across ages where empires crumble into sand.</p>\n<hr />\n<h2>Special Abilities</h2>\n<ul>\n<li><strong>Basic Undead Benefits (Remaster):</strong>\n  <ul>\n    <li><strong>Death &amp; Affliction Resilience:</strong> You are immune to <code>death</code> effects, and you gain a <strong>+1 circumstance bonus</strong> to saving throws against <code>disease</code> and <code>poison</code>.</li>\n    <li><strong>Breathless Frame:</strong> You don't need to eat, drink, or breathe (making you immune to suffocation and altitude sickness). Instead of sleeping, you enter a state of motionless <em>quiescence</em> for 4 hours per day to restore your body and mind.</li>\n    <li><strong>Undead Survival:</strong> Unlike mindless undead, you aren't automatically destroyed at 0 Hit Points; you fall unconscious and enter the <em>dying</em> condition as normal. If you die, your remains collapse into dry bone and windblown ash.</li>\n    <li><strong>Nature of the Vow (Optional Void Healing):</strong> When you select this ancestry at 1st level, choose whether the ritual sustaining your body channels <strong>void energy</strong> or <strong>ancestral ash and willpower</strong>:\n      <ul>\n        <li><em>Void-Sustained:</em> You gain <strong>Void Healing</strong> (you are damaged by <code>vitality</code> damage and aren't healed by <code>vitality</code> healing effects; you don't take <code>void</code> damage and are healed by <code>void</code> effects that heal undead).</li>\n        <li><em>Ash-Sustained:</em> You do not gain Void Healing; <code>vitality</code> healing effects and standard Medicine checks mend your preserved frame normally, while <code>void</code> damage affects you as normal.</li>\n      </ul>\n    </li>\n  </ul>\n</li>\n<li><strong>Dry Immortality:</strong> Accustomed to frozen peaks and endless marches, you treat environmental effects of severe cold as moderate cold and extreme cold as severe cold. In addition, you do not become <em>fatigued</em> from extended overland forced marches.</li>\n</ul>"
+        },
+        "rules": [
+          {
+            "key": "Immunity",
+            "type": "death-effects"
+          },
+          {
+            "key": "FlatModifier",
+            "selector": "saving-throw",
+            "value": 1,
+            "type": "circumstance",
+            "predicate": [
+              {
+                "or": [
+                  "item:trait:disease",
+                  "item:trait:poison"
+                ]
+              }
+            ],
+            "label": "Basic Undead Benefits (Disease & Poison)"
+          },
+          {
+            "key": "ChoiceSet",
+            "prompt": "Nature of the Vow (Dustbound)",
+            "flag": "natureOfTheVow",
+            "rollOption": "dustbound:vow",
+            "choices": [
+              {
+                "label": "Void-Sustained (Void Healing)",
+                "value": "void-sustained"
+              },
+              {
+                "label": "Ash-Sustained (Vitality Healing)",
+                "value": "ash-sustained"
+              }
+            ]
+          },
+          {
+            "key": "ActiveEffectLike",
+            "mode": "override",
+            "path": "system.attributes.hp.negativeHealing",
+            "value": true,
+            "predicate": [
+              "dustbound:vow:void-sustained"
+            ]
+          }
+        ],
+        "slug": "dustbound",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "value": [
+            "dustbound",
+            "undead"
+          ],
+          "rarity": "uncommon"
+        },
+        "additionalLanguages": {
+          "count": 0,
+          "value": [],
+          "custom": ""
+        },
+        "boosts": {
+          "0": {
+            "value": [
+              "con"
+            ]
+          },
+          "1": {
+            "value": [
+              "wis"
+            ]
+          },
+          "2": {
+            "value": [
+              "str",
+              "dex",
+              "con",
+              "int",
+              "wis",
+              "cha"
+            ]
+          }
+        },
+        "flaws": {
+          "0": {
+            "value": [
+              "cha"
+            ]
+          }
+        },
+        "hands": 2,
+        "hp": 8,
+        "items": {},
+        "languages": {
+          "value": [
+            "common",
+            "necril"
+          ],
+          "custom": ""
+        },
+        "reach": 5,
+        "size": "med",
+        "speed": 25,
+        "vision": "low-light-vision"
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "dustbound",
+          "pendingGrants": [
+            {
+              "pack": "pf2e.ancestryfeatures",
+              "slug": "void-healing",
+              "predicate": [
+                "dustbound:vow:void-sustained"
+              ],
+              "optional": true
+            }
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "sYvtJncNEkSL21iX",
+      "name": "Bonecaster Dustbound",
+      "type": "heritage",
+      "img": "icons/magic/death/bones-crossed-glowing-purple.webp",
+      "folder": "aaDzTabOb2C496FQ",
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>You were among the shamans who wove the ancient ritual of dry immortality, channeling magic through carved bone, stone, and hearth-ash. You become <strong>trained</strong> in <code>Nature</code> or <code>Occultism</code> (your choice). Choose one cantrip from the <code>primal</code> or <code>arcane</code> spell list; you can cast this cantrip as an innate spell of that tradition at will (heightened to half your level rounded up, using your Wisdom or Charisma modifier, whichever is higher).</p>"
+        },
+        "rules": [
+          {
+            "key": "ChoiceSet",
+            "prompt": "Bonecaster Skill",
+            "flag": "bonecasterSkill",
+            "choices": [
+              {
+                "label": "PF2E.Skill.Nature",
+                "value": "nature"
+              },
+              {
+                "label": "PF2E.Skill.Occultism",
+                "value": "occultism"
+              }
+            ]
+          },
+          {
+            "key": "ActiveEffectLike",
+            "mode": "upgrade",
+            "path": "system.skills.{item|flags.pf2e.rulesSelections.bonecasterSkill}.rank",
+            "value": 1
+          }
+        ],
+        "slug": "bonecaster-dustbound",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [],
+          "rarity": "common"
+        },
+        "ancestry": {
+          "name": "Dustbound",
+          "slug": "dustbound",
+          "uuid": "Compendium.brasilis.ancestries-and-heritages.Item.mDjSKfqKF3dpy5W4"
+        }
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "bonecaster-dustbound"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "olb0MxtAGvklyvoO",
+      "name": "Flint-Warrior Dustbound",
+      "type": "heritage",
+      "img": "icons/weapons/axes/axe-stone-flint.webp",
+      "folder": "aaDzTabOb2C496FQ",
+      "sort": 200000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>Your frame was tempered for endless war, with dense petrified bone and sinew that barely yields to mortal steel. You start with <strong>10 Hit Points</strong> from your ancestry instead of 8, and you gain the <strong>Diehard</strong> general feat.</p>"
+        },
+        "rules": [
+          {
+            "key": "ActiveEffectLike",
+            "mode": "add",
+            "path": "system.attributes.ancestryhp",
+            "value": 2
+          }
+        ],
+        "slug": "flint-warrior-dustbound",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [],
+          "rarity": "common"
+        },
+        "ancestry": {
+          "name": "Dustbound",
+          "slug": "dustbound",
+          "uuid": "Compendium.brasilis.ancestries-and-heritages.Item.mDjSKfqKF3dpy5W4"
+        }
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "flint-warrior-dustbound",
+          "pendingGrants": [
+            {
+              "pack": "pf2e.feats-srd",
+              "slug": "diehard"
+            }
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "bAG2uQC9FlAimHDx",
+      "name": "Wind-Walker Dustbound",
+      "type": "heritage",
+      "img": "icons/magic/air/wind-swirl-gray-blue.webp",
+      "folder": "aaDzTabOb2C496FQ",
+      "sort": 300000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>Your desiccated body already sits halfway loose in the mountain gales, letting you glide effortlessly over loose rock and ice. Your base Speed increases to <strong>30 feet</strong>, and you ignore natural difficult terrain caused by snow, ice, scree, or rocky mountain slopes.</p>"
+        },
+        "rules": [
+          {
+            "key": "BaseSpeed",
+            "selector": "land",
+            "value": 30
+          }
+        ],
+        "slug": "wind-walker-dustbound",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [],
+          "rarity": "common"
+        },
+        "ancestry": {
+          "name": "Dustbound",
+          "slug": "dustbound",
+          "uuid": "Compendium.brasilis.ancestries-and-heritages.Item.mDjSKfqKF3dpy5W4"
+        }
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "wind-walker-dustbound"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "Zkk1FwAUTd7Kow2M",
+      "name": "Hearth-Keeper Dustbound",
+      "type": "heritage",
+      "img": "icons/magic/fire/flame-burning-hearth-stone.webp",
+      "folder": "aaDzTabOb2C496FQ",
+      "sort": 400000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>While millennia eroded the memories of your kin, you were charged with remembering the names, crafts, and songs of your living ancestors. You become <strong>trained</strong> in <code>Society</code> and one ancestral <code>Lore</code> skill (such as <em>Mountain Lore</em> or <em>Ancient History Lore</em>). Your anchored memory also grants you a <strong>+1 circumstance bonus</strong> to Will saving throws against <code>emotion</code> and <code>mental</code> effects.</p>"
+        },
+        "rules": [
+          {
+            "key": "ActiveEffectLike",
+            "mode": "upgrade",
+            "path": "system.skills.society.rank",
+            "value": 1
+          },
+          {
+            "key": "FlatModifier",
+            "selector": "will",
+            "value": 1,
+            "type": "circumstance",
+            "predicate": [
+              {
+                "or": [
+                  "item:trait:emotion",
+                  "item:trait:mental"
+                ]
+              }
+            ],
+            "label": "Hearth-Keeper Dustbound (Emotion/Mental)"
+          }
+        ],
+        "slug": "hearth-keeper-dustbound",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [],
+          "rarity": "common"
+        },
+        "ancestry": {
+          "name": "Dustbound",
+          "slug": "dustbound",
+          "uuid": "Compendium.brasilis.ancestries-and-heritages.Item.mDjSKfqKF3dpy5W4"
+        }
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "hearth-keeper-dustbound"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "J6LKzryCTEYrhR7g",
+      "name": "High-Peak Mallqui Dustbound",
+      "type": "heritage",
+      "img": "icons/magic/water/snowflake-ice-blue.webp",
+      "folder": "aaDzTabOb2C496FQ",
+      "sort": 500000,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>Preserved intact among the highest glaciers in woven wool and oxidized copper, your body has become one with the thin freezing air. You gain <strong>Darkvision</strong> and <strong>resistance to <code>cold</code></strong> equal to half your level (minimum 1).</p>"
+        },
+        "rules": [
+          {
+            "key": "Sense",
+            "selector": "darkvision"
+          },
+          {
+            "key": "Resistance",
+            "type": "cold",
+            "value": "max(1, floor(@actor.level / 2))"
+          }
+        ],
+        "slug": "high-peak-mallqui-dustbound",
+        "publication": {
+          "title": "Brasilis",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [],
+          "rarity": "common"
+        },
+        "ancestry": {
+          "name": "Dustbound",
+          "slug": "dustbound",
+          "uuid": "Compendium.brasilis.ancestries-and-heritages.Item.mDjSKfqKF3dpy5W4"
+        }
+      },
+      "effects": [],
+      "flags": {
+        "brasilis": {
+          "slug": "high-peak-mallqui-dustbound"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.1",
+        "createdTime": 1798594858957,
+        "modifiedTime": 1798594858957,
+        "lastModifiedBy": null
+      }
+    }
+  ]
+}
