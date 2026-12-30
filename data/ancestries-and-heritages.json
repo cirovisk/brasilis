@@ -56,7 +56,7 @@
       },
       "system": {
         "description": {
-          "value": "<p>Long ago, an entire people of the high peaks bound themselves to an unbreakable ritual of dry immortality—trading warmth, breath, and peaceful death for an eternity of desiccated bone, leathered skin, and windborne ash. Armed with knapped flint and obsidian and sustained by millenary resolve, the dustbound endure across ages where empires crumble into sand.</p>\n<hr />\n<h2>Special Abilities</h2>\n<ul>\n<li><strong>Basic Undead Benefits (Remaster):</strong>\n  <ul>\n    <li><strong>Death &amp; Affliction Resilience:</strong> You are immune to <code>death</code> effects, and you gain a <strong>+1 circumstance bonus</strong> to saving throws against <code>disease</code> and <code>poison</code>.</li>\n    <li><strong>Breathless Frame:</strong> You don't need to eat, drink, or breathe (making you immune to suffocation and altitude sickness). Instead of sleeping, you enter a state of motionless <em>quiescence</em> for 4 hours per day to restore your body and mind.</li>\n    <li><strong>Undead Survival:</strong> Unlike mindless undead, you aren't automatically destroyed at 0 Hit Points; you fall unconscious and enter the <em>dying</em> condition as normal. If you die, your remains collapse into dry bone and windblown ash.</li>\n    <li><strong>Nature of the Vow (Optional Void Healing):</strong> When you select this ancestry at 1st level, choose whether the ritual sustaining your body channels <strong>void energy</strong> or <strong>ancestral ash and willpower</strong>:\n      <ul>\n        <li><em>Void-Sustained:</em> You gain <strong>Void Healing</strong> (you are damaged by <code>vitality</code> damage and aren't healed by <code>vitality</code> healing effects; you don't take <code>void</code> damage and are healed by <code>void</code> effects that heal undead).</li>\n        <li><em>Ash-Sustained:</em> You do not gain Void Healing; <code>vitality</code> healing effects and standard Medicine checks mend your preserved frame normally, while <code>void</code> damage affects you as normal.</li>\n      </ul>\n    </li>\n  </ul>\n</li>\n<li><strong>Dry Immortality:</strong> Accustomed to frozen peaks and endless marches, you treat environmental effects of severe cold as moderate cold and extreme cold as severe cold. In addition, you do not become <em>fatigued</em> from extended overland forced marches.</li>\n</ul>"
+          "value": "<p>Long ago, an entire people of the high peaks bound themselves to an unbreakable ritual of dry immortality—trading warmth, breath, and peaceful death for an eternity of desiccated bone, leathered skin, and windborne ash. Armed with knapped flint and obsidian and sustained by millenary resolve, the dustbound endure across ages where empires crumble into sand.</p><hr /><h2>Special Abilities</h2><h3>Basic Undead Benefits</h3><p><strong>Death and Affliction Resilience</strong> You are immune to death effects, and you gain a +1 circumstance bonus to saving throws against disease and poison.</p><p><strong>Breathless Frame</strong> You don't need to eat, drink, or breathe, making you immune to suffocation and altitude sickness. Instead of sleeping, you enter a state of motionless quiescence for 4 hours per day to restore your body and mind.</p><p><strong>Undead Survival</strong> Unlike mindless undead, you aren't automatically destroyed at 0 Hit Points; you fall unconscious and gain the dying condition as normal. If you die, your remains collapse into dry bone and windblown ash.</p><p><strong>Nature of the Vow</strong> When you select this ancestry at 1st level, choose whether the ritual sustaining your body channels void energy or ancestral ash and willpower.</p><ul><li><strong>Void-Sustained</strong> You gain Void Healing. You are damaged by vitality damage and aren't healed by vitality healing effects; you don't take void damage and are healed by void effects that heal undead.</li><li><strong>Ash-Sustained</strong> You don't gain Void Healing. Vitality healing effects and standard Medicine checks mend your preserved frame normally, while void damage affects you as normal.</li></ul><h3>Dry Immortality</h3><p>Accustomed to frozen peaks and endless marches, you treat environmental effects of severe cold as moderate cold and extreme cold as severe cold. In addition, you don't become fatigued from extended overland forced marches.</p>"
         },
         "rules": [
           {
@@ -217,7 +217,7 @@
       },
       "system": {
         "description": {
-          "value": "<p>You were among the shamans who wove the ancient ritual of dry immortality, channeling magic through carved bone, stone, and hearth-ash. You become <strong>trained</strong> in <code>Nature</code> or <code>Occultism</code> (your choice). Choose one cantrip from the <code>primal</code> or <code>arcane</code> spell list; you can cast this cantrip as an innate spell of that tradition at will (heightened to half your level rounded up, using your Wisdom or Charisma modifier, whichever is higher).</p>"
+          "value": "<p>You were among the shamans who wove the ancient ritual of dry immortality, channeling magic through carved bone, stone, and hearth-ash. You become trained in Nature or Occultism, your choice. Choose one cantrip from the primal or arcane spell list. You can cast this cantrip as an innate spell of that tradition at will. A cantrip is heightened to a spell rank equal to half your level rounded up, using your Wisdom or Charisma modifier, whichever is higher.</p>"
         },
         "rules": [
           {
@@ -289,7 +289,7 @@
       },
       "system": {
         "description": {
-          "value": "<p>Your frame was tempered for endless war, with dense petrified bone and sinew that barely yields to mortal steel. You start with <strong>10 Hit Points</strong> from your ancestry instead of 8, and you gain the <strong>Diehard</strong> general feat.</p>"
+          "value": "<p>Your frame was tempered for endless war, with dense petrified bone and sinew that barely yields to mortal steel. You gain 10 Hit Points from your ancestry instead of 8, and you gain the Diehard general feat.</p>"
         },
         "rules": [
           {
@@ -352,7 +352,7 @@
       },
       "system": {
         "description": {
-          "value": "<p>Your desiccated body already sits halfway loose in the mountain gales, letting you glide effortlessly over loose rock and ice. Your base Speed increases to <strong>30 feet</strong>, and you ignore natural difficult terrain caused by snow, ice, scree, or rocky mountain slopes.</p>"
+          "value": "<p>Your desiccated body already sits halfway loose in the mountain gales, letting you glide effortlessly over loose rock and ice. Your Speed increases to 30 feet, and you ignore natural difficult terrain caused by snow, ice, scree, or rocky mountain slopes.</p>"
         },
         "rules": [
           {
@@ -408,7 +408,7 @@
       },
       "system": {
         "description": {
-          "value": "<p>While millennia eroded the memories of your kin, you were charged with remembering the names, crafts, and songs of your living ancestors. You become <strong>trained</strong> in <code>Society</code> and one ancestral <code>Lore</code> skill (such as <em>Mountain Lore</em> or <em>Ancient History Lore</em>). Your anchored memory also grants you a <strong>+1 circumstance bonus</strong> to Will saving throws against <code>emotion</code> and <code>mental</code> effects.</p>"
+          "value": "<p>While millennia eroded the memories of your kin, you were charged with remembering the names, crafts, and songs of your living ancestors. You become trained in Society and one ancestral Lore skill (such as Mountain Lore or Ancient History Lore). Your anchored memory also grants you a +1 circumstance bonus to Will saving throws against emotion and mental effects.</p>"
         },
         "rules": [
           {
@@ -480,7 +480,7 @@
       },
       "system": {
         "description": {
-          "value": "<p>Preserved intact among the highest glaciers in woven wool and oxidized copper, your body has become one with the thin freezing air. You gain <strong>Darkvision</strong> and <strong>resistance to <code>cold</code></strong> equal to half your level (minimum 1).</p>"
+          "value": "<p>Preserved intact among the highest glaciers in woven wool and oxidized copper, your body has become one with the thin freezing air. You gain darkvision and resistance to cold equal to half your level (minimum 1).</p>"
         },
         "rules": [
           {

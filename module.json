@@ -2,10 +2,10 @@
   "id": "brasilis",
   "title": "Brasilis (PF2e Remaster)",
   "description": "Conteúdo homebrew oficial do cenário de RPG Brasilis para Pathfinder 2e (Remaster): Ancestralidade Dustbound, Arquétipos Kinetic Knight e Bladebound, Mistério de Oráculo Choir, Linhagens de Feiticeiro Nanite e Starsoul, e as 11 Divindades do cenário — organizados em compêndios nativos integrados à criação de personagens do PF2e.",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "url": "https://github.com/cirovisk/brasilis",
   "manifest": "https://github.com/cirovisk/brasilis/releases/latest/download/module.json",
-  "download": "https://github.com/cirovisk/brasilis/releases/download/v1.2.0/brasilis.zip",
+  "download": "https://github.com/cirovisk/brasilis/releases/download/v1.2.1/brasilis.zip",
   "authors": [
     {
       "name": "Cenário Brasilis"
